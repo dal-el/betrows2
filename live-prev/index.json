@@ -60,6 +60,16 @@
   "file": "premier-league/2026-11-29_arsenal-fc-manchester-city_95343454.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904463",
+  "name": "Coventry City - Ipswich Town",
+  "startTime": 1796155200000,
+  "dateStr": "2026-12-01",
+  "marketCount": 67,
+  "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "95788761",
@@ -68,16 +78,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 88,
   "file": "championship/2026-11-29_swansea-city-cardiff-city_95788761.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069601",
-  "name": "Real Madrid - Deportivo Alaves",
-  "startTime": 1795896000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-28_real-madrid-deportivo-alaves_92069601.json"
  },
  {
   "league": "la-liga",
@@ -118,16 +118,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 108,
   "file": "la-liga/2026-11-29_real-sociedad-sevilla-fc_92069220.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079380",
-  "name": "Inter Milan - Genoa CFC",
-  "startTime": 1795895100000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-28_inter-milan-genoa-cfc_95079380.json"
  },
  {
   "league": "serie-a-italy",
@@ -198,46 +188,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 108,
   "file": "bundesliga/2026-11-29_borussia-dortmund-bayer-04-leverkusen_94351053.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95394869",
-  "name": "Paris Saint-Germain - FC Lorient",
-  "startTime": 1795895100000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-28_paris-saint-germain-fc-lorient_95394869.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395347",
-  "name": "Le Mans UC 72 - Lille OSC",
-  "startTime": 1795895100000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-28_le-mans-uc-72-lille-osc_95395347.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395348",
-  "name": "OGC Nice - ES Troyes AC",
-  "startTime": 1795895100000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-28_ogc-nice-es-troyes-ac_95395348.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395350",
-  "name": "Le Havre AC - RC Strasbourg",
-  "startTime": 1795895100000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-28_le-havre-ac-rc-strasbourg_95395350.json"
  },
  {
   "league": "ligue-1",
