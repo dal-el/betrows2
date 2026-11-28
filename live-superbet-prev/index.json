@@ -16,7 +16,7 @@
   "name": "Crystal Palace - Hull City",
   "startTime": 1795961100000,
   "dateStr": "2026-11-29",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "premier-league/2026-11-29_crystal-palace-hull-city_14764547.json"
  },
  {
@@ -62,6 +62,16 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828557",
+  "name": "Chelsea - Crystal Palace",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_chelsea-crystal-palace_14828557.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14828558",
   "name": "Coventry City - Ipswich",
   "startTime": 1796155200000,
@@ -70,13 +80,83 @@
   "file": "premier-league/2026-12-01_coventry-city-ipswich_14828558.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828559",
+  "name": "Hull City - Nottingham Forest",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_hull-city-nottingham-forest_14828559.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828554",
+  "name": "Aston Villa - Everton",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_aston-villa-everton_14828554.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828560",
+  "name": "Liverpool - Sunderland",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_liverpool-sunderland_14828560.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828561",
+  "name": "Manchester City - Leeds United",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_manchester-city-leeds-united_14828561.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828555",
+  "name": "Bournemouth - Brighton",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_bournemouth-brighton_14828555.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828556",
+  "name": "Brentford - Arsenal",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_brentford-arsenal_14828556.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14828562",
+  "name": "Newcastle - Manchester United",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 3,
+  "file": "premier-league/2026-12-02_newcastle-manchester-united_14828562.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "14780596",
   "name": "Swansea City - Cardiff City",
   "startTime": 1795953600000,
   "dateStr": "2026-11-29",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "championship/2026-11-29_swansea-city-cardiff-city_14780596.json"
  },
  {
@@ -128,6 +208,26 @@
   "dateStr": "2026-11-29",
   "marketCount": 20,
   "file": "la-liga/2026-11-29_real-sociedad-sevilla_14780647.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15826464",
+  "name": "Real Sociedad - Real Madrid",
+  "startTime": 1796234400000,
+  "dateStr": "2026-12-02",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-02_real-sociedad-real-madrid_15826464.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15826463",
+  "name": "Barcelona - Atletico Madrid",
+  "startTime": 1796243400000,
+  "dateStr": "2026-12-02",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-02_barcelona-atletico-madrid_15826463.json"
  },
  {
   "league": "serie-a-italy",
@@ -326,7 +426,7 @@
   "name": "Corinthians - Gremio",
   "startTime": 1795987800000,
   "dateStr": "2026-11-29",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "serie-a-brazil/2026-11-29_corinthians-gremio_14780617.json"
  },
  {

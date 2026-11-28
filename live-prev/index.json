@@ -120,6 +120,16 @@
   "file": "la-liga/2026-11-29_real-sociedad-sevilla-fc_92069220.json"
  },
  {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "92069208",
+  "name": "RCD Espanyol - Getafe CF",
+  "startTime": 1796068800000,
+  "dateStr": "2026-11-30",
+  "marketCount": 116,
+  "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
+ },
+ {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079449",
@@ -158,6 +168,26 @@
   "dateStr": "2026-11-29",
   "marketCount": 108,
   "file": "serie-a-italy/2026-11-29_como-1907-juventus-fc_94515587.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "94159062",
+  "name": "US Lecce - Atalanta",
+  "startTime": 1796059800000,
+  "dateStr": "2026-11-30",
+  "marketCount": 107,
+  "file": "serie-a-italy/2026-11-30_us-lecce-atalanta_94159062.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "94159064",
+  "name": "Cagliari Calcio - AC Milan",
+  "startTime": 1796067900000,
+  "dateStr": "2026-11-30",
+  "marketCount": 115,
+  "file": "serie-a-italy/2026-11-30_cagliari-calcio-ac-milan_94159064.json"
  },
  {
   "league": "bundesliga",
