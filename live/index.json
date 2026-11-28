@@ -82,16 +82,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069639",
-  "name": "Malaga CF - Athletic Bilbao",
-  "startTime": 1795878900000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-28_malaga-cf-athletic-bilbao_92069639.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92069633",
   "name": "Elche CF - Atletico Madrid",
   "startTime": 1795887000000,
@@ -256,7 +246,7 @@
   "name": "Angers SCO - RC Lens",
   "startTime": 1795882500000,
   "dateStr": "2026-11-28",
-  "marketCount": 107,
+  "marketCount": 105,
   "file": "ligue-1/2026-11-28_angers-sco-rc-lens_95395354.json"
  },
  {

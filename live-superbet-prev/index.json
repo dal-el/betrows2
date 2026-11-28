@@ -2,52 +2,12 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14764550",
-  "name": "Ipswich - Aston Villa",
-  "startTime": 1795887000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "premier-league/2026-11-28_ipswich-aston-villa_14764550.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14764551",
-  "name": "Leeds United - Coventry City",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "premier-league/2026-11-28_leeds-united-coventry-city_14764551.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14764552",
-  "name": "Manchester United - Brentford",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "premier-league/2026-11-28_manchester-united-brentford_14764552.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14764546",
   "name": "Brighton - Newcastle",
   "startTime": 1795961100000,
   "dateStr": "2026-11-29",
   "marketCount": 23,
   "file": "premier-league/2026-11-29_brighton-newcastle_14764546.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14764547",
-  "name": "Crystal Palace - Hull City",
-  "startTime": 1795961100000,
-  "dateStr": "2026-11-29",
-  "marketCount": 23,
-  "file": "premier-league/2026-11-29_crystal-palace-hull-city_14764547.json"
  },
  {
   "league": "premier-league",
@@ -62,12 +22,22 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14764545",
-  "name": "Arsenal - Manchester City",
-  "startTime": 1795969800000,
+  "eventId": "14764550",
+  "name": "Ipswich - Aston Villa",
+  "startTime": 1795887000000,
+  "dateStr": "2026-11-28",
+  "marketCount": 23,
+  "file": "premier-league/2026-11-28_ipswich-aston-villa_14764550.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14764547",
+  "name": "Crystal Palace - Hull City",
+  "startTime": 1795961100000,
   "dateStr": "2026-11-29",
   "marketCount": 23,
-  "file": "premier-league/2026-11-29_arsenal-manchester-city_14764545.json"
+  "file": "premier-league/2026-11-29_crystal-palace-hull-city_14764547.json"
  },
  {
   "league": "premier-league",
@@ -92,82 +62,22 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14764545",
+  "name": "Arsenal - Manchester City",
+  "startTime": 1795969800000,
+  "dateStr": "2026-11-29",
+  "marketCount": 23,
+  "file": "premier-league/2026-11-29_arsenal-manchester-city_14764545.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14828558",
   "name": "Coventry City - Ipswich",
   "startTime": 1796155200000,
   "dateStr": "2026-12-01",
   "marketCount": 3,
   "file": "premier-league/2026-12-01_coventry-city-ipswich_14828558.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764555",
-  "name": "Birmingham City - Bolton Wanderers",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_birmingham-city-bolton-wanderers_14764555.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764556",
-  "name": "Derby County - Watford",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_derby-county-watford_14764556.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764557",
-  "name": "Millwall - Burnley",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_millwall-burnley_14764557.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764558",
-  "name": "Queens Park Rangers - Sheffield United",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_queens-park-rangers-sheffield-united_14764558.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764559",
-  "name": "West Bromwich Albion - Bristol City",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_west-bromwich-albion-bristol-city_14764559.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764560",
-  "name": "West Ham - Stoke City",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_west-ham-stoke-city_14764560.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14764561",
-  "name": "Wrexham - Portsmouth",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "championship/2026-11-28_wrexham-portsmouth_14764561.json"
  },
  {
   "league": "championship",
@@ -342,42 +252,22 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764494",
-  "name": "Mainz 05 - Union Berlin",
-  "startTime": 1795876200000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-28_mainz-05-union-berlin_14764494.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764495",
-  "name": "Hamburger SV - Bayern Munich",
-  "startTime": 1795876200000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-28_hamburger-sv-bayern-munich_14764495.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764496",
-  "name": "FC Koln - Elversberg",
-  "startTime": 1795876200000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-28_fc-koln-elversberg_14764496.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "14764491",
   "name": "VfB Stuttgart - Eintracht Frankfurt",
   "startTime": 1795887000000,
   "dateStr": "2026-11-28",
   "marketCount": 23,
   "file": "bundesliga/2026-11-28_vfb-stuttgart-eintracht-frankfurt_14764491.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14764492",
+  "name": "TSG Hoffenheim - Augsburg",
+  "startTime": 1795969800000,
+  "dateStr": "2026-11-29",
+  "marketCount": 23,
+  "file": "bundesliga/2026-11-29_tsg-hoffenheim-augsburg_14764492.json"
  },
  {
   "league": "bundesliga",
@@ -392,32 +282,12 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764498",
-  "name": "Paderborn - Schalke",
-  "startTime": 1795876200000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-28_paderborn-schalke_14764498.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "14764490",
   "name": "Borussia Dortmund - Bayer Leverkusen",
   "startTime": 1795977000000,
   "dateStr": "2026-11-29",
   "marketCount": 23,
   "file": "bundesliga/2026-11-29_borussia-dortmund-bayer-leverkusen_14764490.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764492",
-  "name": "TSG Hoffenheim - Augsburg",
-  "startTime": 1795969800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-29_tsg-hoffenheim-augsburg_14764492.json"
  },
  {
   "league": "ligue-1",
@@ -502,32 +372,12 @@
  {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
-  "eventId": "15856390",
-  "name": "Volos - Asteras Tripolis",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-11-28_volos-asteras-tripolis_15856390.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
   "eventId": "15856393",
   "name": "Kifisia - Kalamata",
   "startTime": 1795888800000,
   "dateStr": "2026-11-28",
   "marketCount": 23,
   "file": "super-league-greece/2026-11-28_kifisia-kalamata_15856393.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "15856394",
-  "name": "Iraklis - Panetolikos",
-  "startTime": 1795878000000,
-  "dateStr": "2026-11-28",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-11-28_iraklis-panetolikos_15856394.json"
  },
  {
   "league": "super-league-greece",
