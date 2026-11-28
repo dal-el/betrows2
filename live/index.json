@@ -142,16 +142,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079296",
-  "name": "Torino FC - SS Lazio",
-  "startTime": 1795885200000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-28_torino-fc-ss-lazio_95079296.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079380",
   "name": "Inter Milan - Genoa CFC",
   "startTime": 1795895100000,
@@ -238,16 +228,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 108,
   "file": "bundesliga/2026-11-29_borussia-dortmund-bayer-04-leverkusen_94351053.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395354",
-  "name": "Angers SCO - RC Lens",
-  "startTime": 1795882500000,
-  "dateStr": "2026-11-28",
-  "marketCount": 105,
-  "file": "ligue-1/2026-11-28_angers-sco-rc-lens_95395354.json"
  },
  {
   "league": "ligue-1",
