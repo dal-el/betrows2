@@ -242,16 +242,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079364",
-  "name": "Frosinone - Parma Calcio 1913",
-  "startTime": 1795874400000,
-  "dateStr": "2026-11-28",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-28_frosinone-parma-calcio-1913_95079364.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079296",
   "name": "Torino FC - SS Lazio",
   "startTime": 1795885200000,
@@ -486,7 +476,7 @@
   "name": "Iraklis - Panaitolikos",
   "startTime": 1795878000000,
   "dateStr": "2026-11-28",
-  "marketCount": 112,
+  "marketCount": 104,
   "file": "super-league-greece/2026-11-28_iraklis-panaitolikos_95393327.json"
  },
  {
