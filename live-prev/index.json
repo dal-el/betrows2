@@ -102,16 +102,6 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "94351054",
-  "name": "SC Freiburg - RB Leipzig",
-  "startTime": 1795962600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "bundesliga/2026-11-29_sc-freiburg-rb-leipzig_94351054.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "94351055",
   "name": "TSG 1899 Hoffenheim - FC Augsburg",
   "startTime": 1795969800000,
@@ -152,21 +142,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "95393377",
-  "name": "Atromitos Athinon - Panathinaikos",
-  "startTime": 1795964400000,
-  "dateStr": "2026-11-29",
-  "marketCount": 76,
-  "file": "super-league-greece/2026-11-29_atromitos-athinon-panathinaikos_95393377.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "95393379",
   "name": "OFI Crete - Levadiakos",
   "startTime": 1795966200000,
   "dateStr": "2026-11-29",
-  "marketCount": 112,
+  "marketCount": 104,
   "file": "super-league-greece/2026-11-29_ofi-crete-levadiakos_95393379.json"
  },
  {
