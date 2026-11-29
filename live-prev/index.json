@@ -2,52 +2,92 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343454",
-  "name": "Arsenal FC - Manchester City",
-  "startTime": 1795969800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_arsenal-fc-manchester-city_95343454.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "95904463",
   "name": "Coventry City - Ipswich Town",
   "startTime": 1796155200000,
   "dateStr": "2026-12-01",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069634",
-  "name": "Deportivo de A Coruña - FC Barcelona",
-  "startTime": 1795965300000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-29_deportivo-de-a-coruna-fc-barcelona_92069634.json"
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904436",
+  "name": "Chelsea FC - Crystal Palace FC",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_chelsea-fc-crystal-palace-fc_95904436.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069557",
-  "name": "RC Celta de Vigo - Villarreal CF",
-  "startTime": 1795973400000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-29_rc-celta-de-vigo-villarreal-cf_92069557.json"
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904437",
+  "name": "Manchester City - Leeds United",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_manchester-city-leeds-united_95904437.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069220",
-  "name": "Real Sociedad - Sevilla FC",
-  "startTime": 1795982400000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-29_real-sociedad-sevilla-fc_92069220.json"
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904459",
+  "name": "Hull City - Nottingham Forest",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_hull-city-nottingham-forest_95904459.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904461",
+  "name": "Liverpool FC - Sunderland",
+  "startTime": 1796239800000,
+  "dateStr": "2026-12-02",
+  "marketCount": 109,
+  "file": "premier-league/2026-12-02_liverpool-fc-sunderland_95904461.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904435",
+  "name": "Brentford FC - Arsenal FC",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_brentford-fc-arsenal-fc_95904435.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904453",
+  "name": "Newcastle United - Manchester United",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_newcastle-united-manchester-united_95904453.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904464",
+  "name": "Aston Villa - Everton FC",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 109,
+  "file": "premier-league/2026-12-02_aston-villa-everton-fc_95904464.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "95904465",
+  "name": "AFC Bournemouth - Brighton & Hove Albion",
+  "startTime": 1796242500000,
+  "dateStr": "2026-12-02",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-02_afc-bournemouth-brighton-hove-albion_95904465.json"
  },
  {
   "league": "la-liga",
@@ -60,24 +100,24 @@
   "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
  },
  {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94515428",
-  "name": "AS Roma - AC Monza",
-  "startTime": 1795971600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-29_as-roma-ac-monza_94515428.json"
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "95307815",
+  "name": "Real Sociedad - Real Madrid",
+  "startTime": 1796234400000,
+  "dateStr": "2026-12-02",
+  "marketCount": 92,
+  "file": "la-liga/2026-12-02_real-sociedad-real-madrid_95307815.json"
  },
  {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94515587",
-  "name": "Como 1907 - Juventus FC",
-  "startTime": 1795981500000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-29_como-1907-juventus-fc_94515587.json"
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "95307814",
+  "name": "FC Barcelona - Atletico Madrid",
+  "startTime": 1796243400000,
+  "dateStr": "2026-12-02",
+  "marketCount": 92,
+  "file": "la-liga/2026-12-02_fc-barcelona-atletico-madrid_95307814.json"
  },
  {
   "league": "serie-a-italy",
@@ -100,76 +140,6 @@
   "file": "serie-a-italy/2026-11-30_cagliari-calcio-ac-milan_94159064.json"
  },
  {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "94351055",
-  "name": "TSG 1899 Hoffenheim - FC Augsburg",
-  "startTime": 1795969800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "bundesliga/2026-11-29_tsg-1899-hoffenheim-fc-augsburg_94351055.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "94351053",
-  "name": "Borussia Dortmund - Bayer 04 Leverkusen",
-  "startTime": 1795977000000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "bundesliga/2026-11-29_borussia-dortmund-bayer-04-leverkusen_94351053.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395351",
-  "name": "Toulouse FC - Stade Rennais FC",
-  "startTime": 1795968900000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-29_toulouse-fc-stade-rennais-fc_95395351.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395353",
-  "name": "Olympique Lyonnais - AS Monaco",
-  "startTime": 1795981500000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-29_olympique-lyonnais-as-monaco_95395353.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "95393379",
-  "name": "OFI Crete - Levadiakos",
-  "startTime": 1795966200000,
-  "dateStr": "2026-11-29",
-  "marketCount": 104,
-  "file": "super-league-greece/2026-11-29_ofi-crete-levadiakos_95393379.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "95393380",
-  "name": "Aris Thessaloniki - Olympiacos Piraeus",
-  "startTime": 1795971600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 112,
-  "file": "super-league-greece/2026-11-29_aris-thessaloniki-olympiacos-piraeus_95393380.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "89189958",
-  "name": "AEK Athens - PAOK",
-  "startTime": 1795978800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 112,
-  "file": "super-league-greece/2026-11-29_aek-athens-paok_89189958.json"
- },
- {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96161511",
@@ -188,56 +158,6 @@
   "dateStr": "2026-11-30",
   "marketCount": 89,
   "file": "liga-mx/2026-11-30_cruz-azul-club-leon_96161464.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96075778",
-  "name": "Coritiba PR - Flamengo RJ",
-  "startTime": 1795978800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_coritiba-pr-flamengo-rj_96075778.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96135549",
-  "name": "Vitoria BA - Santos SP",
-  "startTime": 1795978800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_vitoria-ba-santos-sp_96135549.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96120761",
-  "name": "Mirassol SP - Athletico PR",
-  "startTime": 1795987800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_mirassol-sp-athletico-pr_96120761.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96135550",
-  "name": "Corinthians SP - Gremio RS",
-  "startTime": 1795987800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_corinthians-sp-gremio-rs_96135550.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96135599",
-  "name": "Internacional RS - Bragantino SP",
-  "startTime": 1795987800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_internacional-rs-bragantino-sp_96135599.json"
  },
  {
   "league": "serie-a-brazil",
