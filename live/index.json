@@ -62,16 +62,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069638",
-  "name": "Valencia CF - CA Osasuna",
-  "startTime": 1795957200000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-29_valencia-cf-ca-osasuna_92069638.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92069634",
   "name": "Deportivo de A Coruña - FC Barcelona",
   "startTime": 1795965300000,

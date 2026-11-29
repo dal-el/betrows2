@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343450",
-  "name": "Everton FC - Liverpool FC",
-  "startTime": 1795953600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_everton-fc-liverpool-fc_95343450.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "95343445",
   "name": "Brighton & Hove Albion - Newcastle United",
   "startTime": 1795961100000,
@@ -70,16 +60,6 @@
   "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
  },
  {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "95788761",
-  "name": "Swansea City - Cardiff City",
-  "startTime": 1795953600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 88,
-  "file": "championship/2026-11-29_swansea-city-cardiff-city_95788761.json"
- },
- {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92069638",
@@ -128,16 +108,6 @@
   "dateStr": "2026-11-30",
   "marketCount": 108,
   "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079449",
-  "name": "Udinese Calcio - AC Fiorentina",
-  "startTime": 1795951800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-29_udinese-calcio-ac-fiorentina_95079449.json"
  },
  {
   "league": "serie-a-italy",
