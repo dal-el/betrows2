@@ -126,7 +126,7 @@
   "name": "RCD Espanyol - Getafe CF",
   "startTime": 1796068800000,
   "dateStr": "2026-11-30",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
  },
  {
@@ -186,7 +186,7 @@
   "name": "Cagliari Calcio - AC Milan",
   "startTime": 1796067900000,
   "dateStr": "2026-11-30",
-  "marketCount": 115,
+  "marketCount": 107,
   "file": "serie-a-italy/2026-11-30_cagliari-calcio-ac-milan_94159064.json"
  },
  {
@@ -288,16 +288,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 112,
   "file": "super-league-greece/2026-11-29_aek-athens-paok_89189958.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96158082",
-  "name": "Atlas FC - Deportivo Toluca FC",
-  "startTime": 1795914000000,
-  "dateStr": "2026-11-29",
-  "marketCount": 90,
-  "file": "liga-mx/2026-11-29_atlas-fc-deportivo-toluca-fc_96158082.json"
  },
  {
   "league": "liga-mx",
