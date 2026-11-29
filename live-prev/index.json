@@ -292,16 +292,6 @@
  {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96158098",
-  "name": "Club America - CF Monterrey",
-  "startTime": 1795921800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "liga-mx/2026-11-29_club-america-cf-monterrey_96158098.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96161511",
   "name": "Guadalajara Chivas - CF Pachuca",
   "startTime": 1796000820000,
