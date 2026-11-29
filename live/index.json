@@ -332,16 +332,6 @@
  {
   "league": "serie-a-brazil",
   "leagueName": "Brasileirao Serie A (Βραζιλία)",
-  "eventId": "96135548",
-  "name": "Botafogo RJ - EC Bahia BA",
-  "startTime": 1795910400000,
-  "dateStr": "2026-11-29",
-  "marketCount": 89,
-  "file": "serie-a-brazil/2026-11-29_botafogo-rj-ec-bahia-ba_96135548.json"
- },
- {
-  "league": "serie-a-brazil",
-  "leagueName": "Brasileirao Serie A (Βραζιλία)",
   "eventId": "96075778",
   "name": "Coritiba PR - Flamengo RJ",
   "startTime": 1795978800000,
