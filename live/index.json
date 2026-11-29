@@ -66,7 +66,7 @@
   "name": "Coventry City - Ipswich Town",
   "startTime": 1796155200000,
   "dateStr": "2026-12-01",
-  "marketCount": 67,
+  "marketCount": 123,
   "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
  },
  {
@@ -76,7 +76,7 @@
   "name": "Swansea City - Cardiff City",
   "startTime": 1795953600000,
   "dateStr": "2026-11-29",
-  "marketCount": 88,
+  "marketCount": 89,
   "file": "championship/2026-11-29_swansea-city-cardiff-city_95788761.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Atromitos Athinon - Panathinaikos",
   "startTime": 1795964400000,
   "dateStr": "2026-11-29",
-  "marketCount": 111,
+  "marketCount": 112,
   "file": "super-league-greece/2026-11-29_atromitos-athinon-panathinaikos_95393377.json"
  },
  {
