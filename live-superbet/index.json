@@ -16,7 +16,7 @@
   "name": "Chelsea - Crystal Palace",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_chelsea-crystal-palace_14828557.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Hull City - Nottingham Forest",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_hull-city-nottingham-forest_14828559.json"
  },
  {
@@ -46,7 +46,7 @@
   "name": "Liverpool - Sunderland",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_liverpool-sunderland_14828560.json"
  },
  {
@@ -56,7 +56,7 @@
   "name": "Manchester City - Leeds United",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_manchester-city-leeds-united_14828561.json"
  },
  {
@@ -76,7 +76,7 @@
   "name": "Bournemouth - Brighton",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_bournemouth-brighton_14828555.json"
  },
  {
@@ -96,7 +96,7 @@
   "name": "Newcastle - Manchester United",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "premier-league/2026-12-02_newcastle-manchester-united_14828562.json"
  },
  {
@@ -220,16 +220,6 @@
   "file": "bundesliga/2026-11-29_tsg-hoffenheim-augsburg_14764492.json"
  },
  {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14764493",
-  "name": "Freiburg - RB Leipzig",
-  "startTime": 1795962600000,
-  "dateStr": "2026-11-29",
-  "marketCount": 23,
-  "file": "bundesliga/2026-11-29_freiburg-rb-leipzig_14764493.json"
- },
- {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "14764637",
@@ -248,16 +238,6 @@
   "dateStr": "2026-11-29",
   "marketCount": 23,
   "file": "ligue-1/2026-11-29_toulouse-rennes_14764640.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "15856405",
-  "name": "Atromitos - Panathinaikos",
-  "startTime": 1795964400000,
-  "dateStr": "2026-11-29",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-11-29_atromitos-panathinaikos_15856405.json"
  },
  {
   "league": "super-league-greece",

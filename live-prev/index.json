@@ -2,46 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343445",
-  "name": "Brighton & Hove Albion - Newcastle United",
-  "startTime": 1795961100000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_brighton-hove-albion-newcastle-united_95343445.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343451",
-  "name": "Fulham - AFC Bournemouth",
-  "startTime": 1795961100000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_fulham-afc-bournemouth_95343451.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343452",
-  "name": "Crystal Palace FC - Hull City",
-  "startTime": 1795961100000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_crystal-palace-fc-hull-city_95343452.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95343453",
-  "name": "Sunderland - Tottenham Hotspur",
-  "startTime": 1795961100000,
-  "dateStr": "2026-11-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-11-29_sunderland-tottenham-hotspur_95343453.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "95343454",
   "name": "Arsenal FC - Manchester City",
   "startTime": 1795969800000,
@@ -98,16 +58,6 @@
   "dateStr": "2026-11-30",
   "marketCount": 108,
   "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079507",
-  "name": "US Sassuolo Calcio - SSC Napoli",
-  "startTime": 1795960800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-11-29_us-sassuolo-calcio-ssc-napoli_95079507.json"
  },
  {
   "league": "serie-a-italy",
@@ -182,16 +132,6 @@
  {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "95395349",
-  "name": "Auxerre AJ - Olympique Marseille",
-  "startTime": 1795960800000,
-  "dateStr": "2026-11-29",
-  "marketCount": 108,
-  "file": "ligue-1/2026-11-29_auxerre-aj-olympique-marseille_95395349.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "95395351",
   "name": "Toulouse FC - Stade Rennais FC",
   "startTime": 1795968900000,
@@ -216,7 +156,7 @@
   "name": "Atromitos Athinon - Panathinaikos",
   "startTime": 1795964400000,
   "dateStr": "2026-11-29",
-  "marketCount": 112,
+  "marketCount": 76,
   "file": "super-league-greece/2026-11-29_atromitos-athinon-panathinaikos_95393377.json"
  },
  {
