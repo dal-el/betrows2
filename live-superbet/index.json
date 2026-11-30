@@ -156,7 +156,7 @@
   "name": "Flamengo - Chapecoense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_flamengo-chapecoense_14828543.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Cruzeiro - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-internacional-rs_14828548.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Gremio - Mirassol",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_gremio-mirassol_14828549.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Bahia - Atletico Mineiro",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_bahia-atletico-mineiro_14828552.json"
  },
  {

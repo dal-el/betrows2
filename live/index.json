@@ -144,9 +144,9 @@
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96503024",
   "name": "CF Monterrey - Guadalajara Chivas",
-  "startTime": 1796245200000,
+  "startTime": 1796169600000,
   "dateStr": "2026-12-02",
-  "marketCount": 55,
+  "marketCount": 80,
   "file": "liga-mx/2026-12-02_cf-monterrey-guadalajara-chivas_96503024.json"
  },
  {
@@ -154,7 +154,7 @@
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96503649",
   "name": "Deportivo Toluca FC - Cruz Azul",
-  "startTime": 1796245200000,
+  "startTime": 1796169600000,
   "dateStr": "2026-12-02",
   "marketCount": 55,
   "file": "liga-mx/2026-12-02_deportivo-toluca-fc-cruz-azul_96503649.json"
@@ -186,7 +186,7 @@
   "name": "Flamengo RJ - Chapecoense SC",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 62,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_flamengo-rj-chapecoense-sc_96325043.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Vasco da Gama RJ - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-rj-vitoria-ba_96325044.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Cruzeiro MG - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 76,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-mg-internacional-rs_96325045.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "EC Bahia BA - Clube Atletico MG",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 76,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Palmeiras SP - Coritiba PR",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 76,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_palmeiras-sp-coritiba-pr_96325048.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Bragantino SP - Fluminense RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 76,
   "file": "serie-a-brazil/2026-12-03_bragantino-sp-fluminense-rj_96325049.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Santos SP - Botafogo RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_santos-sp-botafogo-rj_96325073.json"
  }
 ]
