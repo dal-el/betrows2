@@ -76,7 +76,7 @@
   "name": "Aston Villa - Everton FC",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-02_aston-villa-everton-fc_95904464.json"
  },
  {
@@ -138,6 +138,26 @@
   "dateStr": "2026-11-30",
   "marketCount": 107,
   "file": "serie-a-italy/2026-11-30_cagliari-calcio-ac-milan_94159064.json"
+ },
+ {
+  "league": "liga-mx",
+  "leagueName": "Liga MX (Μεξικό)",
+  "eventId": "96503024",
+  "name": "CF Monterrey - Guadalajara Chivas",
+  "startTime": 1796245200000,
+  "dateStr": "2026-12-02",
+  "marketCount": 42,
+  "file": "liga-mx/2026-12-02_cf-monterrey-guadalajara-chivas_96503024.json"
+ },
+ {
+  "league": "liga-mx",
+  "leagueName": "Liga MX (Μεξικό)",
+  "eventId": "96503649",
+  "name": "Deportivo Toluca FC - Cruz Azul",
+  "startTime": 1796245200000,
+  "dateStr": "2026-12-02",
+  "marketCount": 42,
+  "file": "liga-mx/2026-12-02_deportivo-toluca-fc-cruz-azul_96503649.json"
  },
  {
   "league": "serie-a-brazil",
