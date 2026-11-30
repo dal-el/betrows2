@@ -166,7 +166,7 @@
   "name": "Vasco da Gama - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-vitoria-ba_14828544.json"
  },
  {
@@ -176,7 +176,7 @@
   "name": "Santos - Botafogo",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_santos-botafogo_14828545.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Bragantino - Fluminense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_bragantino-fluminense_14828547.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Remo - Corinthians",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "serie-a-brazil/2026-12-03_remo-corinthians_14828553.json"
  }
 ]
