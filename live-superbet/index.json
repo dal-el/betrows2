@@ -100,6 +100,26 @@
   "file": "premier-league/2026-12-03_tottenham-fulham_14828563.json"
  },
  {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14858662",
+  "name": "Sheffield United - West Ham",
+  "startTime": 1796414400000,
+  "dateStr": "2026-12-04",
+  "marketCount": 6,
+  "file": "championship/2026-12-04_sheffield-united-west-ham_14858662.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889103",
+  "name": "Alaves - Espanyol",
+  "startTime": 1796414400000,
+  "dateStr": "2026-12-04",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-04_alaves-espanyol_14889103.json"
+ },
+ {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "15826463",
@@ -120,13 +140,43 @@
   "file": "la-liga/2026-12-02_real-sociedad-real-madrid_15826464.json"
  },
  {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873523",
+  "name": "Bologna - AS Roma",
+  "startTime": 1796413500000,
+  "dateStr": "2026-12-04",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-04_bologna-as-roma_14873523.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14873501",
+  "name": "Bayern Munich - Paderborn",
+  "startTime": 1796412600000,
+  "dateStr": "2026-12-04",
+  "marketCount": 6,
+  "file": "bundesliga/2026-12-04_bayern-munich-paderborn_14873501.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14873608",
+  "name": "Toulouse - Paris Saint-Germain",
+  "startTime": 1796413500000,
+  "dateStr": "2026-12-04",
+  "marketCount": 6,
+  "file": "ligue-1/2026-12-04_toulouse-paris-saint-germain_14873608.json"
+ },
+ {
   "league": "serie-a-brazil",
   "leagueName": "Brasileirao Serie A (Βραζιλία)",
   "eventId": "14828543",
   "name": "Flamengo - Chapecoense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_flamengo-chapecoense_14828543.json"
  },
  {
@@ -136,7 +186,7 @@
   "name": "Vasco da Gama - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-vitoria-ba_14828544.json"
  },
  {
@@ -146,7 +196,7 @@
   "name": "Santos - Botafogo",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_santos-botafogo_14828545.json"
  },
  {
@@ -166,7 +216,7 @@
   "name": "Bragantino - Fluminense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_bragantino-fluminense_14828547.json"
  },
  {
@@ -176,7 +226,7 @@
   "name": "Cruzeiro - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-internacional-rs_14828548.json"
  },
  {
@@ -186,7 +236,7 @@
   "name": "Gremio - Mirassol",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_gremio-mirassol_14828549.json"
  },
  {
@@ -196,7 +246,7 @@
   "name": "Athletico PR - Sao Paulo",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_athletico-pr-sao-paulo_14828551.json"
  },
  {
@@ -206,7 +256,7 @@
   "name": "Bahia - Atletico Mineiro",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_bahia-atletico-mineiro_14828552.json"
  },
  {
@@ -216,7 +266,7 @@
   "name": "Remo - Corinthians",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 15,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_remo-corinthians_14828553.json"
  }
 ]
