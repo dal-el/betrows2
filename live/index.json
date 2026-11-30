@@ -26,7 +26,7 @@
   "name": "Manchester City - Leeds United",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-02_manchester-city-leeds-united_95904437.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Hull City - Nottingham Forest",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-02_hull-city-nottingham-forest_95904459.json"
  },
  {
@@ -122,16 +122,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94159062",
-  "name": "US Lecce - Atalanta",
-  "startTime": 1796059800000,
-  "dateStr": "2026-11-30",
-  "marketCount": 107,
-  "file": "serie-a-italy/2026-11-30_us-lecce-atalanta_94159062.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "94159064",
   "name": "Cagliari Calcio - AC Milan",
   "startTime": 1796067900000,
@@ -146,7 +136,7 @@
   "name": "CF Monterrey - Guadalajara Chivas",
   "startTime": 1796169600000,
   "dateStr": "2026-12-02",
-  "marketCount": 82,
+  "marketCount": 75,
   "file": "liga-mx/2026-12-02_cf-monterrey-guadalajara-chivas_96503024.json"
  },
  {
@@ -154,10 +144,10 @@
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96503649",
   "name": "Deportivo Toluca FC - Cruz Azul",
-  "startTime": 1796169600000,
-  "dateStr": "2026-12-02",
-  "marketCount": 80,
-  "file": "liga-mx/2026-12-02_deportivo-toluca-fc-cruz-azul_96503649.json"
+  "startTime": 1796263200000,
+  "dateStr": "2026-12-03",
+  "marketCount": 61,
+  "file": "liga-mx/2026-12-03_deportivo-toluca-fc-cruz-azul_96503649.json"
  },
  {
   "league": "serie-a-brazil",
@@ -166,7 +156,7 @@
   "name": "Athletico PR - Sao Paulo SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "serie-a-brazil/2026-12-03_athletico-pr-sao-paulo-sp_96325041.json"
  },
  {
@@ -176,7 +166,7 @@
   "name": "Remo PA - Corinthians SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "serie-a-brazil/2026-12-03_remo-pa-corinthians-sp_96325042.json"
  },
  {
@@ -206,7 +196,7 @@
   "name": "Cruzeiro MG - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 76,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-mg-internacional-rs_96325045.json"
  },
  {
@@ -216,7 +206,7 @@
   "name": "EC Bahia BA - Clube Atletico MG",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
  },
  {
@@ -226,7 +216,7 @@
   "name": "Gremio RS - Mirassol SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 76,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_gremio-rs-mirassol-sp_96325047.json"
  },
  {
@@ -246,7 +236,7 @@
   "name": "Bragantino SP - Fluminense RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 76,
+  "marketCount": 90,
   "file": "serie-a-brazil/2026-12-03_bragantino-sp-fluminense-rj_96325049.json"
  },
  {
