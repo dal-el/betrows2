@@ -96,18 +96,8 @@
   "name": "Tottenham - Fulham",
   "startTime": 1796328000000,
   "dateStr": "2026-12-03",
-  "marketCount": 8,
-  "file": "premier-league/2026-12-03_tottenham-fulham_14828563.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14780642",
-  "name": "Espanyol - Getafe",
-  "startTime": 1796068800000,
-  "dateStr": "2026-11-30",
   "marketCount": 23,
-  "file": "la-liga/2026-11-30_espanyol-getafe_14780642.json"
+  "file": "premier-league/2026-12-03_tottenham-fulham_14828563.json"
  },
  {
   "league": "la-liga",
@@ -128,16 +118,6 @@
   "dateStr": "2026-12-02",
   "marketCount": 18,
   "file": "la-liga/2026-12-02_real-sociedad-real-madrid_15826464.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14764511",
-  "name": "Cagliari - AC Milan",
-  "startTime": 1796067900000,
-  "dateStr": "2026-11-30",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-11-30_cagliari-ac-milan_14764511.json"
  },
  {
   "league": "serie-a-brazil",
