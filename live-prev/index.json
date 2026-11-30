@@ -146,7 +146,7 @@
   "name": "CF Monterrey - Guadalajara Chivas",
   "startTime": 1796245200000,
   "dateStr": "2026-12-02",
-  "marketCount": 42,
+  "marketCount": 55,
   "file": "liga-mx/2026-12-02_cf-monterrey-guadalajara-chivas_96503024.json"
  },
  {
@@ -156,7 +156,7 @@
   "name": "Deportivo Toluca FC - Cruz Azul",
   "startTime": 1796245200000,
   "dateStr": "2026-12-02",
-  "marketCount": 42,
+  "marketCount": 55,
   "file": "liga-mx/2026-12-02_deportivo-toluca-fc-cruz-azul_96503649.json"
  },
  {
@@ -166,7 +166,7 @@
   "name": "Athletico PR - Sao Paulo SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_athletico-pr-sao-paulo-sp_96325041.json"
  },
  {
@@ -176,7 +176,7 @@
   "name": "Remo PA - Corinthians SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_remo-pa-corinthians-sp_96325042.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "EC Bahia BA - Clube Atletico MG",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Palmeiras SP - Coritiba PR",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_palmeiras-sp-coritiba-pr_96325048.json"
  },
  {

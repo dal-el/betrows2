@@ -16,7 +16,7 @@
   "name": "Chelsea FC - Crystal Palace FC",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-02_chelsea-fc-crystal-palace-fc_95904436.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Vasco da Gama RJ - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 64,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-rj-vitoria-ba_96325044.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "EC Bahia BA - Clube Atletico MG",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 76,
   "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Gremio RS - Mirassol SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 76,
   "file": "serie-a-brazil/2026-12-03_gremio-rs-mirassol-sp_96325047.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Palmeiras SP - Coritiba PR",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 87,
+  "marketCount": 76,
   "file": "serie-a-brazil/2026-12-03_palmeiras-sp-coritiba-pr_96325048.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Santos SP - Botafogo RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 64,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_santos-sp-botafogo-rj_96325073.json"
  }
 ]
