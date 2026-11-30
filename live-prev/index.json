@@ -186,7 +186,7 @@
   "name": "Flamengo RJ - Chapecoense SC",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 49,
+  "marketCount": 62,
   "file": "serie-a-brazil/2026-12-03_flamengo-rj-chapecoense-sc_96325043.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Vasco da Gama RJ - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 64,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-rj-vitoria-ba_96325044.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Cruzeiro MG - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-mg-internacional-rs_96325045.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Gremio RS - Mirassol SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_gremio-rs-mirassol-sp_96325047.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Bragantino SP - Fluminense RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 87,
   "file": "serie-a-brazil/2026-12-03_bragantino-sp-fluminense-rj_96325049.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Santos SP - Botafogo RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 51,
+  "marketCount": 64,
   "file": "serie-a-brazil/2026-12-03_santos-sp-botafogo-rj_96325073.json"
  }
 ]
