@@ -140,16 +140,6 @@
   "file": "serie-a-italy/2026-11-30_cagliari-ac-milan_14764511.json"
  },
  {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14764515",
-  "name": "Lecce - Atalanta",
-  "startTime": 1796059800000,
-  "dateStr": "2026-11-30",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-11-30_lecce-atalanta_14764515.json"
- },
- {
   "league": "serie-a-brazil",
   "leagueName": "Brasileirao Serie A (Βραζιλία)",
   "eventId": "14828543",
