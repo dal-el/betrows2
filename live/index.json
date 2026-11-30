@@ -6,7 +6,7 @@
   "name": "Coventry City - Ipswich Town",
   "startTime": 1796155200000,
   "dateStr": "2026-12-01",
-  "marketCount": 131,
+  "marketCount": 123,
   "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
  },
  {
@@ -142,21 +142,111 @@
  {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96161511",
-  "name": "Guadalajara Chivas - CF Pachuca",
-  "startTime": 1796000820000,
-  "dateStr": "2026-11-30",
-  "marketCount": 89,
-  "file": "liga-mx/2026-11-30_guadalajara-chivas-cf-pachuca_96161511.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96161464",
   "name": "Cruz Azul - Club Leon",
   "startTime": 1796007600000,
   "dateStr": "2026-11-30",
   "marketCount": 89,
   "file": "liga-mx/2026-11-30_cruz-azul-club-leon_96161464.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325041",
+  "name": "Athletico PR - Sao Paulo SP",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_athletico-pr-sao-paulo-sp_96325041.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325042",
+  "name": "Remo PA - Corinthians SP",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_remo-pa-corinthians-sp_96325042.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325043",
+  "name": "Flamengo RJ - Chapecoense SC",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 49,
+  "file": "serie-a-brazil/2026-12-03_flamengo-rj-chapecoense-sc_96325043.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325044",
+  "name": "Vasco da Gama RJ - Vitoria BA",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_vasco-da-gama-rj-vitoria-ba_96325044.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325045",
+  "name": "Cruzeiro MG - Internacional RS",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_cruzeiro-mg-internacional-rs_96325045.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325046",
+  "name": "EC Bahia BA - Clube Atletico MG",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325047",
+  "name": "Gremio RS - Mirassol SP",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_gremio-rs-mirassol-sp_96325047.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325048",
+  "name": "Palmeiras SP - Coritiba PR",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 42,
+  "file": "serie-a-brazil/2026-12-03_palmeiras-sp-coritiba-pr_96325048.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325049",
+  "name": "Bragantino SP - Fluminense RJ",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_bragantino-sp-fluminense-rj_96325049.json"
+ },
+ {
+  "league": "serie-a-brazil",
+  "leagueName": "Brasileirao Serie A (Βραζιλία)",
+  "eventId": "96325073",
+  "name": "Santos SP - Botafogo RJ",
+  "startTime": 1796257800000,
+  "dateStr": "2026-12-03",
+  "marketCount": 51,
+  "file": "serie-a-brazil/2026-12-03_santos-sp-botafogo-rj_96325073.json"
  }
 ]
