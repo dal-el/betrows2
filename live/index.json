@@ -92,16 +92,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92069208",
-  "name": "RCD Espanyol - Getafe CF",
-  "startTime": 1796068800000,
-  "dateStr": "2026-11-30",
-  "marketCount": 108,
-  "file": "la-liga/2026-11-30_rcd-espanyol-getafe-cf_92069208.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "95307815",
   "name": "Real Sociedad - Real Madrid",
   "startTime": 1796234400000,
@@ -118,16 +108,6 @@
   "dateStr": "2026-12-02",
   "marketCount": 101,
   "file": "la-liga/2026-12-02_fc-barcelona-atletico-madrid_95307814.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94159064",
-  "name": "Cagliari Calcio - AC Milan",
-  "startTime": 1796067900000,
-  "dateStr": "2026-11-30",
-  "marketCount": 107,
-  "file": "serie-a-italy/2026-11-30_cagliari-calcio-ac-milan_94159064.json"
  },
  {
   "league": "liga-mx",
