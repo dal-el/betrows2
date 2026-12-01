@@ -56,7 +56,7 @@
   "name": "Brentford FC - Arsenal FC",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-02_brentford-fc-arsenal-fc_95904435.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "EC Bahia BA - Clube Atletico MG",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_ec-bahia-ba-clube-atletico-mg_96325046.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Gremio RS - Mirassol SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_gremio-rs-mirassol-sp_96325047.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Palmeiras SP - Coritiba PR",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 85,
   "file": "serie-a-brazil/2026-12-03_palmeiras-sp-coritiba-pr_96325048.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Bragantino SP - Fluminense RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 80,
   "file": "serie-a-brazil/2026-12-03_bragantino-sp-fluminense-rj_96325049.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "Santos SP - Botafogo RJ",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_santos-sp-botafogo-rj_96325073.json"
  }
 ]
