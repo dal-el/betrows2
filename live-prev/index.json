@@ -186,7 +186,7 @@
   "name": "Athletico PR - Sao Paulo SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 86,
   "file": "serie-a-brazil/2026-12-03_athletico-pr-sao-paulo-sp_96325041.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Remo PA - Corinthians SP",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_remo-pa-corinthians-sp_96325042.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Flamengo RJ - Chapecoense SC",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 89,
+  "marketCount": 56,
   "file": "serie-a-brazil/2026-12-03_flamengo-rj-chapecoense-sc_96325043.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Vasco da Gama RJ - Vitoria BA",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_vasco-da-gama-rj-vitoria-ba_96325044.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Cruzeiro MG - Internacional RS",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 90,
+  "marketCount": 89,
   "file": "serie-a-brazil/2026-12-03_cruzeiro-mg-internacional-rs_96325045.json"
  },
  {
