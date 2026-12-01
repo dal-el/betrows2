@@ -6,7 +6,7 @@
   "name": "Chelsea - Crystal Palace",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_chelsea-crystal-palace_14828557.json"
  },
  {
@@ -16,7 +16,7 @@
   "name": "Hull City - Nottingham Forest",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_hull-city-nottingham-forest_14828559.json"
  },
  {
@@ -26,7 +26,7 @@
   "name": "Liverpool - Sunderland",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_liverpool-sunderland_14828560.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Aston Villa - Everton",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_aston-villa-everton_14828554.json"
  },
  {
@@ -46,7 +46,7 @@
   "name": "Bournemouth - Brighton",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_bournemouth-brighton_14828555.json"
  },
  {
@@ -56,7 +56,7 @@
   "name": "Manchester City - Leeds United",
   "startTime": 1796239800000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_manchester-city-leeds-united_14828561.json"
  },
  {
@@ -66,7 +66,7 @@
   "name": "Brentford - Arsenal",
   "startTime": 1796242500000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-02_brentford-arsenal_14828556.json"
  },
  {
@@ -116,7 +116,7 @@
   "name": "Barcelona - Atletico Madrid",
   "startTime": 1796243400000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "la-liga/2026-12-02_barcelona-atletico-madrid_15826463.json"
  },
  {
@@ -126,7 +126,7 @@
   "name": "Real Sociedad - Real Madrid",
   "startTime": 1796234400000,
   "dateStr": "2026-12-02",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "la-liga/2026-12-02_real-sociedad-real-madrid_15826464.json"
  },
  {
@@ -166,7 +166,7 @@
   "name": "Flamengo - Chapecoense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 20,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_flamengo-chapecoense_14828543.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Palmeiras - Coritiba",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 20,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_palmeiras-coritiba_14828546.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Bragantino - Fluminense",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 20,
+  "marketCount": 17,
   "file": "serie-a-brazil/2026-12-03_bragantino-fluminense_14828547.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Gremio - Mirassol",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_gremio-mirassol_14828549.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Remo - Corinthians",
   "startTime": 1796257800000,
   "dateStr": "2026-12-03",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-brazil/2026-12-03_remo-corinthians_14828553.json"
  }
 ]

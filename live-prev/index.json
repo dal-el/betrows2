@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904463",
-  "name": "Coventry City - Ipswich Town",
-  "startTime": 1796155200000,
-  "dateStr": "2026-12-01",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-01_coventry-city-ipswich-town_95904463.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "95904436",
   "name": "Chelsea FC - Crystal Palace FC",
   "startTime": 1796239800000,
@@ -176,7 +166,7 @@
   "name": "CF Monterrey - Guadalajara Chivas",
   "startTime": 1796353200000,
   "dateStr": "2026-12-04",
-  "marketCount": 89,
+  "marketCount": 97,
   "file": "liga-mx/2026-12-04_cf-monterrey-guadalajara-chivas_96503024.json"
  },
  {
