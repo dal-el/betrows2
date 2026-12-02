@@ -422,8 +422,14 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .refTip .rtNone{color:var(--text-dim);white-space:normal}
 /* Στατιστικά διαιτητή μέσα στο tooltip του "i" (ζητήθηκε 2026-12-02):
    κάρτες / φάουλ / πέναλτι ανά αγώνα — τελευταίοι 10 αγώνες του έναντι λίγκας. */
-.refTip .rtStats{margin-top:8px;display:grid;grid-template-columns:1fr 44px 44px 40px;
-  column-gap:6px;row-gap:3px;align-items:baseline;font-size:11.5px}
+/* ΕΝΑ κοινό πλέγμα για όλα τα μπλοκ του tooltip (στατιστικά, εκτίμηση, γραμμές)
+   ώστε οι αριθμοί να πέφτουν ο ένας κάτω από τον άλλον. */
+.refTip .tGrid{margin-top:8px;display:grid;grid-template-columns:minmax(0,1fr) repeat(4,50px);
+  column-gap:4px;row-gap:4px;align-items:baseline;font-size:11.5px}
+.refTip .tGrid .rtSh{text-align:right;white-space:nowrap}
+.refTip .tGrid .rtSh:first-child{text-align:left}
+.refTip .tGrid .rtL{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.comboTip:has(.refTip){width:min(330px, calc(100vw - 16px));max-height:calc(100vh - 16px);overflow-y:auto}
 .refTip .rtSh{font-family:"IBM Plex Mono",monospace;font-size:8.5px;font-weight:800;letter-spacing:.08em;
   color:var(--text-faint);text-align:right}
 .refTip .rtSh:first-child{text-align:left}
@@ -475,17 +481,16 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .matchBar .mbNoOdds em{font-style:normal;font-size:11px;color:var(--text-faint);white-space:nowrap}
 .refTip .estBlock{margin-top:10px;padding-top:9px;border-top:1px solid var(--border)}
 .refTip .estTitle{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
-.refTip .estGrid{margin-top:6px;display:grid;grid-template-columns:1fr 36px 36px 44px 40px;column-gap:5px;row-gap:3px;
-  align-items:baseline;font-size:11.5px}
-.refTip .estGrid .rtSh{text-align:right}
-.refTip .estGrid .rtSh:first-child{text-align:left}
-.refTip .estLines{margin-top:7px;display:grid;grid-template-columns:62px 1fr 1fr 1fr;column-gap:4px;align-items:center;font-size:11px}
-.refTip .estCell{display:flex;flex-direction:column;align-items:center;line-height:1.15;padding:3px 0;border-radius:6px;
-  background:rgba(255,255,255,.035)}
-.refTip .estCell small{font-family:"IBM Plex Mono",monospace;font-size:8.5px;color:var(--text-faint)}
-.refTip .estCell b{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--text)}
-.refTip .estCell em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--text-dim)}
-:root[data-theme="light"] .refTip .estCell{background:rgba(20,24,40,.05)}
+.refTip .estBook{margin-top:10px;align-items:center}
+.refTip .estBook .estBkHead{display:flex;align-items:center;gap:5px}
+.refTip .estBook .estBkHead .bkLogo{width:14px;height:14px;border-radius:3px}
+.refTip .estOdd{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
+  font-weight:700;color:var(--text);line-height:1.1}
+.refTip .estOdd small{display:block;font-size:8.5px;font-weight:500;color:var(--text-faint)}
+.refTip .estEdge{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
+  font-size:11px;font-weight:800;color:var(--text-dim)}
+.refTip .estEdge.pos{color:var(--accent)}
+.refTip .estEdge.neg{color:var(--rose)}
 .refRank .rrNote{margin:10px 6px 2px;font-size:10.5px;line-height:1.4;color:var(--text-faint)}
 :root[data-theme="light"] .refRank .rrRow:nth-child(even):not(.rrHeadRow){background:rgba(20,24,40,.035)}
 :root[data-theme="light"] .refRankBack{background:rgba(20,24,40,.35)}
@@ -3084,8 +3089,8 @@ function refereeStatsHtml(lg, refStr){
   if(!rows.length)
     return '<div class="atLine">Δεν υπάρχουν ακόμα αγώνες του στο ιστορικό μας για σύγκριση.</div>';
   var defs = [["cards","Κάρτες",1],["fouls","Φάουλ",1],["pens","Πέναλτι",2]];
-  var nMain = 0, html = '<div class="rtStats"><span class="rtSh">ΜΕΣΟΣ ΟΡΟΣ</span><span class="rtSh">ΔΙΑΙΤ.</span>'+
-    '<span class="rtSh">ΛΙΓΚΑ</span><span class="rtSh"></span>';
+  var nMain = 0, html = '<div class="tGrid"><span class="rtSh">ΜΕΣΟΣ ΟΡΟΣ</span><span class="rtSh"></span>'+
+    '<span class="rtSh">ΔΙΑΦ.</span><span class="rtSh">ΔΙΑΙΤ.</span><span class="rtSh">ΛΙΓΚΑ</span>';
   defs.forEach(function(d){
     var rv = refAvg(rows, d[0], 10), lv = leagueRefAvg(lg, d[0]);
     if(d[0] === "cards" && rv) nMain = rv.n;
@@ -3095,8 +3100,8 @@ function refereeStatsHtml(lg, refStr){
       diff = (pc > 0 ? "+" : (pc < 0 ? "−" : "")) + Math.abs(pc) + "%";
     }
     var rTxt = rv ? rv.avg.toFixed(d[2]) + (rv.n < 10 ? '<small>('+rv.n+')</small>' : '') : "—";
-    html += '<span class="rtL">'+d[1]+'</span><span class="rtV">'+rTxt+'</span>'+
-      '<span class="rtV lg">'+(lv ? lv.avg.toFixed(d[2]) : "—")+'</span><span class="rtD">'+diff+'</span>';
+    html += '<span class="rtL">'+d[1]+'</span><span></span><span class="rtD">'+diff+'</span>'+
+      '<span class="rtV">'+rTxt+'</span><span class="rtV lg">'+(lv ? lv.avg.toFixed(d[2]) : "—")+'</span>';
   });
   html += '</div>';
   var pensPending = !refAvg(rows, "pens", 1);
@@ -3204,8 +3209,8 @@ document.addEventListener("click", function(e){
      Κάθε λόγος "τραβιέται" προς το 1 όταν το δείγμα είναι μικρό: (n·x + k)/(n + k).
    Πιθανότητες γραμμών: αρνητική διωνυμική (οι κάρτες έχουν μεγαλύτερη διασπορά από Poisson). */
 var EST_PARAMS = {
-  fouls: {kt:5,  kr:10, a:0.719, b:0.697, c:0.600, rTot:206},
-  cards: {kt:40, kr:40, a:1.054, b:1.037, c:0.978, rTot:47.9}
+  fouls: {kt:5,  kr:10, a:0.719, b:0.697, c:0.600, rTot:206,  rTeam:326},
+  cards: {kt:40, kr:40, a:1.054, b:1.037, c:0.978, rTot:47.9, rTeam:1e6}
 };
 var EST_TEAM_N = 20, EST_REF_N = 30, EST_LEAGUE_N = 380;
 var _estSeasonAvg = null, _estTeamIdx = null, _estLeagueNow = {}, _estCache = {};
@@ -3305,6 +3310,47 @@ function matchEstimate(lg, home, away, refStr){
   });
   return (_estCache[ck] = (out.fouls || out.cards) ? out : null);
 }
+// Οι γραμμές (σύνολο + ανά ομάδα) που δίνει η εταιρεία για ΑΥΤΟΝ τον αγώνα, από
+// τις ίδιες σειρές που διαβάζει η σελίδα: {cards:{tot|h|a:{book:{γραμμή:{over,under}}}}}
+function estMatchKey(x){
+  var s = matchSidesOf(x);
+  return (s.h && s.a) ? x.league+"|"+s.h+"|"+s.a+"|"+(athensDateISO(x.startTime)||"") : null;
+}
+function estBookLines(r){
+  var key = estMatchKey(r), out = {};
+  if(!key) return out;
+  feedRows.forEach(function(x){
+    if((x.category !== "cards" && x.category !== "fouls") || x.lineKind !== "main" || !x.price) return;
+    if(x.side !== "over" && x.side !== "under") return;
+    if(estMatchKey(x) !== key) return;
+    var s = matchSidesOf(x);
+    var who = x.isTotal ? "tot" : (x.team === s.h ? "h" : (x.team === s.a ? "a" : null));
+    if(!who) return;
+    var o = out[x.category] || (out[x.category] = {}), w = o[who] || (o[who] = {});
+    var bk = w[x.book] || (w[x.book] = {}), ln = bk[x.threshold] || (bk[x.threshold] = {});
+    ln[x.side] = x.price;
+  });
+  return out;
+}
+// Γραμμές με ΚΑΙ Over ΚΑΙ Under, οι πιο κοντινές στην εκτίμηση. Stoiximan πρώτα.
+function estPickLines(byBook, mu, howMany){
+  if(!byBook) return null;
+  var books = ["stoiximan","superbet"];
+  for(var i=0;i<books.length;i++){
+    var bk = byBook[books[i]];
+    if(!bk) continue;
+    var ths = Object.keys(bk).map(Number).filter(function(th){ return bk[th].over && bk[th].under; });
+    if(!ths.length) continue;
+    ths.sort(function(a, b){ return Math.abs(a-mu) - Math.abs(b-mu); });
+    ths = ths.slice(0, howMany).sort(function(a, b){ return a-b; });
+    return {book: books[i], lines: ths.map(function(th){ return {th: th, over: bk[th].over, under: bk[th].under}; })};
+  }
+  return null;
+}
+function estEdgeHtml(p, odds){
+  var e = (p - 1/odds) * 100, v = Math.round(e*10)/10;
+  return '<span class="estEdge '+(v > 0 ? "pos" : (v < 0 ? "neg" : ""))+'">'+(v > 0 ? "+" : (v < 0 ? "−" : ""))+Math.abs(v).toFixed(1)+'%</span>';
+}
 function matchEstimateHtml(r, refStr){
   if(!DATA || !DATA.length) return "";
   var sd = matchSidesOf(r);
@@ -3313,9 +3359,9 @@ function matchEstimateHtml(r, refStr){
   var E = matchEstimate(r.league, sd.h, sd.a, refStr);
   if(!E) return '<div class="estBlock"><div class="estTitle">ΕΚΤΙΜΗΣΗ ΑΓΩΝΑ</div>'+
     '<div class="atLine">Δεν υπάρχουν αρκετά δεδομένα για εκτίμηση.</div></div>';
-  var defs = [["fouls","Φάουλ",2],["cards","Κάρτες",1]];
+  var defs = [["cards","Κάρτες","ΚΑΡΤΕΣ",1],["fouls","Φάουλ","ΦΑΟΥΛ",2]];
   var html = '<div class="estBlock"><div class="estTitle">ΕΚΤΙΜΗΣΗ ΑΓΩΝΑ</div>'+
-    '<div class="estGrid"><span class="rtSh"></span><span class="rtSh">ΓΗΠ.</span><span class="rtSh">ΦΙΛ.</span>'+
+    '<div class="tGrid"><span class="rtSh"></span><span class="rtSh">ΓΗΠ.</span><span class="rtSh">ΦΙΛ.</span>'+
     '<span class="rtSh">ΣΥΝΟΛΟ</span><span class="rtSh">ΛΙΓΚΑ</span>';
   defs.forEach(function(d){
     var e = E[d[0]];
@@ -3325,15 +3371,42 @@ function matchEstimateHtml(r, refStr){
       '<span class="rtV lg">'+e.league.toFixed(1)+'</span>';
   });
   html += '</div>';
+  // ---- γραμμές της εταιρείας + EDGE (ίδιος τύπος με τις σειρές: δική μας πιθανότητα − 1/απόδοση)
+  var B = estBookLines(r), anyBook = false;
   defs.forEach(function(d){
-    var e = E[d[0]];
+    var e = E[d[0]], P = EST_PARAMS[d[0]], bl = B[d[0]] || {};
     if(!e) return;
-    var mid = Math.floor(e.tot) + 0.5, lines = [mid - d[2], mid, mid + d[2]];
-    html += '<div class="estLines"><span class="rtL">'+d[1]+' Over</span>'+lines.map(function(ln){
-      var p = estOverProb(e.tot, EST_PARAMS[d[0]].rTot, ln);
-      return '<span class="estCell"><small>'+ln.toFixed(1)+'</small><b>'+Math.round(p*100)+'%</b>'+
-        '<em>'+(p > 0.005 ? (1/p).toFixed(2) : "—")+'</em></span>';
-    }).join("")+'</div>';
+    var parts = [["tot","Σύν.", e.tot, P.rTot, 3], ["h","Γηπ.", e.h, P.rTeam, 1], ["a","Φιλ.", e.a, P.rTeam, 1]];
+    var rows = "", book = null;
+    parts.forEach(function(pt){
+      var pick = estPickLines(bl[pt[0]], pt[2], pt[4]);
+      if(!pick) return;
+      book = book || pick.book;
+      pick.lines.forEach(function(L){
+        var po = estOverProb(pt[2], pt[3], L.th), pu = 1 - po;
+        rows += '<span class="rtL">'+pt[1]+' '+L.th.toFixed(1)+'</span>'+
+          '<span class="estOdd">'+L.over.toFixed(2)+'<small>'+Math.round(po*100)+'%</small></span>'+estEdgeHtml(po, L.over)+
+          '<span class="estOdd">'+L.under.toFixed(2)+'<small>'+Math.round(pu*100)+'%</small></span>'+estEdgeHtml(pu, L.under);
+      });
+    });
+    if(rows){
+      anyBook = true;
+      html += '<div class="tGrid estBook"><span class="rtSh estBkHead">'+d[2]+' '+bookLogoHtml(book, "sm")+'</span>'+
+        '<span class="rtSh">OVER</span><span class="rtSh">EDGE</span><span class="rtSh">UNDER</span><span class="rtSh">EDGE</span>'+
+        rows+'</div>';
+    } else {
+      // Η εταιρεία δεν έχει γραμμές: δίκαιες αποδόσεις γύρω από την εκτίμηση.
+      var mid = Math.floor(e.tot) + 0.5;
+      html += '<div class="tGrid estBook"><span class="rtSh">'+d[2]+' · ΔΙΚΑΙΕΣ</span>'+
+        '<span class="rtSh">OVER</span><span class="rtSh"></span><span class="rtSh">UNDER</span><span class="rtSh"></span>';
+      [mid - d[3], mid, mid + d[3]].forEach(function(th){
+        var po = estOverProb(e.tot, P.rTot, th), pu = 1 - po;
+        html += '<span class="rtL">Σύν. '+th.toFixed(1)+'</span>'+
+          '<span class="estOdd">'+(po > 0.005 ? (1/po).toFixed(2) : "—")+'<small>'+Math.round(po*100)+'%</small></span><span></span>'+
+          '<span class="estOdd">'+(pu > 0.005 ? (1/pu).toFixed(2) : "—")+'<small>'+Math.round(pu*100)+'%</small></span><span></span>';
+      });
+      html += '</div>';
+    }
   });
   var refNote = !refStr ? 'χωρίς διαιτητή (δεν έχει οριστεί ακόμα)' :
     ((E.cards && E.cards.refN) ? 'με τον διαιτητή ('+E.cards.refN+' αγώνες του)' : 'ο διαιτητής δεν έχει ιστορικό — μετράει ουδέτερα');
@@ -3342,8 +3415,9 @@ function matchEstimateHtml(r, refStr){
     var e = E[d[0]];
     return d[1]+': ομάδες '+pct(e.teamPct)+(refStr && e.refN ? ', διαιτητής '+pct(e.refPct) : '');
   }).join(" · ");
-  return html + '<div class="atLine">Σε σχέση με τη λίγκα — '+why+'.<br>Λίγκα + ομάδες + αντίπαλοι, '+refNote+
-    '. Κάτω από κάθε % η δίκαιη απόδοση.</div></div>';
+  return html + '<div class="atLine">Σε σχέση με τη λίγκα — '+why+'.<br>Λίγκα + ομάδες + αντίπαλοι, '+refNote+'. '+
+    (anyBook ? 'Κάτω από κάθε απόδοση η δική μας πιθανότητα· EDGE = δική μας πιθανότητα − πιθανότητα της απόδοσης.' :
+      'Δίκαιη απόδοση = 1 / δική μας πιθανότητα.')+'</div></div>';
 }
 function refereeTipHtml(r){
   var s = matchSidesOf(r);
@@ -5313,11 +5387,15 @@ function showComboTip(anchorEl, html){
     if(left>maxL) left = Math.max(minL, maxL);
     tip.style.left = left+"px";
     // Πάνω από το στοιχείο· αν δεν χωράει (ψηλά στην οθόνη), από κάτω.
-    if(rect.top > tip.offsetHeight + 16){
+    var H = tip.offsetHeight, VH = document.documentElement.clientHeight;
+    if(rect.top > H + 16){
       tip.style.top = (rect.top-8)+"px";
       tip.style.transform = "translateY(-100%)";
-    } else {
+    } else if(VH - rect.bottom > H + 16){
       tip.style.top = (rect.bottom+8)+"px";
+    } else {
+      // Ψηλό tooltip (π.χ. διαιτητή): όσο πιο κοντά γίνεται, μέσα στην οθόνη.
+      tip.style.top = Math.max(8, Math.min(rect.bottom+8, VH - H - 8))+"px";
     }
   }catch(e){}
   function cleanup(){
