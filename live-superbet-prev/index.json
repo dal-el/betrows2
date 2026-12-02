@@ -72,12 +72,42 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14873554",
+  "name": "Everton - Fulham",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 8,
+  "file": "premier-league/2026-12-06_everton-fulham_14873554.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14873558",
   "name": "Nottingham Forest - Brighton",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
   "marketCount": 8,
   "file": "premier-league/2026-12-05_nottingham-forest-brighton_14873558.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14873557",
+  "name": "Newcastle - Sunderland",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 8,
+  "file": "premier-league/2026-12-06_newcastle-sunderland_14873557.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "14873559",
+  "name": "Tottenham - Arsenal",
+  "startTime": 1796574600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 8,
+  "file": "premier-league/2026-12-06_tottenham-arsenal_14873559.json"
  },
  {
   "league": "championship",
@@ -190,6 +220,16 @@
   "file": "championship/2026-12-05_wolves-southampton_14873567.json"
  },
  {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14889062",
+  "name": "Burnley - Preston North End",
+  "startTime": 1796558400000,
+  "dateStr": "2026-12-06",
+  "marketCount": 8,
+  "file": "championship/2026-12-06_burnley-preston-north-end_14889062.json"
+ },
+ {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14889103",
@@ -232,12 +272,52 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889108",
+  "name": "Osasuna - Elche",
+  "startTime": 1796562000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-06_osasuna-elche_14889108.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14889113",
   "name": "Villarreal - Real Sociedad",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
   "marketCount": 6,
   "file": "la-liga/2026-12-05_villarreal-real-sociedad_14889113.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889104",
+  "name": "Athletic Bilbao - Real Madrid",
+  "startTime": 1796570100000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-06_athletic-bilbao-real-madrid_14889104.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889105",
+  "name": "Atletico Madrid - Betis",
+  "startTime": 1796587200000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-06_atletico-madrid-betis_14889105.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889107",
+  "name": "Getafe - Valencia",
+  "startTime": 1796578200000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
  },
  {
   "league": "serie-a-italy",
@@ -272,12 +352,52 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873526",
+  "name": "Genoa - Torino FC",
+  "startTime": 1796556600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-06_genoa-torino-fc_14873526.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873528",
+  "name": "Lazio - Atalanta",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-06_lazio-atalanta_14873528.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
   "eventId": "14873531",
   "name": "Napoli - Lecce",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-05_napoli-lecce_14873531.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873527",
+  "name": "Juventus - Udinese",
+  "startTime": 1796576400000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-06_juventus-udinese_14873527.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873529",
+  "name": "AC Milan - Parma",
+  "startTime": 1796586300000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-06_ac-milan-parma_14873529.json"
  },
  {
   "league": "bundesliga",
@@ -350,6 +470,26 @@
   "file": "bundesliga/2026-12-05_eintracht-frankfurt-werder-bremen_14873505.json"
  },
  {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14873508",
+  "name": "Schalke - Borussia Dortmund",
+  "startTime": 1796567400000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "bundesliga/2026-12-06_schalke-borussia-dortmund_14873508.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14873509",
+  "name": "Elversberg - VfB Stuttgart",
+  "startTime": 1796574600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "bundesliga/2026-12-06_elversberg-vfb-stuttgart_14873509.json"
+ },
+ {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "14873596",
@@ -366,7 +506,7 @@
   "name": "Lille - Auxerre",
   "startTime": 1796487300000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_lille-auxerre_14873597.json"
  },
  {
@@ -376,7 +516,7 @@
   "name": "Toulouse - Paris Saint-Germain",
   "startTime": 1796413500000,
   "dateStr": "2026-12-04",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-04_toulouse-paris-saint-germain_14873608.json"
  },
  {
@@ -396,7 +536,7 @@
   "name": "Paris FC - Le Mans",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans_14873602.json"
  },
  {
@@ -408,6 +548,86 @@
   "dateStr": "2026-12-05",
   "marketCount": 23,
   "file": "ligue-1/2026-12-05_strasbourg-lorient_14873606.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14873599",
+  "name": "Marseille - Nice",
+  "startTime": 1796586300000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "ligue-1/2026-12-06_marseille-nice_14873599.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14873605",
+  "name": "Rennes - Brest",
+  "startTime": 1796573700000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "ligue-1/2026-12-06_rennes-brest_14873605.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14873609",
+  "name": "Troyes - Lyon",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "ligue-1/2026-12-06_troyes-lyon_14873609.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16046941",
+  "name": "Kalamata - Levadiakos",
+  "startTime": 1796562000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-06_kalamata-levadiakos_16046941.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16047204",
+  "name": "Asteras Tripolis - Kifisia",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-06_asteras-tripolis-kifisia_16047204.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16047620",
+  "name": "Panathinaikos - Aris",
+  "startTime": 1796571000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-06_panathinaikos-aris_16047620.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16047711",
+  "name": "OFI - Iraklis",
+  "startTime": 1796572800000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-06_ofi-iraklis_16047711.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16047909",
+  "name": "PAOK - Volos",
+  "startTime": 1796578200000,
+  "dateStr": "2026-12-06",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-06_paok-volos_16047909.json"
  },
  {
   "league": "serie-a-brazil",

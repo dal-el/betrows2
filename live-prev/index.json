@@ -176,7 +176,7 @@
   "name": "FC Bayern Munchen - SC Paderborn 07",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 115,
+  "marketCount": 116,
   "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
@@ -298,6 +298,56 @@
   "dateStr": "2026-12-05",
   "marketCount": 108,
   "file": "ligue-1/2026-12-05_rc-strasbourg-fc-lorient_96104367.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108616",
+  "name": "Kalamata - Levadiakos",
+  "startTime": 1796562000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-06_kalamata-levadiakos_96108616.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108613",
+  "name": "Asteras Tripolis - Kifisia",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-06_asteras-tripolis-kifisia_96108613.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108614",
+  "name": "Panathinaikos - Aris Thessaloniki",
+  "startTime": 1796571000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-06_panathinaikos-aris-thessaloniki_96108614.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108617",
+  "name": "OFI Crete - Iraklis",
+  "startTime": 1796572800000,
+  "dateStr": "2026-12-06",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-06_ofi-crete-iraklis_96108617.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108612",
+  "name": "PAOK - Volos NFC",
+  "startTime": 1796578200000,
+  "dateStr": "2026-12-06",
+  "marketCount": 95,
+  "file": "super-league-greece/2026-12-06_paok-volos-nfc_96108612.json"
  },
  {
   "league": "liga-mx",
