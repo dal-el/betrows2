@@ -276,7 +276,7 @@
   "name": "FC Bayern Munchen - SC Paderborn 07",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 75,
+  "marketCount": 74,
   "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "Lille OSC - Auxerre AJ",
   "startTime": 1796487300000,
   "dateStr": "2026-12-05",
-  "marketCount": 111,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-05_lille-osc-auxerre-aj_96104365.json"
  },
  {
@@ -366,7 +366,7 @@
   "name": "Paris FC - Le Mans UC 72",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans-uc-72_96104347.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "AS Monaco - Angers SCO",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-05_as-monaco-angers-sco_96104348.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "RC Lens - Le Havre AC",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-05_rc-lens-le-havre-ac_96104359.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "RC Strasbourg - FC Lorient",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-05_rc-strasbourg-fc-lorient_96104367.json"
  },
  {
