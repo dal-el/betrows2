@@ -473,6 +473,19 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .refRank .rrAvg{margin:3px 0;border-top:1px dashed var(--border);border-bottom:1px dashed var(--border);border-radius:0}
 .refRank .rrAvg .rrName{color:var(--accent);font-weight:700}
 .matchBar .mbNoOdds em{font-style:normal;font-size:11px;color:var(--text-faint);white-space:nowrap}
+.refTip .estBlock{margin-top:10px;padding-top:9px;border-top:1px solid var(--border)}
+.refTip .estTitle{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
+.refTip .estGrid{margin-top:6px;display:grid;grid-template-columns:1fr 36px 36px 44px 40px;column-gap:5px;row-gap:3px;
+  align-items:baseline;font-size:11.5px}
+.refTip .estGrid .rtSh{text-align:right}
+.refTip .estGrid .rtSh:first-child{text-align:left}
+.refTip .estLines{margin-top:7px;display:grid;grid-template-columns:62px 1fr 1fr 1fr;column-gap:4px;align-items:center;font-size:11px}
+.refTip .estCell{display:flex;flex-direction:column;align-items:center;line-height:1.15;padding:3px 0;border-radius:6px;
+  background:rgba(255,255,255,.035)}
+.refTip .estCell small{font-family:"IBM Plex Mono",monospace;font-size:8.5px;color:var(--text-faint)}
+.refTip .estCell b{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--text)}
+.refTip .estCell em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--text-dim)}
+:root[data-theme="light"] .refTip .estCell{background:rgba(20,24,40,.05)}
 .refRank .rrNote{margin:10px 6px 2px;font-size:10.5px;line-height:1.4;color:var(--text-faint)}
 :root[data-theme="light"] .refRank .rrRow:nth-child(even):not(.rrHeadRow){background:rgba(20,24,40,.035)}
 :root[data-theme="light"] .refRankBack{background:rgba(20,24,40,.35)}
@@ -3180,6 +3193,158 @@ document.addEventListener("click", function(e){
   if(tip && tip._cleanup) tip._cleanup();
   openRefRank(b.getAttribute("data-lg"), b.getAttribute("data-ref"));
 });
+/* ---------- ΕΚΤΙΜΗΣΗ ΦΑΟΥΛ / ΚΑΡΤΩΝ ΑΓΩΝΑ (2026-12-02) ----------
+   Τύπος που βγήκε από backtest σε ~6.000 αγώνες (εκπαίδευση 2019-24, έλεγχος
+   2024-26, ίδιος για όλες τις λίγκες — τα βάρη ανά λίγκα δεν βελτίωναν τίποτα):
+     εκτίμηση ομάδας = Λ × (1 + a·(Ο−1) + b·(Α−1) + c·(Δ−1))
+       Λ = μέσος όρος λίγκας για την πλευρά (γηπεδούχος/φιλοξενούμενος), τελ. 380 αγώνες
+       Ο = πόσο πάνω/κάτω από τη λίγκα ΚΑΝΕΙ η ομάδα (τελ. 20 αγώνες της)
+       Α = πόσο πάνω/κάτω από τη λίγκα ΠΡΟΚΑΛΕΙ ο αντίπαλος (του κάνουν οι αντίπαλοί του)
+       Δ = πόσο πάνω/κάτω από τη λίγκα βγαίνουν τα ματς του διαιτητή (τελ. 30)
+     Κάθε λόγος "τραβιέται" προς το 1 όταν το δείγμα είναι μικρό: (n·x + k)/(n + k).
+   Πιθανότητες γραμμών: αρνητική διωνυμική (οι κάρτες έχουν μεγαλύτερη διασπορά από Poisson). */
+var EST_PARAMS = {
+  fouls: {kt:5,  kr:10, a:0.719, b:0.697, c:0.600, rTot:206},
+  cards: {kt:40, kr:40, a:1.054, b:1.037, c:0.978, rTot:47.9}
+};
+var EST_TEAM_N = 20, EST_REF_N = 30, EST_LEAGUE_N = 380;
+var _estSeasonAvg = null, _estTeamIdx = null, _estLeagueNow = {}, _estCache = {};
+function estVals(m, s){
+  if(s === "fouls") return (m.hf == null || m.af == null) ? null : [m.hf, m.af];
+  var h = cardCount(m, "h"), a = cardCount(m, "a");
+  return (h == null || a == null) ? null : [h, a];
+}
+function estByDateDesc(a, b){ return a.d < b.d ? 1 : (a.d > b.d ? -1 : 0); }
+// Μέσος όρος λίγκας ανά σεζόν και πλευρά — για να συγκρίνουμε κάθε ΠΑΛΙΟ αγώνα
+// με τη λίγκα της εποχής του (ομάδες που ανέβηκαν/έπεσαν κατηγορία κ.λπ.).
+function estSeasonAvg(lg, season, s){
+  if(!_estSeasonAvg){
+    _estSeasonAvg = {};
+    DATA.forEach(function(m){
+      ["fouls","cards"].forEach(function(st){
+        var v = estVals(m, st); if(!v) return;
+        [m.lg+"|"+m.s+"|"+st, m.lg+"|*|"+st].forEach(function(k){
+          var e = _estSeasonAvg[k] || (_estSeasonAvg[k] = {h:0, a:0, n:0});
+          e.h += v[0]; e.a += v[1]; e.n++;
+        });
+      });
+    });
+  }
+  var e = _estSeasonAvg[lg+"|"+season+"|"+s];
+  if(!e || e.n < 60) e = _estSeasonAvg[lg+"|*|"+s];
+  return e ? {h: e.h/e.n, a: e.a/e.n} : null;
+}
+function estLeagueNow(lg, s){
+  var k = lg+"|"+s;
+  if(_estLeagueNow[k] !== undefined) return _estLeagueNow[k];
+  var rows = DATA.filter(function(m){ return m.lg === lg && estVals(m, s); }).sort(estByDateDesc).slice(0, EST_LEAGUE_N);
+  if(rows.length < 50) return (_estLeagueNow[k] = null);
+  var h = 0, a = 0;
+  rows.forEach(function(m){ var v = estVals(m, s); h += v[0]; a += v[1]; });
+  return (_estLeagueNow[k] = {h: h/rows.length, a: a/rows.length, n: rows.length});
+}
+function estTeamRows(lg, name){
+  if(!_estTeamIdx){
+    _estTeamIdx = {};
+    DATA.forEach(function(m){
+      var g = refGroupOf(m.lg);
+      [m.h, m.a].forEach(function(tm){ (_estTeamIdx[g+"|"+tm] = _estTeamIdx[g+"|"+tm] || []).push(m); });
+    });
+    Object.keys(_estTeamIdx).forEach(function(k){ _estTeamIdx[k].sort(estByDateDesc); });
+  }
+  return _estTeamIdx[refGroupOf(lg)+"|"+name] || [];
+}
+// {own: μ.ο. λόγου "κάνει", drawn: μ.ο. λόγου "του κάνουν", n}
+function estTeamRatios(lg, name, s){
+  var rows = estTeamRows(lg, name), so = 0, sd = 0, n = 0;
+  for(var i=0;i<rows.length && n<EST_TEAM_N;i++){
+    var m = rows[i], v = estVals(m, s), L = v && estSeasonAvg(m.lg, m.s, s);
+    if(!v || !L || !L.h || !L.a) continue;
+    var home = m.h === name;
+    so += home ? v[0]/L.h : v[1]/L.a;
+    sd += home ? v[1]/L.a : v[0]/L.h;
+    n++;
+  }
+  return n ? {own: so/n, drawn: sd/n, n: n} : null;
+}
+function estRefRatio(lg, refStr, s){
+  if(!refStr) return null;
+  var rows = refereeRows(lg, refStr), sum = 0, n = 0;
+  for(var i=0;i<rows.length && n<EST_REF_N;i++){
+    var m = rows[i], v = estVals(m, s), L = v && estSeasonAvg(m.lg, m.s, s);
+    if(!v || !L || !(L.h + L.a)) continue;
+    sum += (v[0]+v[1]) / (L.h+L.a); n++;
+  }
+  return n ? {r: sum/n, n: n} : null;
+}
+function estShrink(x, n, k){ return (n*x + k) / (n + k); }
+// P(X > line) για αρνητική διωνυμική με μέσο mu και παράμετρο r.
+function estOverProb(mu, r, line){
+  var k = Math.floor(line), q = r/(r+mu), term = Math.exp(r*Math.log(q)), cdf = term;
+  for(var i=0;i<k;i++){ term *= (i+r)/(i+1) * (mu/(r+mu)); cdf += term; }
+  return Math.max(0, Math.min(1, 1 - cdf));
+}
+function matchEstimate(lg, home, away, refStr){
+  var ck = [lg, home, away, refStr||""].join("|");
+  if(_estCache[ck] !== undefined) return _estCache[ck];
+  var out = {};
+  ["fouls","cards"].forEach(function(s){
+    var P = EST_PARAMS[s], L = estLeagueNow(lg, s);
+    var th = estTeamRatios(lg, home, s), ta = estTeamRatios(lg, away, s);
+    if(!L || !th || !ta) return;
+    var rf = estRefRatio(lg, refStr, s);
+    var tH = estShrink(th.own, th.n, P.kt), dH = estShrink(th.drawn, th.n, P.kt);
+    var tA = estShrink(ta.own, ta.n, P.kt), dA = estShrink(ta.drawn, ta.n, P.kt);
+    var r = rf ? estShrink(rf.r, rf.n, P.kr) : 1;
+    var mh = L.h * (1 + P.a*(tH-1) + P.b*(dA-1) + P.c*(r-1));
+    var ma = L.a * (1 + P.a*(tA-1) + P.b*(dH-1) + P.c*(r-1));
+    mh = Math.max(0.05, mh); ma = Math.max(0.05, ma);
+    var refAdd = (L.h + L.a) * P.c * (r - 1);   // πόσο προσθέτει/αφαιρεί ο διαιτητής στο σύνολο
+    out[s] = {h: mh, a: ma, tot: mh+ma, league: L.h+L.a, refN: rf ? rf.n : 0, hn: th.n, an: ta.n,
+      teamPct: (mh + ma - refAdd - (L.h + L.a)) / (L.h + L.a), refPct: refAdd / (L.h + L.a)};
+  });
+  return (_estCache[ck] = (out.fouls || out.cards) ? out : null);
+}
+function matchEstimateHtml(r, refStr){
+  if(!DATA || !DATA.length) return "";
+  var sd = matchSidesOf(r);
+  if(!sd.h || !sd.a) return '<div class="estBlock"><div class="estTitle">ΕΚΤΙΜΗΣΗ ΑΓΩΝΑ</div>'+
+    '<div class="atLine">Δεν βρέθηκε ιστορικό για τις ομάδες αυτού του αγώνα.</div></div>';
+  var E = matchEstimate(r.league, sd.h, sd.a, refStr);
+  if(!E) return '<div class="estBlock"><div class="estTitle">ΕΚΤΙΜΗΣΗ ΑΓΩΝΑ</div>'+
+    '<div class="atLine">Δεν υπάρχουν αρκετά δεδομένα για εκτίμηση.</div></div>';
+  var defs = [["fouls","Φάουλ",2],["cards","Κάρτες",1]];
+  var html = '<div class="estBlock"><div class="estTitle">ΕΚΤΙΜΗΣΗ ΑΓΩΝΑ</div>'+
+    '<div class="estGrid"><span class="rtSh"></span><span class="rtSh">ΓΗΠ.</span><span class="rtSh">ΦΙΛ.</span>'+
+    '<span class="rtSh">ΣΥΝΟΛΟ</span><span class="rtSh">ΛΙΓΚΑ</span>';
+  defs.forEach(function(d){
+    var e = E[d[0]];
+    if(!e) return;
+    html += '<span class="rtL">'+d[1]+'</span><span class="rtV lg">'+e.h.toFixed(1)+'</span>'+
+      '<span class="rtV lg">'+e.a.toFixed(1)+'</span><span class="rtV">'+e.tot.toFixed(1)+'</span>'+
+      '<span class="rtV lg">'+e.league.toFixed(1)+'</span>';
+  });
+  html += '</div>';
+  defs.forEach(function(d){
+    var e = E[d[0]];
+    if(!e) return;
+    var mid = Math.floor(e.tot) + 0.5, lines = [mid - d[2], mid, mid + d[2]];
+    html += '<div class="estLines"><span class="rtL">'+d[1]+' Over</span>'+lines.map(function(ln){
+      var p = estOverProb(e.tot, EST_PARAMS[d[0]].rTot, ln);
+      return '<span class="estCell"><small>'+ln.toFixed(1)+'</small><b>'+Math.round(p*100)+'%</b>'+
+        '<em>'+(p > 0.005 ? (1/p).toFixed(2) : "—")+'</em></span>';
+    }).join("")+'</div>';
+  });
+  var refNote = !refStr ? 'χωρίς διαιτητή (δεν έχει οριστεί ακόμα)' :
+    ((E.cards && E.cards.refN) ? 'με τον διαιτητή ('+E.cards.refN+' αγώνες του)' : 'ο διαιτητής δεν έχει ιστορικό — μετράει ουδέτερα');
+  var pct = function(x){ var v = Math.round(x*100); return (v > 0 ? "+" : (v < 0 ? "−" : "±")) + Math.abs(v) + "%"; };
+  var why = defs.filter(function(d){ return E[d[0]]; }).map(function(d){
+    var e = E[d[0]];
+    return d[1]+': ομάδες '+pct(e.teamPct)+(refStr && e.refN ? ', διαιτητής '+pct(e.refPct) : '');
+  }).join(" · ");
+  return html + '<div class="atLine">Σε σχέση με τη λίγκα — '+why+'.<br>Λίγκα + ομάδες + αντίπαλοι, '+refNote+
+    '. Κάτω από κάθε % η δίκαιη απόδοση.</div></div>';
+}
 function refereeTipHtml(r){
   var s = matchSidesOf(r);
   var pair = (s.h || r.matchHome || "")+" – "+(s.a || r.matchAway || "");
@@ -3201,6 +3366,7 @@ function refereeTipHtml(r){
       body += refereeStatsHtml(r.league, x.ref);
     }
   }
+  if(REFEREES !== null) body += matchEstimateHtml(r, (x && x.ref) || null);
   return '<div class="alsoTip refTip"><div class="atHead"><span>ΔΙΑΙΤΗΤΗΣ ΑΓΩΝΑ</span></div>'+body+
     '<div class="atLine">'+escAttr(pair)+(when ? ' · '+escAttr(when) : '')+'</div></div>';
 }
