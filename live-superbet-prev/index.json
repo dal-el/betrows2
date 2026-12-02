@@ -386,7 +386,7 @@
   "name": "Bayern Munich - Paderborn",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 18,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-04_bayern-munich-paderborn_14873501.json"
  },
  {
@@ -466,7 +466,7 @@
   "name": "Lille - Auxerre",
   "startTime": 1796487300000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_lille-auxerre_14873597.json"
  },
  {

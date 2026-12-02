@@ -282,6 +282,16 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889110",
+  "name": "Racing Santander - Deportivo de A Coruna",
+  "startTime": 1796475600000,
+  "dateStr": "2026-12-05",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-05_racing-santander-deportivo-de-a-coruna_14889110.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "15826463",
   "name": "Barcelona - Atletico Madrid",
   "startTime": 1796243400000,
@@ -292,22 +302,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15826464",
-  "name": "Real Sociedad - Real Madrid",
-  "startTime": 1796234400000,
-  "dateStr": "2026-12-02",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-02_real-sociedad-real-madrid_15826464.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889110",
-  "name": "Racing Santander - Deportivo de A Coruna",
-  "startTime": 1796475600000,
+  "eventId": "14889106",
+  "name": "Barcelona - Celta Vigo",
+  "startTime": 1796500800000,
   "dateStr": "2026-12-05",
   "marketCount": 6,
-  "file": "la-liga/2026-12-05_racing-santander-deportivo-de-a-coruna_14889110.json"
+  "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
  },
  {
   "league": "la-liga",
@@ -328,16 +328,6 @@
   "dateStr": "2026-12-05",
   "marketCount": 6,
   "file": "la-liga/2026-12-05_villarreal-real-sociedad_14889113.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889106",
-  "name": "Barcelona - Celta Vigo",
-  "startTime": 1796500800000,
-  "dateStr": "2026-12-05",
-  "marketCount": 6,
-  "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
  },
  {
   "league": "serie-a-italy",
@@ -446,7 +436,7 @@
   "name": "Eintracht Frankfurt - Werder Bremen",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_eintracht-frankfurt-werder-bremen_14873505.json"
  },
  {

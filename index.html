@@ -472,6 +472,7 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .refRank .rrRow.me .rrName{font-weight:700}
 .refRank .rrAvg{margin:3px 0;border-top:1px dashed var(--border);border-bottom:1px dashed var(--border);border-radius:0}
 .refRank .rrAvg .rrName{color:var(--accent);font-weight:700}
+.matchBar .mbNoOdds em{font-style:normal;font-size:11px;color:var(--text-faint);white-space:nowrap}
 .refRank .rrNote{margin:10px 6px 2px;font-size:10.5px;line-height:1.4;color:var(--text-faint)}
 :root[data-theme="light"] .refRank .rrRow:nth-child(even):not(.rrHeadRow){background:rgba(20,24,40,.035)}
 :root[data-theme="light"] .refRankBack{background:rgba(20,24,40,.35)}
@@ -2851,6 +2852,11 @@ function matchBarHtml(r){
       ["1","X","2"].map(function(k){
         return '<span class="mbO"><i>'+k+'</i><b>'+x.o[k].toFixed(2)+'</b></span>';
       }).join("")+'</span>';
+  } else {
+    // Ο αγώνας υπάρχει μόνο στη Superbet: η Stoiximan δεν τον έχει ανοίξει ακόμα
+    // στο πρόγραμμά της (βγάζει την επόμενη αγωνιστική όταν τελειώσει η τρέχουσα).
+    odds = '<span class="mbOdds mbNoOdds" title="Η Stoiximan δεν έχει ακόμα αποδόσεις 1Χ2 για αυτόν τον αγώνα">'+
+      bookLogoHtml("stoiximan", "sm")+'<em>1Χ2 όχι ακόμα</em></span>';
   }
   return '<div class="mbTeams">'+av(hn, !!s.h)+'<span class="mbName">'+escAttr(hn)+'</span>'+
       '<span class="vs">–</span>'+av(an, !!s.a)+'<span class="mbName">'+escAttr(an)+'</span></div>'+
