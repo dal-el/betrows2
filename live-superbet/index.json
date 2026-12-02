@@ -286,7 +286,7 @@
   "name": "Barcelona - Atletico Madrid",
   "startTime": 1796243400000,
   "dateStr": "2026-12-02",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "la-liga/2026-12-02_barcelona-atletico-madrid_15826463.json"
  },
  {
@@ -346,7 +346,7 @@
   "name": "Bologna - AS Roma",
   "startTime": 1796413500000,
   "dateStr": "2026-12-04",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-04_bologna-as-roma_14873523.json"
  },
  {
@@ -486,7 +486,7 @@
   "name": "Monaco - Angers",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-05_monaco-angers_14873600.json"
  },
  {
@@ -496,7 +496,7 @@
   "name": "Paris FC - Le Mans",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans_14873602.json"
  },
  {
