@@ -384,6 +384,50 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .alsoTip .atOdds{flex:none;font-family:"IBM Plex Mono",monospace;font-weight:800;font-size:13px;color:var(--text)}
 .alsoTip .atRow.best .atOdds{color:var(--accent)}
 .alsoTip .atLine{margin-top:8px;font-size:10.5px;color:var(--text-faint);line-height:1.4}
+/* ---------- ΣΕΙΡΑ ΑΓΩΝΑ (ζητήθηκε 2026-12-02): ζευγάρι + 1Χ2 + "i" διαιτητή ----------
+   Ξεχωριστό στοιχείο ΑΜΕΣΩΣ κάτω από το .row-head (ΟΧΙ μέσα του), ώστε:
+   - να μην αλλάζει τίποτα στη διάταξη της κεφαλίδας ούτε στις θέσεις των
+     BB / φωτιά / + (είναι absolute ως προς το .row-head),
+   - να μένει ορατό όταν ανοίγει το drawer (το drawer μπαίνει ΜΕΤΑ από αυτό).
+   Το "i" τέρμα δεξιά, στην ίδια κάθετη με τα κουμπιά της κάρτας. */
+.matchBar{display:flex;align-items:center;gap:10px;min-height:32px;padding:5px 13px 7px 16px;cursor:pointer;
+  border-top:1px solid rgba(255,255,255,.055);font-size:12px;line-height:1.2}
+.mbTeams{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;
+  color:var(--text-dim);font-weight:600}
+.mbTeams .mbName{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.mbTeams .vs{color:var(--text-faint);font-weight:400;flex:none}
+.matchBar .avatar{width:18px;height:18px;font-size:7px;margin:0;vertical-align:0;box-shadow:none}
+.mbOdds{flex:none;display:flex;align-items:center;gap:4px}
+.mbOdds .bkLogo{margin-right:2px}
+.mbO{display:inline-flex;align-items:baseline;gap:4px;padding:2px 7px;border:1px solid var(--border);
+  border-radius:var(--radius-pill);background:var(--surface-2);font-family:"IBM Plex Mono",monospace;
+  font-size:10.5px;line-height:1.4;font-variant-numeric:tabular-nums}
+.mbO i{font-style:normal;font-size:9px;font-weight:800;color:var(--text-faint)}
+.mbO b{font-weight:700;color:var(--text)}
+.mbInfo{flex:none;width:20px;height:20px;border-radius:50%;padding:0;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--surface-2);border:1px solid var(--border);color:var(--text-faint);
+  font-size:12px;font-style:italic;font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1}
+.mbInfo:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.refTip .rtCountry{flex:none;font-size:11px;color:var(--text-faint)}
+/* Οριζόντια οθόνη (≥601px): ζευγάρι + 1Χ2 ΜΑΖΙ στο κέντρο, όχι στις δύο άκρες
+   (ζητήθηκε 2026-12-02)· το "i" μένει τέρμα δεξιά. */
+@media(min-width:601px){
+  .matchBar{gap:0}
+  .mbTeams{flex:0 1 auto;margin-left:auto}
+  .mbOdds{margin-left:18px;margin-right:auto}
+  .mbInfo{margin-left:10px}
+}
+:root[data-theme="light"] .matchBar{border-top-color:rgba(20,24,40,.08)}
+.refTip .rtNone{color:var(--text-dim);white-space:normal}
+/* Κινητό: χωρίς σήματα/λογότυπο, ώστε να χωράνε τα ονόματα δίπλα στο 1Χ2. */
+@media(max-width:600px){
+  .matchBar{gap:7px;padding:5px 13px 7px 12px}
+  .matchBar .avatar,.mbOdds .bkLogo{display:none}
+  .mbTeams{gap:4px;font-size:11.5px}
+  .mbOdds{gap:3px}
+  .mbO{padding:2px 5px;gap:3px}
+}
 #bookSeg button{display:inline-flex;align-items:center;gap:5px}
 /* Δικό της κουμπί στη μπάρα — με το teal accent, ώστε να ξεχωρίζει ως
    "σελίδα" και όχι ως φίλτρο. */
@@ -849,7 +893,16 @@ body.smPageOn .smOpenBtn{display:none}
 .bar.miss{background:var(--rose);opacity:.6}
 .bar-x{font-size:9px;line-height:12px;color:var(--text-faint);font-family:"IBM Plex Mono",monospace;white-space:nowrap}
 .bar-x b{color:var(--text-faint);font-weight:600;margin-left:2px}
-.bar-crest{margin-top:2px}
+.bar-crest{margin-top:2px;position:relative}
+/* Κόκκινη κάρτα στον αγώνα (ζητήθηκε 2026-12-02): κόκκινη υπογράμμιση κάτω από
+   το σήμα. position:absolute μέσα στο κενό (gap 4px) ανάμεσα σε σήμα και όνομα,
+   ώστε να μη μετακινεί ΤΙΠΟΤΑ — τα σήματα μένουν όλα στην ίδια ευθεία. */
+.bar-crest.rc::after{content:"";position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);
+  width:22px;height:3px;border-radius:2px;background:#ef4444;box-shadow:0 0 6px rgba(239,68,68,.75);pointer-events:none}
+.rcLine{margin-top:6px;font-size:12px;color:var(--text-dim);line-height:1.6}
+.rcIcon{display:inline-block;width:8px;height:11px;border-radius:2px;background:#ef4444;vertical-align:-1px;margin-right:5px}
+.rcItem{white-space:nowrap}
+.rcPlayer{color:var(--text-faint)}
 .bar-crest .avatar{width:27px;height:27px;margin:0;vertical-align:middle;box-shadow:0 0 0 1px var(--border);font-size:10.5px}
 .bar-detail{margin-top:12px;padding:10px 12px;background:var(--surface-3);border-radius:var(--radius-sm);font-size:12.5px;color:var(--text-dim)}
 .bar-detail b{color:var(--text)}
@@ -1316,7 +1369,7 @@ body.bbPageOn .unresolved{display:none !important}
 .themeToggle svg{width:16px;height:16px;flex:none}
 .themeToggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .header-right{margin-left:auto}
-:root[data-theme="light"] :is(.hp,.pill,.side-tag,.price-chip,.altTag,.bookAlt,.alsoBtn,.lmChip,.bbKind,.bbLeg,.bbPick,.bbHot,.bbSlipLeg .sd){
+:root[data-theme="light"] :is(.hp,.pill,.side-tag,.price-chip,.altTag,.bookAlt,.alsoBtn,.lmChip,.mbO,.bbKind,.bbLeg,.bbPick,.bbHot,.bbSlipLeg .sd){
   /* Same translucent dark fill composited over the original dark card, never over cream. */
   --surface-2:linear-gradient(#111627cc,#111627cc),#0b0f1c;--border:#232a48;--text:#f4f7ff;--text-dim:#9aa3c7;--text-faint:#5f6890;
 }
@@ -1632,6 +1685,11 @@ var homeAwaySplitOn = false;
 // _oppInfo, ΚΑΙ τα L5-L20 badges) το αντανακλά αμέσως — ζητήθηκε ρητά 2026-09-17.
 var lastFillGlobalOn = false;
 var feedRows = [];
+// 1Χ2 ανά αγώνα, από την αγορά "Match Result" κάθε εταιρείας (βλ. record1x2).
+var MATCH_1X2 = {}, MATCH_1X2_BY_TEAMS = {};
+// Διαιτητές επόμενων αγώνων (referees.json, από fetch_referees.py / API-Football).
+// null = δεν έχει φορτώσει ακόμα, [] = δεν υπάρχει αρχείο/στοιχεία.
+var REFEREES = null, REFEREES_UPDATED = null;
 /* ---------- ΔΕΥΤΕΡΗ ΕΤΑΙΡΕΙΑ: SUPERBET (ζητήθηκε ρητά 2026-10-10) ----------
    Το live/ είναι η Stoiximan (fetch_stoiximan.py) και το live-superbet/ η
    Superbet (fetch_superbet.py). Ο δεύτερος fetcher γράφει ΙΔΙΑ δομή JSON και
@@ -2655,6 +2713,132 @@ function altTagHtml(r){
     : "";
 }
 
+/* ---------- ΣΕΙΡΑ ΑΓΩΝΑ: ζευγάρι + 1Χ2 + διαιτητής (2026-12-02) ---------- */
+var ONE_X_TWO_NAMES = {"match result":1, "final result":1, "1x2":1, "full time result":1, "τελικό αποτέλεσμα":1};
+function extract1x2(markets){
+  for(var i=0;i<(markets||[]).length;i++){
+    var m = markets[i], nm = String(m.name||"").trim().toLowerCase();
+    if(m.type!=="MRES" && !ONE_X_TWO_NAMES[nm]) continue;
+    var o = {};
+    (m.selections||[]).forEach(function(sel){
+      var k = String(sel.name||"").trim().toUpperCase(), p = +sel.price;
+      if((k==="1"||k==="X"||k==="2") && isFinite(p) && p>1) o[k] = p;
+    });
+    if(o["1"] && o["X"] && o["2"]) return o;
+  }
+  return null;
+}
+function record1x2(root, book, home, away, homeR, awayR){
+  // ΜΟΝΟ Stoiximan (ζητήθηκε 2026-12-02): το σετ της δίνει τη γενική εικόνα.
+  if(book !== "stoiximan") return;
+  var o = extract1x2(root.markets);
+  if(!o) return;
+  var rec = {book:book, o:o};
+  MATCH_1X2[book+"|"+(home.name||"")+"|"+(away.name||"")] = rec;
+  if(homeR && awayR && homeR.league===awayR.league){
+    var k = homeR.league+"|"+homeR.name+"|"+awayR.name+"|"+(athensDateISO(root.startTime)||"");
+    (MATCH_1X2_BY_TEAMS[k] = MATCH_1X2_BY_TEAMS[k] || {})[book] = rec;
+  }
+}
+// Εντός / εκτός ΟΠΩΣ στο ιστορικό (ίδια ονόματα με την υπόλοιπη κάρτα).
+function matchSidesOf(r){
+  if(r.isTotal) return {h:r.homeTeam||null, a:r.awayTeam||null};
+  if(r.ownVenue==="home") return {h:r.team||null, a:r.opponent||null};
+  if(r.ownVenue==="away") return {h:r.opponent||null, a:r.team||null};
+  return {h:null, a:null};
+}
+// Πάντα το 1Χ2 της Stoiximan — και σε κάρτες της Superbet (βρίσκεται από τις
+// ομάδες + την ημέρα του αγώνα).
+function match1x2For(r){
+  if((r.book||"stoiximan") === "stoiximan"){
+    var own = MATCH_1X2["stoiximan|"+(r.matchHome||"")+"|"+(r.matchAway||"")];
+    if(own) return own;
+  }
+  var s = matchSidesOf(r);
+  if(!s.h || !s.a) return null;
+  var byT = MATCH_1X2_BY_TEAMS[r.league+"|"+s.h+"|"+s.a+"|"+(athensDateISO(r.startTime)||"")];
+  return (byT && byT.stoiximan) || null;
+}
+function loadReferees(){
+  return fetch("referees.json", {cache:"no-store"})
+    .then(function(res){ return res.ok ? res.json() : null; })
+    .then(function(j){ REFEREES = (j && j.fixtures) || []; REFEREES_UPDATED = (j && j.updated) || null; })
+    .catch(function(){ REFEREES = []; });
+}
+// Ίδια λίγκα, ώρα έναρξης ±3 ώρες και τουλάχιστον μία ομάδα ίδια (ή ίδιο
+// "χαλαρό" όνομα όπως το γράφει το API) — με αυτά τα τρία δεν μπερδεύεται αγώνας.
+function refereeFor(r){
+  if(!REFEREES || !REFEREES.length) return null;
+  var s = matchSidesOf(r), t = r.startTime || 0, found = null;
+  var lkH = looseTeamKey(r.matchHome||""), lkA = looseTeamKey(r.matchAway||"");
+  var near = function(a, b){ return !!(a && b && (a.indexOf(b)>=0 || b.indexOf(a)>=0)); };
+  REFEREES.forEach(function(x){
+    if(found || x.lg!==r.league) return;
+    if(t && x.t && Math.abs(x.t - t) > 3*3600*1000) return;
+    var hit = (s.h && x.h===s.h) || (s.a && x.a===s.a) ||
+              near(lkH, looseTeamKey(x.hr||"")) || near(lkA, looseTeamKey(x.ar||""));
+    if(hit) found = x;
+  });
+  return found;
+}
+function matchBarHtml(r){
+  var s = matchSidesOf(r);
+  var hn = s.h || r.matchHome || "", an = s.a || r.matchAway || "";
+  if(!hn || !an) return "";
+  var av = function(n, known){ return avatarHtml(n, known ? r.league : null); };
+  var x = match1x2For(r), odds = "";
+  if(x){
+    odds = '<span class="mbOdds" title="'+escAttr("1Χ2 · "+bookLabel(x.book))+'">'+bookLogoHtml(x.book, "sm")+
+      ["1","X","2"].map(function(k){
+        return '<span class="mbO"><i>'+k+'</i><b>'+x.o[k].toFixed(2)+'</b></span>';
+      }).join("")+'</span>';
+  }
+  return '<div class="mbTeams">'+av(hn, !!s.h)+'<span class="mbName">'+escAttr(hn)+'</span>'+
+      '<span class="vs">–</span>'+av(an, !!s.a)+'<span class="mbName">'+escAttr(an)+'</span></div>'+
+    odds+
+    '<button type="button" class="mbInfo" aria-label="Διαιτητής αγώνα" title="Διαιτητής αγώνα">i</button>';
+}
+function refereeTipHtml(r){
+  var s = matchSidesOf(r);
+  var pair = (s.h || r.matchHome || "")+" – "+(s.a || r.matchAway || "");
+  var when = fmtMatchTime(r.startTime);
+  var none = function(t){ return '<div class="atRow"><span class="atName rtNone">'+t+'</span></div>'; };
+  var body;
+  if(REFEREES === null) body = none("Φόρτωση…");
+  else {
+    var x = refereeFor(r);
+    if(!x) body = none("Δεν υπάρχουν ακόμα στοιχεία διαιτητή για αυτόν τον αγώνα");
+    else if(!x.ref) body = none("Δεν έχει ανακοινωθεί ακόμα");
+    else {
+      var parts = String(x.ref).split(/,\s*/);
+      body = '<div class="atRow best"><span class="atName">'+escAttr(parts[0])+'</span>'+
+        (parts.length>1 ? '<span class="rtCountry">'+escAttr(parts.slice(1).join(", "))+'</span>' : '')+'</div>';
+    }
+  }
+  return '<div class="alsoTip refTip"><div class="atHead"><span>ΔΙΑΙΤΗΤΗΣ ΑΓΩΝΑ</span></div>'+body+
+    '<div class="atLine">'+escAttr(pair)+(when ? ' · '+escAttr(when) : '')+'</div></div>';
+}
+// Η σειρά είναι ΑΔΕΡΦΟ στοιχείο της κεφαλίδας: κλικ πάνω της κάνει ό,τι και
+// κλικ στην κεφαλίδα (άνοιγμα/κλείσιμο drawer), εκτός από το "i".
+function renderMatchBar(r, head){
+  var html = matchBarHtml(r);
+  if(!html) return null;
+  var bar = document.createElement("div");
+  bar.className = "matchBar";
+  bar.innerHTML = html;
+  bar.addEventListener("click", function(e){
+    var ib = e.target.closest ? e.target.closest(".mbInfo") : null;
+    if(ib){
+      e.stopPropagation();
+      if(REFEREES === null) loadReferees().then(function(){ showComboTip(ib, refereeTipHtml(r)); });
+      else showComboTip(ib, refereeTipHtml(r));
+      return;
+    }
+    head.click();
+  });
+  return bar;
+}
+
 /* ---------- unresolved team UI ---------- */
 // Το Stoiximan feed δίνει τα ονόματα ομάδων σε "επίσημη"/μακριά μορφή
 // (π.χ. "Tottenham Hotspur", "FC Barcelona", "1. FC Köln") ενώ το ιστορικό
@@ -3072,6 +3256,8 @@ function processEvent(root){
 
   if(!homeR) unresolved.push({id:teamMapKey(book, home.id), name:home.name, guessedLeague:guessedLeague, book:book});
   if(!awayR) unresolved.push({id:teamMapKey(book, away.id), name:away.name, guessedLeague:guessedLeague, book:book});
+  // 1Χ2 του αγώνα — για τη σειρά "αγώνας + 1Χ2" στο κάτω μέρος κάθε betrow.
+  record1x2(root, book, home, away, homeR, awayR);
 
   (root.markets||[]).forEach(function(market){
     var cls = classifyMarket(market.name||"", home.name, away.name);
@@ -3162,6 +3348,7 @@ function buildFeed(){
     return;
   }
   feedRows = [];
+  MATCH_1X2 = {}; MATCH_1X2_BY_TEAMS = {};
   skipped = {noHistory:0, unmapped:0, lowSample:0, scopeMismatch:0};
   TEAM_MAP_FIXES = [];
   var unresolved = processEvent(root);
@@ -3175,6 +3362,7 @@ function buildFeed(){
 // already populated, without needing a click first).
 function buildFeedMulti(roots){
   feedRows = [];
+  MATCH_1X2 = {}; MATCH_1X2_BY_TEAMS = {};
   skipped = {noHistory:0, unmapped:0, lowSample:0, scopeMismatch:0};
   TEAM_MAP_FIXES = [];
   var unresolvedAll = [];
@@ -3201,6 +3389,28 @@ function matchScoreHtml(m){
   var html = ' · <b>'+fmtGoal(m.fthg)+'-'+fmtGoal(m.ftag)+'</b>';
   if(m.hthg!=null && m.htag!=null) html += ' <span class="htScore">(ημίχρονο '+fmtGoal(m.hthg)+'-'+fmtGoal(m.htag)+')</span>';
   return html;
+}
+// Κόκκινες κάρτες του αγώνα: λεπτό + ομάδα (+ παίκτης) από το "rc" του
+// data.json (cards_refs.py / API-Football). Αν δεν έχει έρθει ακόμα το λεπτό,
+// δείχνει ποια ομάδα πήρε κόκκινη από τα hr/ar.
+function rcMinuteNum(m){ var p = String(m==null?"999":m).split("+"); return (+p[0]||0) + (+(p[1]||0))/100; }
+function redCardsHtml(m){
+  var nh = Math.round(m.hr||0), na = Math.round(m.ar||0);
+  if(nh + na <= 0) return "";
+  var icon = '<span class="rcIcon"></span>', items = [];
+  if(m.rc && m.rc.length){
+    m.rc.slice().sort(function(a,b){ return rcMinuteNum(a.m) - rcMinuteNum(b.m); }).forEach(function(c){
+      items.push('<span class="rcItem">'+icon+'<b>'+(c.m!=null ? escAttr(c.m)+"'" : "—")+'</b> '+
+        escAttr(c.s==="h" ? m.h : m.a)+
+        (c.p ? ' <span class="rcPlayer">('+escAttr(c.p)+(c.y2 ? ', 2η κίτρινη' : '')+')</span>' : '')+'</span>');
+    });
+  } else {
+    var one = function(team, n){ return '<span class="rcItem">'+icon+escAttr(team)+(n>1?' ×'+n:'')+'</span>'; };
+    if(nh) items.push(one(m.h, nh));
+    if(na) items.push(one(m.a, na));
+    items.push('<span class="rcPlayer">'+(Array.isArray(m.rc) ? 'λεπτό: δεν το δίνει η πηγή' : 'λεπτό: δεν υπάρχει ακόμα')+'</span>');
+  }
+  return '<div class="rcLine">Κόκκινη κάρτα: '+items.join(' · ')+'</div>';
 }
 function matchPossessionHtml(m){
   if(m.hpos==null || m.apos==null) return "";
@@ -4245,6 +4455,10 @@ function renderRowCard(r){
   }
 
   card.appendChild(head);
+  // Σειρά αγώνα (ζευγάρι + 1Χ2 + "i" διαιτητή) — κάτω από την κεφαλίδα, ΠΡΙΝ το
+  // drawer, ώστε να μένει στη θέση της όταν αυτό ανοίγει.
+  var mBar = renderMatchBar(r, head);
+  if(mBar) card.appendChild(mBar);
   return card;
 }
 
@@ -5995,11 +6209,12 @@ function renderDrawer(r, headEl){
       // Το ματς γράφεται ΠΑΝΤΑ με τη σειρά που παίχτηκε στην πραγματικότητα
       // (γηπεδούχος – φιλοξενούμενος όπως ήταν ορισμένος ο αγώνας), όχι
       // αναδιατεταγμένο γύρω από το ποια ομάδα αφορά το στοίχημα.
-      var tip = escAttr(x.m.d+" · "+x.m.h+" – "+x.m.a+" · τιμή "+x.v);
+      var hasRed = (x.m.hr||0) + (x.m.ar||0) > 0;
+      var tip = escAttr(x.m.d+" · "+x.m.h+" – "+x.m.a+" · τιμή "+x.v+(hasRed?" · κόκκινη κάρτα":""));
       return '<div class="bar-col'+sel+'" data-grp="'+grp+'" data-idx="'+idx+'" title="'+tip+'">'+
         '<div class="bar-val">'+x.v+'</div>'+
         '<div class="bar '+(ok?"hit":"miss")+'" style="height:'+h+'px"></div>'+
-        '<div class="bar-crest">'+avatarHtml(lbl.opponent, r.league)+'</div>'+
+        '<div class="bar-crest'+(hasRed?' rc':'')+'">'+avatarHtml(lbl.opponent, r.league)+'</div>'+
         '<div class="bar-x">'+lbl.opponent.slice(0,3).toUpperCase()+'<b>'+(lbl.venue==="home"?"(H)":"(AW)")+'</b></div>'+
       '</div>';
     }
@@ -6087,6 +6302,7 @@ function renderDrawer(r, headEl){
         '<div class="bar-detail">'+
           '<b>'+selX.m.d+'</b> · '+homeDisp+' – '+awayDisp+matchScoreHtml(selX.m)+matchPossessionHtml(selX.m)+' · '+
           'τιμή <b>'+selX.v+'</b> · <span class="'+(ok?'hitword':'missword')+'">'+(ok?"Hit":"Miss")+'</span>'+
+          redCardsHtml(selX.m)+
           '<div class="minute-note">Λεπτά συμβάντος: μη διαθέσιμα στο τρέχον δωρεάν ιστορικό (μόνο σύνολα ανά ματς) — θα προστεθεί όταν συνδεθεί πηγή με events ανά λεπτό.</div>'+
         '</div>';
     }
@@ -7098,6 +7314,7 @@ document.getElementById("refreshLive").addEventListener("click", loadLiveMatches
 document.getElementById("teamMapExportBtn").addEventListener("click", exportTeamMapFile);
 
 /* ---------- boot ---------- */
+loadReferees();
 Promise.all([
   fetch("data.json").then(function(r){return r.json()}),
   fetch("sample-event.json").then(function(r){return r.text()}),

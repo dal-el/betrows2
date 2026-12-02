@@ -276,7 +276,7 @@
   "name": "FC Bayern Munchen - SC Paderborn 07",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 74,
+  "marketCount": 75,
   "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
@@ -416,7 +416,7 @@
   "name": "CF Monterrey - Guadalajara Chivas",
   "startTime": 1796353200000,
   "dateStr": "2026-12-04",
-  "marketCount": 97,
+  "marketCount": 89,
   "file": "liga-mx/2026-12-04_cf-monterrey-guadalajara-chivas_96503024.json"
  },
  {

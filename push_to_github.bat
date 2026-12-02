@@ -83,6 +83,8 @@ copy /Y "C:\SOCCER_BETROWS\betrows-app\league-crest-map.json" "league-crest-map.
 copy /Y "C:\SOCCER_BETROWS\betrows-app\team-map.json" "team-map.json" >nul 2>nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\results.html" "results.html" >nul 2>nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\results-archive.json" "results-archive.json" >nul 2>nul
+REM Διαιτητες επομενων αγωνων (fetch_referees.py, 2026-12-02) - για το "i" της σειρας αγωνα.
+copy /Y "C:\SOCCER_BETROWS\betrows-app\referees.json" "referees.json" >nul 2>nul
 REM Ιδιος κανονας και προς το repo: αν το live ειναι αδειο, δεν σβηνουμε ο,τι
 REM ειναι ηδη ανεβασμενο στο GitHub.
 if not exist "C:\SOCCER_BETROWS\betrows-app\live\index.json" goto skip_live_repo
