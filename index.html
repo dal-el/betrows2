@@ -481,9 +481,20 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .matchBar .mbNoOdds em{font-style:normal;font-size:11px;color:var(--text-faint);white-space:nowrap}
 .refTip .estBlock{margin-top:10px;padding-top:9px;border-top:1px solid var(--border)}
 .refTip .estTitle{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--accent)}
-.refTip .estBook{margin-top:10px;align-items:center}
-.refTip .estBook .estBkHead{display:flex;align-items:center;gap:5px}
-.refTip .estBook .estBkHead .bkLogo{width:14px;height:14px;border-radius:3px}
+.refTip .estBook{margin-top:6px;align-items:center}
+.refTip .estBook[hidden]{display:none}
+.refTip .estTabs{display:flex;gap:6px;margin-top:12px}
+.refTip .estTab{flex:1;padding:5px 0;border-radius:8px;border:1px solid var(--border);background:var(--surface-2);
+  color:var(--text-dim);font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:800;letter-spacing:.08em;
+  text-transform:uppercase;cursor:pointer}
+.refTip .estTab.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.refTip .estSec{grid-column:1 / -1;display:flex;align-items:center;gap:6px;margin-top:6px;padding-top:6px;
+  border-top:1px dashed var(--border);font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:800;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--text);white-space:nowrap;overflow:hidden}
+.refTip .estSec .bkLogo{width:14px;height:14px;border-radius:3px;flex:none}
+.refTip .estSec i{font-style:normal;font-weight:600;color:var(--text-faint);text-transform:none;letter-spacing:0}
+.refTip .estSec em{margin-left:auto;font-style:normal;font-weight:600;color:var(--text-faint);text-transform:none;letter-spacing:0}
+.refTip .estOdd.fair{color:var(--text-dim);font-weight:600}
 .refTip .estOdd{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
   font-weight:700;color:var(--text);line-height:1.1}
 .refTip .estOdd small{display:block;font-size:8.5px;font-weight:500;color:var(--text-faint)}
@@ -3214,6 +3225,16 @@ var EST_PARAMS = {
 };
 var EST_TEAM_N = 20, EST_REF_N = 30, EST_LEAGUE_N = 380;
 var _estSeasonAvg = null, _estTeamIdx = null, _estLeagueNow = {}, _estCache = {};
+var estTabSel = "cards";   // Κάρτες / Φάουλ μέσα στο tooltip (θυμάται την τελευταία επιλογή)
+document.addEventListener("click", function(e){
+  var b = e.target.closest ? e.target.closest(".estTab") : null;
+  if(!b) return;
+  var blk = b.closest(".estBlock");
+  if(!blk) return;
+  estTabSel = b.getAttribute("data-k");
+  blk.querySelectorAll(".estTab").forEach(function(x){ x.classList.toggle("on", x === b); });
+  blk.querySelectorAll(".estBook").forEach(function(x){ x.hidden = x.getAttribute("data-k") !== estTabSel; });
+});
 function estVals(m, s){
   if(s === "fouls") return (m.hf == null || m.af == null) ? null : [m.hf, m.af];
   var h = cardCount(m, "h"), a = cardCount(m, "a");
@@ -3371,42 +3392,46 @@ function matchEstimateHtml(r, refStr){
       '<span class="rtV lg">'+e.league.toFixed(1)+'</span>';
   });
   html += '</div>';
-  // ---- γραμμές της εταιρείας + EDGE (ίδιος τύπος με τις σειρές: δική μας πιθανότητα − 1/απόδοση)
-  var B = estBookLines(r), anyBook = false;
+  // ---- γραμμές + EDGE: ΣΥΝΟΛΟ αγώνα ΚΑΙ κάθε ομάδα χωριστά, με τον ίδιο τρόπο.
+  // Ίδιος τύπος EDGE με τις σειρές: δική μας πιθανότητα − 1/απόδοση. Όπου η εταιρεία
+  // δεν έχει γραμμή, δίκαιες αποδόσεις (1 / δική μας πιθανότητα) σε 3 γραμμές.
+  var B = estBookLines(r), anyBook = false, anyFair = false;
+  html += '<div class="estTabs">'+defs.map(function(d){
+    return '<button type="button" class="estTab'+(d[0] === estTabSel ? ' on' : '')+'" data-k="'+d[0]+'">'+d[1]+'</button>';
+  }).join("")+'</div>';
   defs.forEach(function(d){
     var e = E[d[0]], P = EST_PARAMS[d[0]], bl = B[d[0]] || {};
     if(!e) return;
-    var parts = [["tot","Σύν.", e.tot, P.rTot, 3], ["h","Γηπ.", e.h, P.rTeam, 1], ["a","Φιλ.", e.a, P.rTeam, 1]];
-    var rows = "", book = null;
+    var parts = [["tot", "ΣΥΝΟΛΟ ΑΓΩΝΑ", e.tot, P.rTot, d[0] === "fouls" ? 2 : 1],
+                 ["h", sd.h, e.h, P.rTeam, 1], ["a", sd.a, e.a, P.rTeam, 1]];
+    html += '<div class="tGrid estBook" data-k="'+d[0]+'"'+(d[0] === estTabSel ? '' : ' hidden')+'>'+
+      '<span class="rtSh"></span><span class="rtSh">OVER</span><span class="rtSh">EDGE</span>'+
+      '<span class="rtSh">UNDER</span><span class="rtSh">EDGE</span>';
     parts.forEach(function(pt){
-      var pick = estPickLines(bl[pt[0]], pt[2], pt[4]);
-      if(!pick) return;
-      book = book || pick.book;
-      pick.lines.forEach(function(L){
-        var po = estOverProb(pt[2], pt[3], L.th), pu = 1 - po;
-        rows += '<span class="rtL">'+pt[1]+' '+L.th.toFixed(1)+'</span>'+
-          '<span class="estOdd">'+L.over.toFixed(2)+'<small>'+Math.round(po*100)+'%</small></span>'+estEdgeHtml(po, L.over)+
-          '<span class="estOdd">'+L.under.toFixed(2)+'<small>'+Math.round(pu*100)+'%</small></span>'+estEdgeHtml(pu, L.under);
+      var mu = pt[2], pick = estPickLines(bl[pt[0]], mu, 3), lines;
+      if(pick){
+        anyBook = true;
+        lines = pick.lines;
+      } else {
+        anyFair = true;
+        var mid = Math.floor(mu) + 0.5;
+        lines = [mid - pt[4], mid, mid + pt[4]].filter(function(th){ return th > 0; })
+          .map(function(th){ return {th: th}; });
+      }
+      html += '<span class="estSec">'+(pt[0] === "tot" ? pt[1] : escAttr(pt[1]))+
+        (pick ? bookLogoHtml(pick.book, "sm") : '<i>δίκαιες</i>')+
+        '<em>εκτίμηση '+mu.toFixed(1)+'</em></span>';
+      lines.forEach(function(L){
+        var po = estOverProb(mu, pt[3], L.th), pu = 1 - po;
+        var cell = function(odds, p){
+          var shown = odds || (p > 0.005 ? 1/p : null);
+          return '<span class="estOdd'+(odds ? '' : ' fair')+'">'+(shown ? shown.toFixed(2) : "—")+'<small>'+Math.round(p*100)+'%</small></span>'+
+            (odds ? estEdgeHtml(p, odds) : '<span></span>');
+        };
+        html += '<span class="rtL">'+L.th.toFixed(1)+'</span>'+cell(L.over, po)+cell(L.under, pu);
       });
     });
-    if(rows){
-      anyBook = true;
-      html += '<div class="tGrid estBook"><span class="rtSh estBkHead">'+d[2]+' '+bookLogoHtml(book, "sm")+'</span>'+
-        '<span class="rtSh">OVER</span><span class="rtSh">EDGE</span><span class="rtSh">UNDER</span><span class="rtSh">EDGE</span>'+
-        rows+'</div>';
-    } else {
-      // Η εταιρεία δεν έχει γραμμές: δίκαιες αποδόσεις γύρω από την εκτίμηση.
-      var mid = Math.floor(e.tot) + 0.5;
-      html += '<div class="tGrid estBook"><span class="rtSh">'+d[2]+' · ΔΙΚΑΙΕΣ</span>'+
-        '<span class="rtSh">OVER</span><span class="rtSh"></span><span class="rtSh">UNDER</span><span class="rtSh"></span>';
-      [mid - d[3], mid, mid + d[3]].forEach(function(th){
-        var po = estOverProb(e.tot, P.rTot, th), pu = 1 - po;
-        html += '<span class="rtL">Σύν. '+th.toFixed(1)+'</span>'+
-          '<span class="estOdd">'+(po > 0.005 ? (1/po).toFixed(2) : "—")+'<small>'+Math.round(po*100)+'%</small></span><span></span>'+
-          '<span class="estOdd">'+(pu > 0.005 ? (1/pu).toFixed(2) : "—")+'<small>'+Math.round(pu*100)+'%</small></span><span></span>';
-      });
-      html += '</div>';
-    }
+    html += '</div>';
   });
   var refNote = !refStr ? 'χωρίς διαιτητή (δεν έχει οριστεί ακόμα)' :
     ((E.cards && E.cards.refN) ? 'με τον διαιτητή ('+E.cards.refN+' αγώνες του)' : 'ο διαιτητής δεν έχει ιστορικό — μετράει ουδέτερα');
@@ -3416,8 +3441,9 @@ function matchEstimateHtml(r, refStr){
     return d[1]+': ομάδες '+pct(e.teamPct)+(refStr && e.refN ? ', διαιτητής '+pct(e.refPct) : '');
   }).join(" · ");
   return html + '<div class="atLine">Σε σχέση με τη λίγκα — '+why+'.<br>Λίγκα + ομάδες + αντίπαλοι, '+refNote+'. '+
-    (anyBook ? 'Κάτω από κάθε απόδοση η δική μας πιθανότητα· EDGE = δική μας πιθανότητα − πιθανότητα της απόδοσης.' :
-      'Δίκαιη απόδοση = 1 / δική μας πιθανότητα.')+'</div></div>';
+    'Κάτω από κάθε απόδοση η δική μας πιθανότητα'+
+    (anyBook ? '· EDGE = δική μας πιθανότητα − πιθανότητα της απόδοσης' : '')+
+    (anyFair ? '· όπου γράφει «δίκαιες», η εταιρεία δεν έχει γραμμή και δείχνουμε 1 / δική μας πιθανότητα' : '')+'.</div></div>';
 }
 function refereeTipHtml(r){
   var s = matchSidesOf(r);
