@@ -3138,7 +3138,8 @@ function openRefRank(lg, refStr){
   closeRefRank();
   if(!DATA || !DATA.length) return;
   var list = leagueRefRanking(lg), meC = refStr ? refereeCluster(lg, refStr) : null;
-  var lgName = (currentSeasonMatches(lg)[0] || {}).ln || lg, key = "fouls";
+  var lgName = ((byLeague[lg] && byLeague[lg].name) || (currentSeasonMatches(lg)[0] || {}).ln || lg) +
+    (lg === "serie-a-brazil" ? " · Βραζιλία" : ""), key = "fouls";
   var back = document.createElement("div");
   back.className = "refRankBack";
   back.innerHTML = '<div class="refRank" role="dialog" aria-modal="true" aria-label="Κατάταξη διαιτητών">'+
