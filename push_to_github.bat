@@ -1,46 +1,46 @@
 @echo off
 cd /d "%~dp0"
-REM Με παραμετρο /auto (το καλει ετσι ο αυτοματισμος, AUTOMATION\auto_refresh.ps1):
-REM ΧΩΡΙΣ pause στο τελος, και επιστρεφει τον κωδικο του git push. Χωρις
-REM παραμετρο δουλευει ΑΚΡΙΒΩΣ οπως πριν (RUN_BOOKMAKERS.bat / διπλο κλικ).
-echo Ενημερωση GitHub με τα τελευταια δεδομενα (BetRows)...
+REM Me parametro /auto (to kalei etsi o aytomatismos, AUTOMATION\auto_refresh.ps1):
+REM CHORIS pause sto telos, kai epistrefei ton kodiko toy git push. CHoris
+REM parametro doyleyei AKRIVOS opos prin (RUN_BOOKMAKERS.bat / diplo klik).
+echo Enimerosi GitHub me ta teleytaia dedomena (BetRows)...
 echo.
 
 REM ============================================================================
-REM  ΑΣΦΑΛΕΙΑ ΖΩΗΣ (10/10/2026): το robocopy /MIR με ΑΔΕΙΑ πηγη ΣΒΗΝΕΙ τον
-REM  προορισμο. Οταν ο fetcher δεν κατεβασε τιποτα (σφαλμα δικτυου, Cloudflare,
-REM  μηδεν αγωνες στο παραθυρο) ο φακελος output εμενε αδειος, και αυτο το
-REM  script μετεφερε το κενο στο betrows-app\live -> ΧΑΘΗΚΑΝ ΟΛΑ ΤΑ LINES.
-REM  Απο εδω και περα: αν η πηγη δεν εχει index.json, ΔΕΝ αγγιζουμε τον
-REM  προορισμο. Καλυτερα παλια δεδομενα παρα κανενα.
+REM  ASFALEIA ZOIS (10/10/2026): to robocopy /MIR me ADEIA pigi SVINEI ton
+REM  proorismo. Otan o fetcher den katevase tipota (sfalma diktyoy, Cloudflare,
+REM  miden agones sto parathyro) o fakelos output emene adeios, kai ayto to
+REM  script metefere to keno sto betrows-app\live -> CHATHIKAN OLA TA LINES.
+REM  Apo edo kai pera: an i pigi den echei index.json, DEN aggizoyme ton
+REM  proorismo. Kalytera palia dedomena para kanena.
 REM ============================================================================
 set "ST_OK=0"
 set "SB_OK=0"
 if exist "C:\SOCCER_BETROWS\betrows-fetcher\output\index.json" set "ST_OK=1"
 if exist "C:\SOCCER_BETROWS\betrows-fetcher\output-superbet\index.json" set "SB_OK=1"
-if "%ST_OK%"=="0" echo ΠΡΟΣΟΧΗ: ο φακελος output (Stoiximan) ειναι αδειος - ΔΕΝ πειραζουμε το live.
-if "%SB_OK%"=="0" echo ΠΡΟΣΟΧΗ: ο φακελος output-superbet ειναι αδειος - ΔΕΝ πειραζουμε το live-superbet.
+if "%ST_OK%"=="0" echo PROSOCHI: o fakelos output (Stoiximan) einai adeios - DEN peirazoyme to live.
+if "%SB_OK%"=="0" echo PROSOCHI: o fakelos output-superbet einai adeios - DEN peirazoyme to live-superbet.
 echo.
 
-REM 0) ΣΥΜΠΙΕΣΗ (2026-10-10): απο καθε αγωνα κραταμε ΜΟΝΟ τις αγορες Over/Under
-REM    (ονομα, γραμμη, αποδοση) - οτι διαβαζει η σελιδα. Τα αρχεια της Stoiximan
-REM    πεφτουν απο ~270 KB σε ~20 KB, αλλιως το αποθετηριο φουσκωνει ~1.5 MB σε
-REM    καθε push (με ανανεωση καθε ωρα: ~1 GB τον μηνα). Η σελιδα βγαζει ΑΚΡΙΒΩΣ
-REM    τα ιδια (ελεγμενο σε ολες τις γραμμες, sure και middles).
+REM 0) SYMPIESI (2026-10-10): apo kathe agona kratame MONO tis agores Over/Under
+REM    (onoma, grammi, apodosi) - oti diavazei i selida. Ta archeia tis Stoiximan
+REM    peftoyn apo ~270 KB se ~20 KB, allios to apothetirio foyskonei ~1.5 MB se
+REM    kathe push (me ananeosi kathe ora: ~1 GB ton mina). I selida vgazei AKRIVOS
+REM    ta idia (elegmeno se oles tis grammes, sure kai middles).
 if "%ST_OK%"=="1" python "C:\SOCCER_BETROWS\betrows-fetcher\compact_live.py" "C:\SOCCER_BETROWS\betrows-fetcher\output"
 if "%SB_OK%"=="1" python "C:\SOCCER_BETROWS\betrows-fetcher\compact_live.py" "C:\SOCCER_BETROWS\betrows-fetcher\output-superbet"
 echo.
 
-REM 1) Αντιγραφη των live Stoiximan JSONs απο τον fetcher στο betrows-app\live
-REM    (ετσι δουλευει και η τοπικη προβολη index.html με τα ιδια δεδομενα)
+REM 1) Antigrafi ton live Stoiximan JSONs apo ton fetcher sto betrows-app\live
+REM    (etsi doyleyei kai i topiki provoli index.html me ta idia dedomena)
 if not exist "C:\SOCCER_BETROWS\betrows-app\live" mkdir "C:\SOCCER_BETROWS\betrows-app\live"
 
-REM 1b) ΠΡΙΝ αντικατασταθουν τα lines: κραταμε αντιγραφο των ΠΡΟΗΓΟΥΜΕΝΩΝ στο
-REM     live-prev. Απο εκει διαβαζει το index.html τη μετατοποιση γραμμης/αποδοσης
-REM     (δειχνει διπλα στο pill STOIXIMAN ποσο ηταν το line και τη νεα τιμη).
-REM     Γινεται ΜΟΝΟ αν ο fetcher εχει οντως νεα/αλλαγμενα αρχεια (robocopy /L =
-REM     δοκιμη χωρις αντιγραφη), ωστε δευτερο τρεξιμο του bat να μη σβηνει το
-REM     πραγματικο προηγουμενο στιγμιοτυπο.
+REM 1b) PRIN antikatastathoyn ta lines: kratame antigrafo ton PROIGOYMENON sto
+REM     live-prev. Apo ekei diavazei to index.html ti metatopoisi grammis/apodosis
+REM     (deichnei dipla sto pill STOIXIMAN poso itan to line kai ti nea timi).
+REM     Ginetai MONO an o fetcher echei ontos nea/allagmena archeia (robocopy /L =
+REM     dokimi choris antigrafi), oste deytero treximo toy bat na mi svinei to
+REM     pragmatiko proigoymeno stigmiotypo.
 if "%ST_OK%"=="0" goto skip_stoiximan
 robocopy "C:\SOCCER_BETROWS\betrows-fetcher\output" "C:\SOCCER_BETROWS\betrows-app\live" /L /MIR /NFL /NDL /NJH /NJS /NP >nul
 if errorlevel 1 (
@@ -51,13 +51,13 @@ if errorlevel 1 (
 robocopy "C:\SOCCER_BETROWS\betrows-fetcher\output" "C:\SOCCER_BETROWS\betrows-app\live" /MIR /NFL /NDL /NJH /NJS >nul
 :skip_stoiximan
 
-REM 1c) ΤΟ ΙΔΙΟ ROTATION ΓΙΑ ΤΗ SUPERBET: output-superbet -> live-superbet, με
-REM     αντιγραφο του προηγουμενου στο live-superbet-prev (απο εκει διαβαζει η
-REM     σελιδα τη μετατοπιση γραμμης ΑΝΑ ΕΤΑΙΡΕΙΑ). Αν δεν εχει τρεξει ποτε ο
-REM     fetch_superbet.py, ο φακελος δεν υπαρχει και το βημα παρακαμπτεται.
-REM     ΠΡΟΣΟΧΗ: το "if errorlevel 1" μενει σε ΠΡΩΤΟ επιπεδο (οχι μεσα σε αλλη
-REM     παρενθεση) — ιδιο μοτιβο με το 1b παραπανω, ωστε να διαβαζεται η τιμη
-REM     ΤΗΝ ΩΡΑ που τρεχει η γραμμη και οχι οταν γινεται parse το μπλοκ.
+REM 1c) TO IDIO ROTATION GIA TI SUPERBET: output-superbet -> live-superbet, me
+REM     antigrafo toy proigoymenoy sto live-superbet-prev (apo ekei diavazei i
+REM     selida ti metatopisi grammis ANA ETAIREIA). An den echei trexei pote o
+REM     fetch_superbet.py, o fakelos den yparchei kai to vima parakamptetai.
+REM     PROSOCHI: to "if errorlevel 1" menei se PROTO epipedo (ochi mesa se alli
+REM     parenthesi) - idio motivo me to 1b parapano, oste na diavazetai i timi
+REM     TIN ORA poy trechei i grammi kai ochi otan ginetai parse to mplok.
 if "%SB_OK%"=="0" goto :no_superbet
 if not exist "C:\SOCCER_BETROWS\betrows-fetcher\output-superbet" goto :no_superbet
 if not exist "C:\SOCCER_BETROWS\betrows-app\live-superbet" mkdir "C:\SOCCER_BETROWS\betrows-app\live-superbet"
@@ -69,13 +69,13 @@ if errorlevel 1 (
 robocopy "C:\SOCCER_BETROWS\betrows-fetcher\output-superbet" "C:\SOCCER_BETROWS\betrows-app\live-superbet" /MIR /NFL /NDL /NJH /NJS >nul
 :no_superbet
 
-REM 1d) ΑΥΤΟΜΑΤΗ αρχειοθετηση των betrows/lines/αποδοσεων ανα ημερα αγωνων στο
-REM     betrows-app\lines-archive (μικρα JSON, ~700KB/ημερα). Απο εκει τα
-REM     διαβαζει ΜΟΝΗ ΤΗΣ η results.html — δεν μετακινει ο χρηστης κανενα αρχειο.
+REM 1d) AYTOMATI archeiothetisi ton betrows/lines/apodoseon ana imera agonon sto
+REM     betrows-app\lines-archive (mikra JSON, ~700KB/imera). Apo ekei ta
+REM     diavazei MONI TIS i results.html - den metakinei o christis kanena archeio.
 python "C:\SOCCER_BETROWS\betrows-fetcher\archive_lines.py" --book stoiximan
 python "C:\SOCCER_BETROWS\betrows-fetcher\archive_lines.py" --book superbet
 
-REM 2) Αντιγραφη βασικων αρχειων + live φακελου + emblems (crests) μεσα στο local git repo
+REM 2) Antigrafi vasikon archeion + live fakeloy + emblems (crests) mesa sto local git repo
 copy /Y "C:\SOCCER_BETROWS\betrows-app\data.json" "data.json" >nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\index.html" "index.html" >nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\crest-map.json" "crest-map.json" >nul
@@ -83,17 +83,17 @@ copy /Y "C:\SOCCER_BETROWS\betrows-app\league-crest-map.json" "league-crest-map.
 copy /Y "C:\SOCCER_BETROWS\betrows-app\team-map.json" "team-map.json" >nul 2>nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\results.html" "results.html" >nul 2>nul
 copy /Y "C:\SOCCER_BETROWS\betrows-app\results-archive.json" "results-archive.json" >nul 2>nul
-REM Διαιτητες επομενων αγωνων (fetch_referees.py, 2026-12-02) - για το "i" της σειρας αγωνα.
+REM Diaitites epomenon agonon (fetch_referees.py, 2026-12-02) - gia to "i" tis seiras agona.
 copy /Y "C:\SOCCER_BETROWS\betrows-app\referees.json" "referees.json" >nul 2>nul
-REM Ιδιος κανονας και προς το repo: αν το live ειναι αδειο, δεν σβηνουμε ο,τι
-REM ειναι ηδη ανεβασμενο στο GitHub.
+REM Idios kanonas kai pros to repo: an to live einai adeio, den svinoyme o,ti
+REM einai idi anevasmeno sto GitHub.
 if not exist "C:\SOCCER_BETROWS\betrows-app\live\index.json" goto skip_live_repo
 if not exist "live" mkdir "live"
 robocopy "C:\SOCCER_BETROWS\betrows-app\live" "live" /MIR /NFL /NDL /NJH /NJS >nul
 :skip_live_repo
 if not exist "live-prev" mkdir "live-prev"
 robocopy "C:\SOCCER_BETROWS\betrows-app\live-prev" "live-prev" /MIR /NFL /NDL /NJH /NJS >nul
-REM Τα feeds της Superbet — η σελιδα τα διαβαζει απο τα ιδια ονοματα φακελων.
+REM Ta feeds tis Superbet - i selida ta diavazei apo ta idia onomata fakelon.
 if not exist "C:\SOCCER_BETROWS\betrows-app\live-superbet\index.json" goto skip_sb_repo
 if not exist "live-superbet" mkdir "live-superbet"
 robocopy "C:\SOCCER_BETROWS\betrows-app\live-superbet" "live-superbet" /MIR /NFL /NDL /NJH /NJS >nul
@@ -110,18 +110,18 @@ if exist "C:\SOCCER_BETROWS\betrows-app\lines-archive-superbet" (
 )
 if not exist "crests" mkdir "crests"
 robocopy "C:\SOCCER_BETROWS\betrows-app\crests" "crests" /MIR /NFL /NDL /NJH /NJS >nul
-REM Λογοτυπα εταιρειων (stoiximan.png / superbet.png) — η σελιδα τα δειχνει
-REM διπλα σε καθε ονομα bookmaker, οποτε πρεπει να ανεβαινουν κι αυτα.
+REM Logotypa etaireion (stoiximan.png / superbet.png) - i selida ta deichnei
+REM dipla se kathe onoma bookmaker, opote prepei na anevainoyn ki ayta.
 if not exist "bookmakers" mkdir "bookmakers"
 robocopy "C:\SOCCER_BETROWS\betrows-app\bookmakers" "bookmakers" /MIR /NFL /NDL /NJH /NJS >nul
 
-REM 3) Commit + push στο GitHub
+REM 3) Commit + push sto GitHub
 git add -A
 git commit -m "update data %date% %time%"
 git push
 set "PUSH_RC=%errorlevel%"
 
 echo.
-echo Ετοιμο! Η online σελιδα (https://dal-el.github.io/betrows2/) θα ενημερωθει σε 1-2 λεπτα.
+echo Etoimo! I online selida (https://dal-el.github.io/betrows2/) tha enimerothei se 1-2 lepta.
 if /i "%~1"=="/auto" exit /b %PUSH_RC%
 pause
