@@ -495,6 +495,9 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .refTip .estSec i{font-style:normal;font-weight:600;color:var(--text-faint);text-transform:none;letter-spacing:0}
 .refTip .estSec em{margin-left:auto;font-style:normal;font-weight:600;color:var(--text-faint);text-transform:none;letter-spacing:0}
 .refTip .estOdd.fair{color:var(--text-dim);font-weight:600}
+.refTip .estNoBook{grid-column:1 / -1;margin:2px 0 2px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,.04);
+  font-size:10.5px;line-height:1.4;color:var(--text-dim)}
+:root[data-theme="light"] .refTip .estNoBook{background:rgba(20,24,40,.05)}
 .refTip .estOdd{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
   font-weight:700;color:var(--text);line-height:1.1}
 .refTip .estOdd small{display:block;font-size:8.5px;font-weight:500;color:var(--text-faint)}
@@ -1184,6 +1187,35 @@ body.smPageOn #skipNote,
 body.smPageOn .foot,
 body.smPageOn #liveRow,
 body.smPageOn .unresolved{display:none !important}
+body.mePageOn .toolbar,
+body.mePageOn #rowsList,
+body.mePageOn #skipNote,
+body.mePageOn .foot,
+body.mePageOn #liveRow,
+body.mePageOn .unresolved{display:none !important}
+.meOpenBtn{border-color:rgba(255,200,97,.45);color:var(--gold)}
+.meOpenBtn:hover{border-color:var(--gold);background:var(--gold-soft)}
+.meCard .smTitle{gap:6px}
+.meCard .smTitle .avatar{width:22px;height:22px;flex:none}
+.meCard .meName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.meCard .smProp{display:inline-flex;gap:5px;align-items:baseline}
+.meOdds{display:flex;align-items:center;gap:6px;flex:none;border:1px solid var(--border);background:var(--surface);
+  border-radius:var(--radius-pill);padding:4px 10px 4px 6px}
+.meOdds b{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:800;color:var(--text)}
+.meInfo{flex:none}
+.mePills{display:flex;gap:7px;flex-wrap:wrap}
+.mePills .pill{flex:1 1 0;min-width:84px}
+.meRefOn{color:var(--text-dim)}
+.meRefOff{color:var(--text-faint);font-style:italic}
+@media (max-width:600px){
+  .mePills .pill{min-width:calc(33% - 6px)}
+  .meCard .smTitle .avatar{display:none}
+  /* Στο κινητό: όνομα, μετά από κάτω η αγορά, και οι πληροφορίες αγώνα σε όσες γραμμές χρειάζονται. */
+  .meCard .smTitle{flex-wrap:wrap;white-space:normal;row-gap:4px}
+  .meCard .meName{white-space:normal}
+  .meCard .smSubWho{white-space:normal}
+  .meCard .smHead{align-items:flex-start}
+}
 .smPage{display:flex;flex-direction:column;gap:12px;margin-top:10px}
 .smHeadBar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--surface-2);
   border:1px solid var(--border);border-radius:var(--radius-lg);padding:10px 12px;box-shadow:var(--shadow)}
@@ -1634,6 +1666,8 @@ body.bbPageOn .unresolved{display:none !important}
            Εδώ μένει πάντα ορατό στη μπάρα (2026-10-10). -->
       <button type="button" class="pillselect smOpenBtn" id="smOpenBtn"
               title="Arbitrage και middles ανάμεσα στις εταιρείες">◎ SURE &amp; MIDDLE BETS</button>
+      <button type="button" class="pillselect smOpenBtn meOpenBtn" id="meOpenBtn"
+              title="Γραμμές καρτών/φάουλ με EDGE από την εκτίμηση (λίγκα + ομάδες + διαιτητής)">◈ ΚΑΡΤΕΣ &amp; ΦΑΟΥΛ EDGE</button>
       <select class="pillselect" id="sortMode">
         <option value="hit">Ταξινόμηση: Hit rate</option>
         <option value="edge" selected>Ταξινόμηση: Edge</option>
@@ -1691,6 +1725,7 @@ body.bbPageOn .unresolved{display:none !important}
        πλήρη Builder. Ζητήθηκε ρητά 2026-09-20. -->
   <div class="bbPage" id="bbPage" hidden></div>
   <div class="smPage" id="smPage" hidden></div>
+  <div class="smPage mePage" id="mePage" hidden></div>
   <div class="skipnote" id="skipNote"></div>
 
   <div class="foot">Ιστορικό: <a href="https://github.com/xgabora/Club-Football-Match-Data-2000-2025" target="_blank" rel="noopener">Club Football Match Data</a> (δωρεάν, πηγή football-data.co.uk). Αποδόσεις: ακριβώς ό,τι τιμές περιέχει το JSON που επικολλάς από το Stoiximan — καμία τιμή δεν είναι επινοημένη. Το δείγμα Τορίνο–Ρόμα δείχνει μόνο τις αγορές (σουτ, σουτ στην εστία, φάουλ) που όντως περιείχε το JSON που μου έδωσες· βάλε το JSON από το tab Κόρνερ/Κάρτες για να δεις και αυτές.</div>
@@ -3334,24 +3369,34 @@ function matchEstimate(lg, home, away, refStr){
 // Οι γραμμές (σύνολο + ανά ομάδα) που δίνει η εταιρεία για ΑΥΤΟΝ τον αγώνα, από
 // τις ίδιες σειρές που διαβάζει η σελίδα: {cards:{tot|h|a:{book:{γραμμή:{over,under}}}}}
 function estMatchKey(x){
+  if(x._emk !== undefined) return x._emk;   // κρατιέται πάνω στη σειρά: το athensDateISO είναι ακριβό
   var s = matchSidesOf(x);
-  return (s.h && s.a) ? x.league+"|"+s.h+"|"+s.a+"|"+(athensDateISO(x.startTime)||"") : null;
+  return (x._emk = (s.h && s.a) ? x.league+"|"+s.h+"|"+s.a+"|"+(athensDateISO(x.startTime)||"") : null);
 }
-function estBookLines(r){
-  var key = estMatchKey(r), out = {};
-  if(!key) return out;
+var _estBookIdx = null, _estBookIdxSrc = null, _estBookIdxLen = -1, _estBookRow = {};
+function estBookIndex(){
+  if(_estBookIdx && _estBookIdxSrc === feedRows && _estBookIdxLen === feedRows.length) return _estBookIdx;
+  var idx = {};
+  _estBookRow = {};
   feedRows.forEach(function(x){
     if((x.category !== "cards" && x.category !== "fouls") || x.lineKind !== "main" || !x.price) return;
     if(x.side !== "over" && x.side !== "under") return;
-    if(estMatchKey(x) !== key) return;
+    var key = estMatchKey(x);
+    if(!key) return;
     var s = matchSidesOf(x);
     var who = x.isTotal ? "tot" : (x.team === s.h ? "h" : (x.team === s.a ? "a" : null));
     if(!who) return;
-    var o = out[x.category] || (out[x.category] = {}), w = o[who] || (o[who] = {});
+    if(!_estBookRow[key]) _estBookRow[key] = x;
+    var m = idx[key] || (idx[key] = {}), o = m[x.category] || (m[x.category] = {}), w = o[who] || (o[who] = {});
     var bk = w[x.book] || (w[x.book] = {}), ln = bk[x.threshold] || (bk[x.threshold] = {});
     ln[x.side] = x.price;
   });
-  return out;
+  _estBookIdx = idx; _estBookIdxSrc = feedRows; _estBookIdxLen = feedRows.length;
+  return idx;
+}
+function estBookLines(r){
+  var key = estMatchKey(r);
+  return (key && estBookIndex()[key]) || {};
 }
 // Γραμμές με ΚΑΙ Over ΚΑΙ Under, οι πιο κοντινές στην εκτίμηση. Stoiximan πρώτα.
 function estPickLines(byBook, mu, howMany){
@@ -3404,7 +3449,11 @@ function matchEstimateHtml(r, refStr){
     if(!e) return;
     var parts = [["tot", "ΣΥΝΟΛΟ ΑΓΩΝΑ", e.tot, P.rTot, d[0] === "fouls" ? 2 : 1],
                  ["h", sd.h, e.h, P.rTeam, 1], ["a", sd.a, e.a, P.rTeam, 1]];
+    var noBookAtAll = !parts.some(function(pt){ return estPickLines(bl[pt[0]], pt[2], 1); });
     html += '<div class="tGrid estBook" data-k="'+d[0]+'"'+(d[0] === estTabSel ? '' : ' hidden')+'>'+
+      (noBookAtAll ? '<span class="estNoBook">Ούτε η Stoiximan ούτε η Superbet δίνουν (ακόμα) γραμμές '+
+        (d[0] === "fouls" ? 'φάουλ' : 'καρτών')+' για αυτόν τον αγώνα — γι\' αυτό δεν υπάρχει EDGE. '+
+        'Δείχνουμε τις δίκαιες αποδόσεις μας.</span>' : '')+
       '<span class="rtSh"></span><span class="rtSh">OVER</span><span class="rtSh">EDGE</span>'+
       '<span class="rtSh">UNDER</span><span class="rtSh">EDGE</span>';
     parts.forEach(function(pt){
@@ -3419,7 +3468,7 @@ function matchEstimateHtml(r, refStr){
           .map(function(th){ return {th: th}; });
       }
       html += '<span class="estSec">'+(pt[0] === "tot" ? pt[1] : escAttr(pt[1]))+
-        (pick ? bookLogoHtml(pick.book, "sm") : '<i>δίκαιες</i>')+
+        (pick ? bookLogoHtml(pick.book, "sm") : '<i>χωρίς γραμμή · δίκαιες</i>')+
         '<em>εκτίμηση '+mu.toFixed(1)+'</em></span>';
       lines.forEach(function(L){
         var po = estOverProb(mu, pt[3], L.th), pu = 1 - po;
@@ -3444,6 +3493,167 @@ function matchEstimateHtml(r, refStr){
     'Κάτω από κάθε απόδοση η δική μας πιθανότητα'+
     (anyBook ? '· EDGE = δική μας πιθανότητα − πιθανότητα της απόδοσης' : '')+
     (anyFair ? '· όπου γράφει «δίκαιες», η εταιρεία δεν έχει γραμμή και δείχνουμε 1 / δική μας πιθανότητα' : '')+'.</div></div>';
+}
+/* ---------- ΣΕΛΙΔΑ: ΚΑΡΤΕΣ & ΦΑΟΥΛ — EDGE ΑΠΟ ΤΗΝ ΕΚΤΙΜΗΣΗ (2026-12-02) ----------
+   Όλες οι γραμμές καρτών/φάουλ (σύνολο αγώνα + κάθε ομάδα) που δίνουν οι
+   εταιρείες, με τη δική μας πιθανότητα από την εκτίμηση (λίγκα + ομάδες +
+   αντίπαλοι + διαιτητής), ταξινομημένες κατά EDGE. Φίλτρο με/χωρίς διαιτητή. */
+var mePageOn = false;
+var ME_LIST_CAP = 60;
+var meState = {ref:"all", cat:"all", part:"all", side:"all", book:"all", minOdds:1.50, maxOdds:3.00, best:true, limit:0};
+function meCompute(){
+  var idx = estBookIndex(), byKey = _estBookRow, out = [];
+  Object.keys(byKey).forEach(function(k){
+    var r = byKey[k], sd = matchSidesOf(r);
+    var rx = refereeFor(r), refStr = (rx && rx.ref) || null;
+    var E = matchEstimate(r.league, sd.h, sd.a, refStr);
+    if(!E) return;
+    var B = idx[k];
+    ["cards","fouls"].forEach(function(st){
+      var e = E[st], bl = B[st];
+      if(!e || !bl) return;
+      var P = EST_PARAMS[st];
+      [["tot", null, e.tot, P.rTot], ["h", sd.h, e.h, P.rTeam], ["a", sd.a, e.a, P.rTeam]].forEach(function(pt){
+        var byBook = bl[pt[0]] || {};
+        Object.keys(byBook).forEach(function(book){
+          Object.keys(byBook[book]).forEach(function(thS){
+            var L = byBook[book][thS], th = +thS;
+            if(!L.over || !L.under) return;
+            var po = estOverProb(pt[2], pt[3], th);
+            [["over", L.over, po], ["under", L.under, 1 - po]].forEach(function(sv){
+              out.push({key: k, r: r, home: sd.h, away: sd.a, league: r.league, start: r.startTime,
+                ref: refStr, refN: e.refN, stat: st, part: pt[0], team: pt[1], mu: pt[2], th: th,
+                side: sv[0], odds: sv[1], p: sv[2], book: book,
+                edge: (sv[2] - 1/sv[1]) * 100, ev: (sv[2]*sv[1] - 1) * 100});
+            });
+          });
+        });
+      });
+    });
+  });
+  return out;
+}
+function meFilter(all, over){
+  var s = meState;
+  if(over){ s = {}; Object.keys(meState).forEach(function(k){ s[k] = meState[k]; }); Object.keys(over).forEach(function(k){ s[k] = over[k]; }); }
+  var rows = all.filter(function(x){
+    if(s.ref === "with" && !x.ref) return false;
+    if(s.ref === "without" && x.ref) return false;
+    if(s.cat !== "all" && x.stat !== s.cat) return false;
+    if(s.part === "tot" && x.part !== "tot") return false;
+    if(s.part === "team" && x.part === "tot") return false;
+    if(s.book !== "all" && x.book !== s.book) return false;
+    if(s.side !== "all" && x.side !== s.side) return false;
+    return x.odds >= s.minOdds - 1e-9 && x.odds <= s.maxOdds + 1e-9;
+  });
+  rows.sort(function(a, b){ return b.edge - a.edge || b.ev - a.ev; });
+  if(s.best){
+    // Μία γραμμή ανά αγορά (αγώνας + κατηγορία + σύνολο/ομάδα + Over/Under): η καλύτερη.
+    var seen = {};
+    rows = rows.filter(function(x){
+      var k = x.key+"|"+x.stat+"|"+x.part+"|"+x.side;
+      if(seen[k]) return false;
+      seen[k] = 1; return true;
+    });
+  }
+  return rows;
+}
+function meCardHtml(x, i){
+  var lgName = (byLeague[x.league] && byLeague[x.league].name) || x.league;
+  var statLbl = x.stat === "cards" ? "Κάρτες" : "Φάουλ";
+  var sideHtml = '<span class="'+(x.side === "over" ? "smOverL" : "smUnderL")+'">'+(x.side === "over" ? "Over" : "Under")+' '+x.th.toFixed(1)+'</span>';
+  var who = x.part === "tot"
+    ? avatarHtml(x.home, x.league)+avatarHtml(x.away, x.league)+'<span class="meName">'+escAttr(x.home)+' – '+escAttr(x.away)+'</span>'
+    : avatarHtml(x.team, x.league)+'<span class="meName">'+escAttr(x.team)+'</span>';
+  var prop = statLbl+(x.part === "tot" ? ' σύνολο' : '')+' '+sideHtml;
+  var refTxt = x.ref ? 'Διαιτητής: '+escAttr(refNamePart(x.ref))+(x.refN ? '' : ' (χωρίς ιστορικό)') : 'Χωρίς διαιτητή (δεν έχει οριστεί)';
+  var fair = x.p > 0.005 ? (1/x.p).toFixed(2) : "—";
+  var pill = function(cls, k, v){ return '<div class="pill '+cls+'"><div class="k">'+k+'</div><div class="v">'+v+'</div></div>'; };
+  var sgn = function(v){ return (v > 0 ? "+" : (v < 0 ? "−" : ""))+Math.abs(v).toFixed(1)+"%"; };
+  return '<div class="smCard meCard">'+
+    '<div class="smHead">'+
+      '<div class="smWho"><div class="smTitle">'+who+'<span class="smProp">'+prop+'</span></div>'+
+        '<div class="smSubWho">'+escAttr(x.home)+' – '+escAttr(x.away)+' · '+escAttr(fmtMatchTime(x.start)||"")+' · '+escAttr(lgName)+
+        ' · <span class="'+(x.ref ? 'meRefOn' : 'meRefOff')+'">'+refTxt+'</span></div></div>'+
+      '<div class="meOdds">'+bookLogoHtml(x.book, "sm")+'<b>'+x.odds.toFixed(2)+'</b></div>'+
+      '<button type="button" class="mbInfo meInfo" data-meidx="'+i+'" aria-label="Εκτίμηση αγώνα" title="Εκτίμηση αγώνα και διαιτητής">i</button>'+
+    '</div>'+
+    '<div class="mePills">'+
+      pill("edge "+(x.edge >= 0 ? "pos" : "neg"), "Edge", sgn(x.edge))+
+      pill("expvalue "+(x.ev >= 0 ? "pos" : "neg"), "Exp Value", sgn(x.ev))+
+      pill("fair", "Fair", fair)+
+      pill("average", "Πιθανότητα", Math.round(x.p*100)+"%")+
+      pill("average", "Εκτίμηση", x.mu.toFixed(1))+
+    '</div></div>';
+}
+var _meLastRows = [];
+function renderMePage(){
+  var el = document.getElementById("mePage");
+  if(!el || !mePageOn) return;
+  if(REFEREES === null){ loadReferees().then(renderMePage); el.innerHTML = '<div class="smEmpty"><b>Φόρτωση…</b></div>'; return; }
+  var all = meCompute(), s = meState;
+  var rowsAll = meFilter(all), rows = rowsAll.slice(0, s.limit || ME_LIST_CAP);
+  _meLastRows = rows;
+  // Ο αριθμός σε κάθε επιλογή = πόσα θα έβγαιναν αν την πατούσες (με τα υπόλοιπα φίλτρα ως έχουν).
+  var chip = function(group, v, label){
+    var o = {}; o[group] = v;
+    return '<button type="button" class="smChip cat'+(s[group] === v ? " on" : "")+'" data-me'+group+'="'+v+'">'+label+
+      ' <span class="smCnt">'+meFilter(all, o).length+'</span></button>';
+  };
+  var ctrls = '<div class="smCtrls">'+
+    '<div class="smRow"><span class="smLbl">Διαιτητής</span>'+chip("ref","all","Με και χωρίς")+
+      chip("ref","with","Με διαιτητή")+chip("ref","without","Χωρίς διαιτητή")+'</div>'+
+    '<div class="smRow"><span class="smLbl">Κατηγορία</span>'+chip("cat","all","Όλες")+chip("cat","cards","Κάρτες")+chip("cat","fouls","Φάουλ")+
+      '<span class="smLbl">Αγορά</span>'+chip("part","all","Όλες")+chip("part","tot","Σύνολο αγώνα")+chip("part","team","Ομάδα")+'</div>'+
+    '<div class="smRow"><span class="smLbl">Πλευρά</span>'+chip("side","all","Over & Under")+chip("side","over","Over")+chip("side","under","Under")+'</div>'+
+    '<div class="smRow"><span class="smLbl">Εταιρεία</span>'+chip("book","all","Όλες")+
+      '<button type="button" class="smChip cat'+(s.book === "stoiximan" ? " on" : "")+'" data-mebook="stoiximan">'+bookLogoHtml("stoiximan","sm")+'Stoiximan</button>'+
+      '<button type="button" class="smChip cat'+(s.book === "superbet" ? " on" : "")+'" data-mebook="superbet">'+bookLogoHtml("superbet","sm")+'Superbet</button></div>'+
+    '<div class="smRow"><span class="smLbl">Απόδοση</span>'+
+      '<span class="smNum"><input type="text" inputmode="decimal" data-menum="minOdds" value="'+s.minOdds.toFixed(2)+'"></span>'+
+      '<span class="smLbl">έως</span>'+
+      '<span class="smNum"><input type="text" inputmode="decimal" data-menum="maxOdds" value="'+s.maxOdds.toFixed(2)+'"></span>'+
+      '<button type="button" class="smToggle'+(s.best ? " on" : "")+'" data-mebest="1" title="Από τις γραμμές της ίδιας αγοράς (π.χ. Over 3.5/4.5/5.5 κάρτες) κράτα μόνο αυτή με το μεγαλύτερο EDGE">Μία γραμμή ανά αγορά</button>'+
+    '</div></div>';
+  var body;
+  if(!rows.length){
+    body = '<div class="smEmpty"><b>Τίποτα με αυτά τα φίλτρα</b><span>'+
+      (all.length ? 'Δοκίμασε άλλο εύρος απόδοσης ή «Όλες» στα φίλτρα.' :
+        'Δεν υπάρχουν ακόμα γραμμές καρτών/φάουλ από τις εταιρείες για τους αγώνες του feed.')+'</span></div>';
+  } else {
+    body = '<div class="smList">'+rows.map(meCardHtml).join("")+'</div>'+
+      (rowsAll.length > rows.length ? '<div class="smMoreWrap"><span class="smHint">Δείχνονται '+rows.length+' από '+rowsAll.length+'</span>'+
+        '<button type="button" class="smToggle" data-memore="1">Δείξε άλλα '+Math.min(ME_LIST_CAP, rowsAll.length-rows.length)+'</button></div>' : '');
+  }
+  el.innerHTML =
+    '<div class="smHeadBar">'+
+      '<button type="button" class="bbBackBtn" data-meact="back">← Πίσω</button>'+
+      '<div class="smTitleWrap"><div class="bbPageTitle">ΚΑΡΤΕΣ &amp; ΦΑΟΥΛ · EDGE'+
+        '<span class="bbPageSub">Οι γραμμές των εταιρειών (σύνολο αγώνα και κάθε ομάδα) με τη δική μας εκτίμηση — λίγκα, ομάδες, αντίπαλοι και διαιτητής — από το μεγαλύτερο EDGE προς τα κάτω.</span></div></div>'+
+    '</div>'+ctrls+body+
+    '<div class="smNote">EDGE = δική μας πιθανότητα − 1/απόδοση (ίδιος τύπος με τις κύριες σειρές). Σε αγώνες χωρίς διαιτητή η εκτίμηση τον μετράει ουδέτερο· '+
+      'όταν ανακοινωθεί, η ωριαία ενημέρωση τον φέρνει και τα νούμερα αλλάζουν. Το «i» σε κάθε κάρτα ανοίγει την πλήρη εκτίμηση του αγώνα.</div>'+
+    '<div class="smBackWrap"><button type="button" class="bbBackBtn" data-meact="back">← Πίσω στη λίστα</button></div>';
+}
+function openMePage(){
+  if(smPageOn) closeSmPage();
+  if(bbPageOn) closeBbPage();
+  mePageOn = true;
+  meState.limit = 0;
+  var fsB = document.getElementById("filtersBackdrop"), fsS = document.getElementById("filtersSheet");
+  if(fsB) fsB.hidden = true;
+  if(fsS) fsS.hidden = true;
+  document.body.classList.add("mePageOn");
+  document.getElementById("mePage").hidden = false;
+  renderMePage();
+  window.scrollTo(0, 0);
+}
+function closeMePage(){
+  mePageOn = false;
+  document.body.classList.remove("mePageOn");
+  var el = document.getElementById("mePage");
+  el.hidden = true; el.innerHTML = "";
+  window.scrollTo(0, 0);
 }
 function refereeTipHtml(r){
   var s = matchSidesOf(r);
@@ -4082,10 +4292,20 @@ function fmtMatchTime(ms){
 // Ημερομηνία αγώνα ως "YYYY-MM-DD" σε ώρα Ελλάδος — ΙΔΙΑ μορφή με την τιμή
 // ενός <input type="date"> (πάντα ISO, ανεξάρτητα locale), ώστε να συγκρίνονται
 // απευθείας στο φίλτρο ημερομηνίας.
+// Το toLocaleDateString με timeZone είναι αργό (~0,15ms) και καλείται χιλιάδες
+// φορές με τις ίδιες ώρες έναρξης — κρατάμε τα αποτελέσματα (2026-12-02).
+var _athensDateCache = {}, _athensDateFmt = null;
 function athensDateISO(ms){
   if(!ms) return null;
-  try{ return new Date(ms).toLocaleDateString("en-CA", {timeZone:"Europe/Athens"}); }
-  catch(e){ return null; }
+  var c = _athensDateCache[ms];
+  if(c !== undefined) return c;
+  try{
+    if(!_athensDateFmt) _athensDateFmt = new Intl.DateTimeFormat("en-CA", {timeZone:"Europe/Athens", year:"numeric", month:"2-digit", day:"2-digit"});
+    c = _athensDateFmt.format(new Date(ms));
+  }catch(e){
+    try{ c = new Date(ms).toLocaleDateString("en-CA", {timeZone:"Europe/Athens"}); }catch(e2){ c = null; }
+  }
+  return (_athensDateCache[ms] = c);
 }
 function catLabel(c){ return CATS[c].label; }
 
@@ -6276,6 +6496,7 @@ function smCtrlHtml(allRows){
 
 /* ---------- σελίδα ---------- */
 function openSmPage(){
+  if(mePageOn) closeMePage();
   smPageOn = true;
   _smCache.key = "";
   var fsB = document.getElementById("filtersBackdrop"), fsS = document.getElementById("filtersSheet");
@@ -6369,6 +6590,7 @@ function bbPageCombos(r){
 }
 function openBbPage(){
   if(smPageOn) closeSmPage();
+  if(mePageOn) closeMePage();
   bbPageState.n = ([5,10,15,20].indexOf(activeWindow)>=0) ? activeWindow : 10;
   bbPageState.venue = "any";
   bbPageState.fill = lastFillGlobalOn;
@@ -7504,6 +7726,48 @@ document.getElementById("smGoPageRow").addEventListener("click", function(e){
   closeAllMsMenus(null);
   openSmPage();
 });
+document.getElementById("meOpenBtn").addEventListener("click", function(e){
+  e.stopPropagation();
+  closeAllMsMenus(null);
+  openMePage();
+});
+/* ---------- ΚΑΡΤΕΣ & ΦΑΟΥΛ EDGE: κλικ της σελίδας ---------- */
+document.getElementById("mePage").addEventListener("click", function(e){
+  var t = e.target.closest ? e.target : null;
+  if(!t) return;
+  if(t.closest("[data-meact='back']")){ closeMePage(); return; }
+  var info = t.closest("[data-meidx]");
+  if(info){
+    e.stopPropagation();
+    var x = _meLastRows[parseInt(info.getAttribute("data-meidx"), 10)];
+    if(x) showComboTip(info, refereeTipHtml(x.r));
+    return;
+  }
+  if(t.closest("[data-memore]")){ meState.limit = (meState.limit || ME_LIST_CAP) + ME_LIST_CAP; renderMePage(); return; }
+  var groups = ["ref","cat","part","side","book"];
+  for(var i=0;i<groups.length;i++){
+    var c = t.closest("[data-me"+groups[i]+"]");
+    if(c){ meState[groups[i]] = c.getAttribute("data-me"+groups[i]); meState.limit = 0; renderMePage(); return; }
+  }
+  if(t.closest("[data-mebest]")){ meState.best = !meState.best; meState.limit = 0; renderMePage(); return; }
+});
+(function(){
+  var page = document.getElementById("mePage");
+  function commit(inp){
+    var k = inp.getAttribute("data-menum"), v = parseFloat(String(inp.value).replace(",", "."));
+    if(isFinite(v)){
+      v = Math.max(1.01, Math.min(100, v));
+      meState[k] = v;
+      if(meState.minOdds > meState.maxOdds){ if(k === "minOdds") meState.maxOdds = v; else meState.minOdds = v; }
+      meState.limit = 0;
+    }
+    renderMePage();
+  }
+  page.addEventListener("change", function(e){ if(e.target.matches && e.target.matches("[data-menum]")) commit(e.target); });
+  page.addEventListener("keydown", function(e){
+    if(e.key === "Enter" && e.target.matches && e.target.matches("[data-menum]")){ e.preventDefault(); commit(e.target); }
+  });
+})();
 /* ---------- SURE/MIDDLE: όλα τα κλικ της σελίδας, με ανάθεση ---------- */
 document.getElementById("smPage").addEventListener("click", function(e){
   var t = e.target.closest ? e.target : null;
