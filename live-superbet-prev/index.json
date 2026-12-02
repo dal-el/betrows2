@@ -386,7 +386,7 @@
   "name": "Bayern Munich - Paderborn",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-04_bayern-munich-paderborn_14873501.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "RB Leipzig - Mainz 05",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_rb-leipzig-mainz-05_14873502.json"
  },
  {
@@ -406,7 +406,7 @@
   "name": "Bayer Leverkusen - Borussia Mönchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_bayer-leverkusen-borussia-monchengladbach_14873503.json"
  },
  {
@@ -416,7 +416,7 @@
   "name": "Freiburg - TSG Hoffenheim",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_freiburg-tsg-hoffenheim_14873504.json"
  },
  {
@@ -426,7 +426,7 @@
   "name": "Augsburg - FC Koln",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_augsburg-fc-koln_14873506.json"
  },
  {
@@ -436,7 +436,7 @@
   "name": "Union Berlin - Hamburger SV",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "bundesliga/2026-12-05_union-berlin-hamburger-sv_14873507.json"
  },
  {

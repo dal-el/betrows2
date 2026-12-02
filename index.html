@@ -434,6 +434,51 @@ header{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:flex-end;justify-co
 .refTip .rtD{font-family:"IBM Plex Mono",monospace;font-size:9.5px;text-align:right;color:var(--text-faint);
   font-variant-numeric:tabular-nums}
 .refTip .rtV small{font-size:8.5px;font-weight:500;color:var(--text-faint);margin-left:1px}
+.rtRankBtn{flex:none;width:18px;height:18px;border-radius:50%;padding:0;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;background:var(--surface-2);
+  border:1px solid var(--border);color:var(--text-faint);font-size:11px;font-style:italic;
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1}
+.rtRankBtn:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+/* Κατάταξη διαιτητών λίγκας (παράθυρο πάνω από τη σελίδα) */
+.refRankBack{position:fixed;inset:0;z-index:300;background:rgba(4,7,15,.62);display:flex;
+  align-items:center;justify-content:center;padding:12px}
+.refRank{width:min(470px, 100%);max-height:min(82vh, 720px);display:flex;flex-direction:column;
+  background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:0 12px 48px rgba(0,0,0,.6);
+  overflow:hidden}
+.refRank .rrTop{display:flex;align-items:flex-start;gap:10px;padding:12px 14px 10px;border-bottom:1px solid var(--border)}
+.refRank .rrTop>div{flex:1;min-width:0}
+.refRank .rrTitle{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:800;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--accent)}
+.refRank .rrSub{margin-top:4px;font-size:11px;line-height:1.4;color:var(--text-faint)}
+.refRank .rrClose{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--border);
+  background:var(--surface-2);color:var(--text-dim);font-size:16px;line-height:1;cursor:pointer;padding:0}
+.refRank .rrBody{overflow-y:auto;padding:6px 8px 10px}
+.refRank .rrRow{display:grid;grid-template-columns:22px 1fr 52px 58px 54px;column-gap:6px;align-items:baseline;
+  padding:5px 6px;border-radius:7px;font-size:12px}
+.refRank .rrRow:nth-child(even):not(.rrHeadRow){background:rgba(255,255,255,.025)}
+.refRank .rrHeadRow{position:sticky;top:-6px;z-index:1;background:var(--surface);padding-top:8px;padding-bottom:6px;
+  border-bottom:1px solid var(--border);border-radius:0;margin-bottom:3px;
+  font-family:"IBM Plex Mono",monospace;font-size:8.5px;font-weight:800;letter-spacing:.07em;color:var(--text-faint)}
+.refRank .rrSort{all:unset;cursor:pointer;text-align:right;font-family:"IBM Plex Mono",monospace;font-size:9px;
+  font-weight:800;letter-spacing:.05em;color:var(--text-faint);text-transform:uppercase}
+.refRank .rrSort.on{color:var(--accent)}
+.refRank .rrSort.on::after{content:" ▼";font-size:7px}
+.refRank .rrPos{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--text-faint)}
+.refRank .rrName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text)}
+.refRank .rrName small{font-size:10px;color:var(--text-faint)}
+.refRank .rrV{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;color:var(--text-dim)}
+.refRank .rrV.on{font-weight:800;color:var(--text)}
+.refRank .rrRow.me{background:var(--accent-soft);box-shadow:inset 3px 0 0 var(--accent)}
+.refRank .rrRow.me .rrName{font-weight:700}
+.refRank .rrAvg{margin:3px 0;border-top:1px dashed var(--border);border-bottom:1px dashed var(--border);border-radius:0}
+.refRank .rrAvg .rrName{color:var(--accent);font-weight:700}
+.refRank .rrNote{margin:10px 6px 2px;font-size:10.5px;line-height:1.4;color:var(--text-faint)}
+:root[data-theme="light"] .refRank .rrRow:nth-child(even):not(.rrHeadRow){background:rgba(20,24,40,.035)}
+:root[data-theme="light"] .refRankBack{background:rgba(20,24,40,.35)}
+@media(max-width:600px){
+  .refRank .rrRow{grid-template-columns:18px 1fr 44px 50px 48px;column-gap:4px;font-size:11.5px;padding:5px 4px}
+  .refRank .rrName small{font-size:9.5px}
+}
 /* Κινητό: χωρίς σήματα/λογότυπο, ώστε να χωράνε τα ονόματα δίπλα στο 1Χ2. */
 @media(max-width:600px){
   .matchBar{gap:7px;padding:5px 13px 7px 12px}
@@ -2821,46 +2866,172 @@ function matchBarHtml(r){
 var REF_GROUP = {"premier-league":"eng", "championship":"eng"};
 var REF_STOP = {de:1,da:1,"do":1,dos:1,das:1,del:1,van:1,von:1,der:1,di:1,la:1,le:1};
 var _refIndex = null, _refRowsCache = {}, _leagueRefAvgCache = {};
+// Υποκοριστικά -> πλήρες μικρό όνομα ("Andy Madley" = "Andrew Madley",
+// "Michalis Matsoukas" = "Michail Matsoukas").
+var REF_NICK = {andy:"andrew", drew:"andrew", bobby:"robert", bob:"robert", rob:"robert", robbie:"robert",
+  tom:"thomas", tommy:"thomas", sam:"samuel", josh:"joshua", chris:"christopher", mike:"michael",
+  mick:"michael", matt:"matthew", dave:"david", tony:"anthony", steve:"stephen", steven:"stephen",
+  jim:"james", jimmy:"james", jamie:"james", ben:"benjamin", dan:"daniel", danny:"daniel",
+  nick:"nicholas", alex:"alexander", will:"william", bill:"william", billy:"william", joe:"joseph",
+  ed:"edward", eddie:"edward", charlie:"charles", pete:"peter", tim:"timothy", greg:"gregory",
+  jon:"jonathan", ollie:"oliver", phil:"philip", rich:"richard", rick:"richard", stu:"stuart",
+  geoff:"geoffrey", jeff:"geoffrey",
+  michalis:"michail", giorgos:"georgios", yiorgos:"georgios", dimitris:"dimitrios",
+  vassilis:"vasileios", vasilis:"vasileios", vasilios:"vasileios", giannis:"ioannis", yiannis:"ioannis",
+  nikos:"nikolaos", kostas:"konstantinos", costas:"konstantinos", thanasis:"athanasios", tasos:"anastasios",
+  panos:"panagiotis", spyros:"spyridon", vangelis:"evangelos", manolis:"emmanouil", lefteris:"eleftherios",
+  stelios:"stylianos", sotiris:"sotirios", babis:"charalampos", antonis:"antonios", thodoris:"theodoros",
+  meletis:"meletios", fotis:"fotios", photis:"fotios", akis:"akis"};
+// "Επώνυμο, Όνομα[, Χώρα]" -> "Όνομα Επώνυμο" ("Fernandes de Lima, Felipe, Brazil",
+// "Matsoukas, Michalis"). Με ένα κόμμα και πολλές λέξεις πριν = "Όνομα, Χώρα".
+function refNamePart(s){
+  var parts = String(s||"").split(",").map(function(x){ return x.trim(); });
+  if(parts.length >= 3 && parts[1]) return parts[1]+" "+parts[0];
+  if(parts.length === 2 && parts[1] && !/\s/.test(parts[0]) && !/\s/.test(parts[1])) return parts[1]+" "+parts[0];
+  return parts[0];
+}
 function refTokens(s){
-  var n = String(s||"").split(",")[0];
-  try{ n = n.normalize("NFD").replace(/[̀-ͯ]/g, ""); }catch(e){}
-  return n.toLowerCase().replace(/[^a-z\s]/g, " ").split(/\s+/)
+  var n = refNamePart(s);
+  try{ n = n.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }catch(e){}
+  var tk = n.toLowerCase().replace(/[^a-z\s]/g, " ").split(/\s+/)
     .filter(function(x){ return x && !REF_STOP[x]; });
+  var f0 = tk.length ? tk[0] : "";
+  if(tk.length && REF_NICK[tk[0]]) tk[0] = REF_NICK[tk[0]];
+  // ελληνικές μεταγραφές: Photios = Fotios
+  tk = tk.map(function(x){ return x.replace(/ph/g, "f"); });
+  tk.f0 = f0;   // το μικρό όνομα ΟΠΩΣ γράφτηκε (για αρχικά: "T." = "Tony")
+  return tk;
 }
-function refCompatible(a, b){
+// Πόσο ταιριάζουν δύο γραφές: 0 = καθόλου (άλλος άνθρωπος). Κανόνες: ίδιο μικρό
+// όνομα (ή αρχικό του), το ΕΠΩΝΥΜΟ (τελευταία λέξη του συντομότερου) υπάρχει
+// αυτούσιο στο μεγαλύτερο, και κάθε ενδιάμεση λέξη υπάρχει (ή ως αρχικό).
+function refMatchScore(a, b){
+  var sc = refMatchScore1(a, b);
+  if(!sc && a.length === 2 && b.length === 2){   // "Moschou Dimitrios" = "Dimitrios Moschou"
+    var r = [a[1], a[0]]; r.f0 = a[1];
+    sc = refMatchScore1(r, b);
+  }
+  return sc;
+}
+function refEditDist(a, b){
+  var prev = [], cur, i, j;
+  for(j=0;j<=b.length;j++) prev[j] = j;
+  for(i=1;i<=a.length;i++){
+    cur = [i];
+    for(j=1;j<=b.length;j++)
+      cur[j] = Math.min(prev[j]+1, cur[j-1]+1, prev[j-1]+(a.charAt(i-1) === b.charAt(j-1) ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+function refMatchScore1(a, b){
   var s = a.length <= b.length ? a : b, l = s === a ? b : a;
-  if(s.length < 2) return false;
+  if(s.length < 2) return 0;
   var f1 = s[0], f2 = l[0];
-  if(!(f1 === f2 || (f1.length === 1 && f2.charAt(0) === f1) || (f2.length === 1 && f1.charAt(0) === f2))) return false;
-  var rest = l.slice(1);
-  for(var i=1;i<s.length;i++){
+  var ini = function(x, full, orig){ return x.length === 1 && (full.charAt(0) === x || (orig || "").charAt(0) === x); };
+  var typo = !(f1 === f2 || ini(f1, f2, l.f0) || ini(f2, f1, s.f0));
+  // ορθογραφικές παραλλαγές μικρού ονόματος (Rueben/Ruebyn, Giuseppe/Guiseppe)
+  if(typo && !(Math.min(f1.length, f2.length) >= 5 && refEditDist(f1, f2) <= (Math.min(f1.length, f2.length) >= 7 ? 2 : 1))) return 0;
+  var rest = l.slice(1), last = s[s.length-1];
+  if(last.length < 2 || rest.indexOf(last) < 0) return 0;
+  var score = (f1 === f2 ? 2 : 1) + 2;
+  for(var i=1;i<s.length-1;i++){
     var tk = s[i];
-    if(tk.length === 1){ if(!rest.some(function(x){ return x.charAt(0) === tk; })) return false; }
-    else if(rest.indexOf(tk) < 0) return false;
+    var hit = rest.some(function(x){
+      return x === tk || (tk.length === 1 && x.charAt(0) === tk) || (x.length === 1 && tk.charAt(0) === x);
+    });
+    if(!hit) return 0;
+    score += 1;
   }
-  return true;
+  return score + (s.length === l.length ? 1 : 0);
 }
+function refCompatible(a, b){ return refMatchScore(a, b) > 0; }
 function refGroupOf(lg){ return REF_GROUP[lg] || lg; }
-function refereeRows(lg, refStr){
-  var g = refGroupOf(lg), ck = g+"|"+refStr;
-  if(_refRowsCache[ck]) return _refRowsCache[ck];
-  if(!_refIndex){
-    _refIndex = {};
-    for(var i=0;i<DATA.length;i++){
-      var m = DATA[i];
-      if(!m.ref) continue;
-      var gg = refGroupOf(m.lg), byName = _refIndex[gg] || (_refIndex[gg] = {});
-      var e = byName[m.ref] || (byName[m.ref] = {tok: refTokens(m.ref), rows: []});
-      e.rows.push(m);
-    }
+function buildRefIndex(){
+  if(_refIndex) return;
+  _refIndex = {};
+  for(var i=0;i<DATA.length;i++){
+    var m = DATA[i];
+    if(!m.ref) continue;
+    var gg = refGroupOf(m.lg), byName = _refIndex[gg] || (_refIndex[gg] = {});
+    var e = byName[m.ref] || (byName[m.ref] = {tok: refTokens(m.ref), rows: []});
+    e.rows.push(m);
   }
-  var want = refTokens(refStr), out = [], names = _refIndex[g] || {};
-  Object.keys(names).forEach(function(nm){
-    if(refCompatible(want, names[nm].tok)) out = out.concat(names[nm].rows);
+}
+// Ομαδοποίηση όλων των γραφών σε ΠΡΟΣΩΠΑ ανά χώρα: πρώτα τα πλήρη ονόματα μεταξύ
+// τους, μετά κάθε συντομογραφία ("A. Kitchen") πάει στο ΜΟΝΑΔΙΚΟ πρόσωπο που
+// ταιριάζει — αν ταιριάζει σε δύο, μένει χωριστά για να μην ενωθούν δύο άνθρωποι.
+var _refClusters = {};
+function refClustersFor(g){
+  if(_refClusters[g]) return _refClusters[g];
+  buildRefIndex();
+  var names = _refIndex[g] || {}, keys = Object.keys(names), parent = {};
+  var find = function(k){ while(parent[k] !== k){ parent[k] = parent[parent[k]]; k = parent[k]; } return k; };
+  var union = function(a, b){ a = find(a); b = find(b); if(a !== b) parent[b] = a; };
+  var isAbbr = function(tok){ return tok.length < 2 || tok[0].length === 1; };
+  keys.forEach(function(k){ parent[k] = k; });
+  var full = keys.filter(function(k){ return !isAbbr(names[k].tok); });
+  var abbr = keys.filter(function(k){ return isAbbr(names[k].tok); });
+  for(var i=0;i<full.length;i++)
+    for(var j=i+1;j<full.length;j++)
+      if(refCompatible(names[full[i]].tok, names[full[j]].tok)) union(full[i], full[j]);
+  var sameAbbr = {};
+  abbr.forEach(function(k){
+    var sk = names[k].tok.join(" ");
+    if(sameAbbr[sk]) union(sameAbbr[sk], k); else sameAbbr[sk] = k;
   });
-  out.sort(function(a, b){ return a.d < b.d ? 1 : (a.d > b.d ? -1 : 0); });
-  _refRowsCache[ck] = out;
-  return out;
+  abbr.forEach(function(k){
+    var roots = {}, tk = names[k].tok;
+    full.forEach(function(f){
+      var ft = names[f].tok;
+      var sc = tk.length === 1 ? ((tk[0].length > 2 && ft[ft.length-1] === tk[0]) ? 1 : 0) : refMatchScore(tk, ft);
+      var r = find(f);
+      if(sc > (roots[r] || 0)) roots[r] = sc;
+    });
+    var rs = Object.keys(roots).sort(function(a, b){ return roots[b] - roots[a]; });
+    if(rs.length === 1 || (rs.length > 1 && roots[rs[0]] > roots[rs[1]])) union(rs[0], k);
+  });
+  var map = {}, byRaw = {};
+  keys.forEach(function(k){
+    var r = find(k), c = map[r] || (map[r] = {raws: [], rows: []});
+    c.raws.push(k);
+    c.rows = c.rows.concat(names[k].rows);
+  });
+  var clusters = Object.keys(map).map(function(r){
+    var c = map[r];
+    c.rows.sort(function(a, b){ return a.d < b.d ? 1 : (a.d > b.d ? -1 : 0); });
+    // Όνομα προς εμφάνιση: πλήρης γραφή, κατά προτίμηση με τη σειρά που
+    // επιβεβαιώνουν τα αρχικά ("D. England" -> "Darren England", όχι "England Darren").
+    var abbrs = c.raws.filter(function(k){ return isAbbr(names[k].tok); });
+    var orderOk = function(k){
+      return abbrs.some(function(a){ return refMatchScore1(names[a].tok, names[k].tok) > 0; }) ? 0 : 1;
+    };
+    var best = c.raws.slice().sort(function(a, b){
+      var fa = isAbbr(names[a].tok) ? 1 : 0, fb = isAbbr(names[b].tok) ? 1 : 0;
+      return fa - fb || orderOk(a) - orderOk(b) || names[b].rows.length - names[a].rows.length;
+    })[0];
+    c.name = refNamePart(best);
+    c.raws.forEach(function(k){ byRaw[k] = c; });
+    return c;
+  });
+  return (_refClusters[g] = {clusters: clusters, byRaw: byRaw, names: names});
+}
+function refereeCluster(lg, refStr){
+  var C = refClustersFor(refGroupOf(lg));
+  if(C.byRaw[refStr]) return C.byRaw[refStr];
+  var want = refTokens(refStr), best = null, bestSc = 0;
+  C.clusters.forEach(function(c){
+    var sc = 0;
+    c.raws.forEach(function(k){ sc = Math.max(sc, refMatchScore(want, C.names[k].tok)); });
+    if(sc > bestSc || (sc === bestSc && sc > 0 && c.rows.length > best.rows.length)){ best = c; bestSc = sc; }
+  });
+  return best;
+}
+function refereeRows(lg, refStr){
+  var ck = refGroupOf(lg)+"|"+refStr;
+  if(_refRowsCache[ck]) return _refRowsCache[ck];
+  var c = refereeCluster(lg, refStr);
+  return (_refRowsCache[ck] = c ? c.rows : []);
 }
 function refMetric(m, k){
   if(k === "cards"){
@@ -2868,6 +3039,7 @@ function refMetric(m, k){
     return (h == null || a == null) ? null : h + a;
   }
   if(k === "fouls") return (m.hf == null || m.af == null) ? null : m.hf + m.af;
+  if(k === "yellows") return (m.hy == null || m.ay == null) ? null : m.hy + m.ay;
   if(k === "pens") return (Array.isArray(m.pk) && m.pk.length === 2) ? (m.pk[0]||0) + (m.pk[1]||0) : null;
   return null;
 }
@@ -2914,6 +3086,93 @@ function refereeStatsHtml(lg, refStr){
     ' · Λίγκα: μέσος όρος τρέχουσας σεζόν'+
     (pensPending ? '<br>Τα πέναλτι συμπληρώνονται σταδιακά (κάθε ωριαία ενημέρωση).' : '')+'</div>';
 }
+/* ---------- ΚΑΤΑΤΑΞΗ ΔΙΑΙΤΗΤΩΝ ΛΙΓΚΑΣ (ζητήθηκε 2026-12-02) ----------
+   Από το "i" μέσα στο tooltip του διαιτητή: όλοι οι διαιτητές που σφύριξαν στη
+   λίγκα την τρέχουσα σεζόν, από τον πιο αυστηρό στον πιο χαλαρό, με μέσο όρο
+   ανά αγώνα στους τελευταίους 30 αγώνες τους (ή όσους έχουν — σε παρένθεση).
+   Η γραμμή "Μ.Ο. λίγκας" μπαίνει στη θέση της: πάνω της οι αυστηρότεροι. */
+var REF_RANK_LAST = 30;
+var REF_RANK_COLS = [["fouls","Φάουλ",1],["yellows","Κίτρινες",1],["pens","Πέναλτι",2]];
+function leagueRefRanking(lg){
+  var C = refClustersFor(refGroupOf(lg)), seen = [], season = currentSeasonMatches(lg);
+  season.forEach(function(m){
+    var c = m.ref ? C.byRaw[m.ref] : null;
+    if(c && seen.indexOf(c) < 0) seen.push(c);
+  });
+  return seen.map(function(c){
+    var last = c.rows.slice(0, REF_RANK_LAST), o = {c: c, name: c.name, n: last.length};
+    REF_RANK_COLS.forEach(function(d){ o[d[0]] = refAvg(last, d[0], 0); });
+    return o;
+  });
+}
+function refRankTableHtml(lg, list, key, meC){
+  var lgAvg = {}, anyPending = false;
+  REF_RANK_COLS.forEach(function(d){ lgAvg[d[0]] = refAvg(currentSeasonMatches(lg), d[0], 0); });
+  var val = function(o){ return o[key] ? o[key].avg : -1; };
+  var sorted = list.slice().sort(function(a, b){ return val(b) - val(a) || b.n - a.n; });
+  var cells = function(o, isAvg){
+    return REF_RANK_COLS.map(function(d){
+      var v = o[d[0]];
+      if(!v && d[0] === "pens" && !isAvg) anyPending = true;
+      return '<span class="rrV'+(d[0] === key ? ' on' : '')+'">'+(v ? v.avg.toFixed(d[2]) : "—")+'</span>';
+    }).join("");
+  };
+  var html = '<div class="rrRow rrHeadRow"><span class="rrPos">#</span><span class="rrName">ΔΙΑΙΤΗΤΗΣ (ΑΓΩΝΕΣ)</span>'+
+    REF_RANK_COLS.map(function(d){
+      return '<button type="button" class="rrSort'+(d[0] === key ? ' on' : '')+'" data-k="'+d[0]+'">'+d[1]+'</button>';
+    }).join("")+'</div>';
+  var avgDone = !lgAvg[key], pos = 0;
+  var avgRow = '<div class="rrRow rrAvg"><span class="rrPos"></span><span class="rrName">Μ.Ο. λίγκας <small>(σεζόν)</small></span>'+
+    cells(lgAvg, true)+'</div>';
+  sorted.forEach(function(o){
+    if(!avgDone && lgAvg[key] && val(o) < lgAvg[key].avg){ html += avgRow; avgDone = true; }
+    pos++;
+    html += '<div class="rrRow'+(o.c === meC ? ' me' : '')+'"><span class="rrPos">'+(o[key] ? pos : "")+'</span>'+
+      '<span class="rrName">'+escAttr(o.name)+' <small>('+o.n+')</small></span>'+cells(o, false)+'</div>';
+  });
+  if(!avgDone) html += avgRow;
+  if(anyPending) html += '<div class="rrNote">Τα πέναλτι συμπληρώνονται σταδιακά (κάθε ωριαία ενημέρωση) — όσοι δεν έχουν ακόμα, μπαίνουν στο τέλος.</div>';
+  return html;
+}
+function openRefRank(lg, refStr){
+  closeRefRank();
+  if(!DATA || !DATA.length) return;
+  var list = leagueRefRanking(lg), meC = refStr ? refereeCluster(lg, refStr) : null;
+  var lgName = (currentSeasonMatches(lg)[0] || {}).ln || lg, key = "fouls";
+  var back = document.createElement("div");
+  back.className = "refRankBack";
+  back.innerHTML = '<div class="refRank" role="dialog" aria-modal="true" aria-label="Κατάταξη διαιτητών">'+
+    '<div class="rrTop"><div><div class="rrTitle">ΔΙΑΙΤΗΤΕΣ · '+escAttr(lgName)+'</div>'+
+    '<div class="rrSub">Μέσος όρος ανά αγώνα στους τελευταίους '+REF_RANK_LAST+' αγώνες του καθενός · '+
+    'από τον πιο αυστηρό στον πιο χαλαρό · πάτα στήλη για ταξινόμηση</div></div>'+
+    '<button type="button" class="rrClose" aria-label="Κλείσιμο">×</button></div>'+
+    '<div class="rrBody"></div></div>';
+  var body = back.querySelector(".rrBody");
+  var draw = function(){ body.innerHTML = list.length ? refRankTableHtml(lg, list, key, meC) :
+    '<div class="rrNote">Δεν υπάρχουν ακόμα διαιτητές με αγώνες φέτος σε αυτή τη λίγκα.</div>'; };
+  draw();
+  back.addEventListener("click", function(e){
+    if(e.target === back || (e.target.closest && e.target.closest(".rrClose"))){ closeRefRank(); return; }
+    var s = e.target.closest ? e.target.closest(".rrSort") : null;
+    if(s){ key = s.getAttribute("data-k"); draw(); }
+  });
+  document.body.appendChild(back);
+  var me = body.querySelector(".rrRow.me");
+  if(me && me.scrollIntoView) try{ me.scrollIntoView({block: "center"}); }catch(e){}
+}
+function closeRefRank(){
+  var b = document.querySelector(".refRankBack");
+  if(b) b.remove();
+}
+document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeRefRank(); });
+document.addEventListener("click", function(e){
+  var b = e.target.closest ? e.target.closest(".rtRankBtn") : null;
+  if(!b) return;
+  e.stopPropagation();
+  var tip = b.closest(".comboTip");
+  if(tip && tip._cleanup) tip._cleanup();
+  openRefRank(b.getAttribute("data-lg"), b.getAttribute("data-ref"));
+});
 function refereeTipHtml(r){
   var s = matchSidesOf(r);
   var pair = (s.h || r.matchHome || "")+" – "+(s.a || r.matchAway || "");
@@ -2926,9 +3185,12 @@ function refereeTipHtml(r){
     if(!x) body = none("Δεν υπάρχουν ακόμα στοιχεία διαιτητή για αυτόν τον αγώνα");
     else if(!x.ref) body = none("Δεν έχει ανακοινωθεί ακόμα");
     else {
-      var parts = String(x.ref).split(/,\s*/);
-      body = '<div class="atRow best"><span class="atName">'+escAttr(parts[0])+'</span>'+
-        (parts.length>1 ? '<span class="rtCountry">'+escAttr(parts.slice(1).join(", "))+'</span>' : '')+'</div>';
+      var parts = String(x.ref).split(/,\s*/), nm = refNamePart(x.ref);
+      var ctry = parts.length >= 3 ? parts.slice(2).join(", ") : (parts.length === 2 && nm === parts[0] ? parts[1] : "");
+      body = '<div class="atRow best"><span class="atName">'+escAttr(nm)+'</span>'+
+        (ctry ? '<span class="rtCountry">'+escAttr(ctry)+'</span>' : '')+
+        '<button type="button" class="rtRankBtn" data-lg="'+escAttr(r.league||"")+'" data-ref="'+escAttr(x.ref)+'"'+
+        ' title="Κατάταξη διαιτητών της λίγκας" aria-label="Κατάταξη διαιτητών της λίγκας">i</button></div>';
       body += refereeStatsHtml(r.league, x.ref);
     }
   }
