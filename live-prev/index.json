@@ -2,46 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904435",
-  "name": "Brentford FC - Arsenal FC",
-  "startTime": 1796242500000,
-  "dateStr": "2026-12-02",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-02_brentford-fc-arsenal-fc_95904435.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904453",
-  "name": "Newcastle United - Manchester United",
-  "startTime": 1796242500000,
-  "dateStr": "2026-12-02",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-02_newcastle-united-manchester-united_95904453.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904464",
-  "name": "Aston Villa - Everton FC",
-  "startTime": 1796242500000,
-  "dateStr": "2026-12-02",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-02_aston-villa-everton-fc_95904464.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904465",
-  "name": "AFC Bournemouth - Brighton & Hove Albion",
-  "startTime": 1796242500000,
-  "dateStr": "2026-12-02",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-02_afc-bournemouth-brighton-hove-albion_95904465.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "95904442",
   "name": "Tottenham Hotspur - Fulham",
   "startTime": 1796328000000,
@@ -56,7 +16,7 @@
   "name": "Sheffield United - West Ham United",
   "startTime": 1796414400000,
   "dateStr": "2026-12-04",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-04_sheffield-united-west-ham-united_96301064.json"
  },
  {
@@ -162,21 +122,11 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "95307814",
-  "name": "FC Barcelona - Atletico Madrid",
-  "startTime": 1796243400000,
-  "dateStr": "2026-12-02",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-02_fc-barcelona-atletico-madrid_95307814.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92462315",
   "name": "Deportivo Alaves - RCD Espanyol",
   "startTime": 1796414400000,
   "dateStr": "2026-12-04",
-  "marketCount": 92,
+  "marketCount": 113,
   "file": "la-liga/2026-12-04_deportivo-alaves-rcd-espanyol_92462315.json"
  },
  {
