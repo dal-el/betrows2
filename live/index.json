@@ -106,7 +106,7 @@
   "name": "Watford FC - Millwall FC",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 67,
+  "marketCount": 91,
   "file": "championship/2026-12-05_watford-fc-millwall-fc_96300859.json"
  },
  {
@@ -126,7 +126,7 @@
   "name": "Bristol City - Swansea City",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 67,
+  "marketCount": 91,
   "file": "championship/2026-12-05_bristol-city-swansea-city_96301507.json"
  },
  {
@@ -136,7 +136,7 @@
   "name": "Middlesbrough FC - Derby County",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 65,
+  "marketCount": 89,
   "file": "championship/2026-12-05_middlesbrough-fc-derby-county_96301793.json"
  },
  {
@@ -156,7 +156,7 @@
   "name": "Cardiff City - Lincoln City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 67,
+  "marketCount": 91,
   "file": "championship/2026-12-05_cardiff-city-lincoln-city_96301054.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Bologna FC - AS Roma",
   "startTime": 1796413500000,
   "dateStr": "2026-12-04",
-  "marketCount": 104,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-04_bologna-fc-as-roma_94159065.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "AC Monza - Como 1907",
   "startTime": 1796479200000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "serie-a-italy/2026-12-05_ac-monza-como-1907_95079504.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Frosinone - Inter Milan",
   "startTime": 1796490000000,
   "dateStr": "2026-12-05",
-  "marketCount": 110,
+  "marketCount": 116,
   "file": "serie-a-italy/2026-12-05_frosinone-inter-milan_95079376.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "SSC Napoli - US Lecce",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 109,
+  "marketCount": 115,
   "file": "serie-a-italy/2026-12-05_ssc-napoli-us-lecce_95079279.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "FC Bayern Munchen - SC Paderborn 07",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 75,
+  "marketCount": 104,
   "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "SC Freiburg - TSG 1899 Hoffenheim",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "bundesliga/2026-12-05_sc-freiburg-tsg-1899-hoffenheim_95268461.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "FC Augsburg - 1. FC Köln",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "bundesliga/2026-12-05_fc-augsburg-1-fc-koln_95268462.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Bayer 04 Leverkusen - Borussia Monchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "bundesliga/2026-12-05_bayer-04-leverkusen-borussia-monchengladbach_95268469.json"
  },
  {
@@ -326,7 +326,7 @@
   "name": "1. FC Union Berlin - Hamburger SV",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "bundesliga/2026-12-05_1-fc-union-berlin-hamburger-sv_95268487.json"
  },
  {
