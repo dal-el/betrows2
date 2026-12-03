@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "95904442",
-  "name": "Tottenham Hotspur - Fulham",
-  "startTime": 1796328000000,
-  "dateStr": "2026-12-03",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-03_tottenham-hotspur-fulham_95904442.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96143683",
   "name": "Chelsea FC - Liverpool FC",
   "startTime": 1796473800000,
@@ -226,7 +216,7 @@
   "name": "Villarreal CF - Real Sociedad",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
-  "marketCount": 106,
+  "marketCount": 105,
   "file": "la-liga/2026-12-05_villarreal-cf-real-sociedad_92462228.json"
  },
  {
@@ -256,7 +246,7 @@
   "name": "AC Monza - Como 1907",
   "startTime": 1796479200000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-05_ac-monza-como-1907_95079504.json"
  },
  {
@@ -266,7 +256,7 @@
   "name": "Frosinone - Inter Milan",
   "startTime": 1796490000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-05_frosinone-inter-milan_95079376.json"
  },
  {
@@ -296,7 +286,7 @@
   "name": "SC Freiburg - TSG 1899 Hoffenheim",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-05_sc-freiburg-tsg-1899-hoffenheim_95268461.json"
  },
  {
@@ -306,7 +296,7 @@
   "name": "FC Augsburg - 1. FC Köln",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-05_fc-augsburg-1-fc-koln_95268462.json"
  },
  {
@@ -316,7 +306,7 @@
   "name": "Bayer 04 Leverkusen - Borussia Monchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-05_bayer-04-leverkusen-borussia-monchengladbach_95268469.json"
  },
  {
@@ -326,7 +316,7 @@
   "name": "RB Leipzig - FSV Mainz 05",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-05_rb-leipzig-fsv-mainz-05_95268480.json"
  },
  {
@@ -336,7 +326,7 @@
   "name": "1. FC Union Berlin - Hamburger SV",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-05_1-fc-union-berlin-hamburger-sv_95268487.json"
  },
  {
@@ -356,7 +346,7 @@
   "name": "Toulouse FC - Paris Saint-Germain",
   "startTime": 1796413500000,
   "dateStr": "2026-12-04",
-  "marketCount": 108,
+  "marketCount": 109,
   "file": "ligue-1/2026-12-04_toulouse-fc-paris-saint-germain_96104096.json"
  },
  {
