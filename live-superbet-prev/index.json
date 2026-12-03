@@ -126,7 +126,7 @@
   "name": "Bolton Wanderers - Blackburn Rovers",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_bolton-wanderers-blackburn-rovers_14873519.json"
  },
  {
@@ -136,7 +136,7 @@
   "name": "Bristol City - Swansea City",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_bristol-city-swansea-city_14873520.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "Genoa - Torino FC",
   "startTime": 1796556600000,
   "dateStr": "2026-12-06",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-06_genoa-torino-fc_14873526.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "AC Milan - Parma",
   "startTime": 1796586300000,
   "dateStr": "2026-12-06",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "serie-a-italy/2026-12-06_ac-milan-parma_14873529.json"
  },
  {
@@ -566,7 +566,7 @@
   "name": "Rennes - Brest",
   "startTime": 1796573700000,
   "dateStr": "2026-12-06",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-06_rennes-brest_14873605.json"
  },
  {

@@ -146,7 +146,7 @@
   "name": "Middlesbrough - Derby County",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_middlesbrough-derby-county_14873521.json"
  },
  {
@@ -176,7 +176,7 @@
   "name": "Charlton Athletic - Birmingham City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_charlton-athletic-birmingham-city_14873563.json"
  },
  {
@@ -186,7 +186,7 @@
   "name": "Norwich City - Wrexham",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_norwich-city-wrexham_14873564.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Portsmouth - West Bromwich Albion",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_portsmouth-west-bromwich-albion_14873565.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Wolves - Southampton",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 17,
   "file": "championship/2026-12-05_wolves-southampton_14873567.json"
  },
  {
@@ -556,7 +556,7 @@
   "name": "Marseille - Nice",
   "startTime": 1796586300000,
   "dateStr": "2026-12-06",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-06_marseille-nice_14873599.json"
  },
  {
@@ -576,7 +576,7 @@
   "name": "Troyes - Lyon",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-06_troyes-lyon_14873609.json"
  },
  {
