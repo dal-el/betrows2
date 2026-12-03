@@ -70,6 +70,36 @@
   "file": "premier-league/2026-12-05_brentford-fc-manchester-city_96143684.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96143708",
+  "name": "Newcastle United - Sunderland",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-06_newcastle-united-sunderland_96143708.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96143744",
+  "name": "Everton FC - Fulham",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-06_everton-fc-fulham_96143744.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96143745",
+  "name": "Tottenham Hotspur - Arsenal FC",
+  "startTime": 1796574600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 123,
+  "file": "premier-league/2026-12-06_tottenham-hotspur-arsenal-fc_96143745.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "96301064",
@@ -448,6 +478,16 @@
   "dateStr": "2026-12-06",
   "marketCount": 110,
   "file": "super-league-greece/2026-12-06_paok-volos-nfc_96108612.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96108615",
+  "name": "Panaitolikos - Atromitos Athinon",
+  "startTime": 1796662800000,
+  "dateStr": "2026-12-07",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-07_panaitolikos-atromitos-athinon_96108615.json"
  },
  {
   "league": "liga-mx",

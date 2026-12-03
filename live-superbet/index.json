@@ -246,7 +246,7 @@
   "name": "Rayo Vallecano - Levante",
   "startTime": 1796483700000,
   "dateStr": "2026-12-05",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-05_rayo-vallecano-levante_14889111.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Barcelona - Celta Vigo",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
  },
  {
@@ -308,6 +308,16 @@
   "dateStr": "2026-12-06",
   "marketCount": 6,
   "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889112",
+  "name": "Sevilla - Malaga",
+  "startTime": 1796673600000,
+  "dateStr": "2026-12-07",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-07_sevilla-malaga_14889112.json"
  },
  {
   "league": "serie-a-italy",
@@ -388,6 +398,26 @@
   "dateStr": "2026-12-06",
   "marketCount": 20,
   "file": "serie-a-italy/2026-12-06_ac-milan-parma_14873529.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873532",
+  "name": "Venezia - Sassuolo",
+  "startTime": 1796664600000,
+  "dateStr": "2026-12-07",
+  "marketCount": 8,
+  "file": "serie-a-italy/2026-12-07_venezia-sassuolo_14873532.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873524",
+  "name": "Fiorentina - Cagliari",
+  "startTime": 1796672700000,
+  "dateStr": "2026-12-07",
+  "marketCount": 8,
+  "file": "serie-a-italy/2026-12-07_fiorentina-cagliari_14873524.json"
  },
  {
   "league": "bundesliga",
@@ -618,5 +648,15 @@
   "dateStr": "2026-12-06",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-06_paok-volos_16047909.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16063349",
+  "name": "Panetolikos - Atromitos",
+  "startTime": 1796662800000,
+  "dateStr": "2026-12-07",
+  "marketCount": 23,
+  "file": "super-league-greece/2026-12-07_panetolikos-atromitos_16063349.json"
  }
 ]
