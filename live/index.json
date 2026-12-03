@@ -26,7 +26,7 @@
   "name": "Manchester United - Coventry City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-05_manchester-united-coventry-city_96143681.json"
  },
  {
@@ -76,7 +76,7 @@
   "name": "Brentford FC - Manchester City",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 117,
+  "marketCount": 125,
   "file": "premier-league/2026-12-05_brentford-fc-manchester-city_96143684.json"
  },
  {
@@ -96,7 +96,7 @@
   "name": "Watford FC - Millwall FC",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-05_watford-fc-millwall-fc_96300859.json"
  },
  {
@@ -106,7 +106,7 @@
   "name": "Bolton - Blackburn Rovers",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_bolton-blackburn-rovers_96301069.json"
  },
  {
@@ -116,7 +116,7 @@
   "name": "Bristol City - Swansea City",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_bristol-city-swansea-city_96301507.json"
  },
  {
@@ -136,7 +136,7 @@
   "name": "Norwich City - Wrexham FC",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_norwich-city-wrexham-fc_96300812.json"
  },
  {
@@ -146,7 +146,7 @@
   "name": "Cardiff City - Lincoln City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_cardiff-city-lincoln-city_96301054.json"
  },
  {
@@ -156,7 +156,7 @@
   "name": "Charlton - Birmingham",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_charlton-birmingham_96301333.json"
  },
  {
@@ -166,7 +166,7 @@
   "name": "Wolverhampton Wanderers - Southampton FC",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 91,
   "file": "championship/2026-12-05_wolverhampton-wanderers-southampton-fc_96301743.json"
  },
  {
