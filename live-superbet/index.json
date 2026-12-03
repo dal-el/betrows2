@@ -16,7 +16,7 @@
   "name": "Aston Villa - Crystal Palace",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_aston-villa-crystal-palace_14873550.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Bournemouth - Hull City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_bournemouth-hull-city_14873551.json"
  },
  {
@@ -46,7 +46,7 @@
   "name": "Leeds United - Ipswich",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_leeds-united-ipswich_14873555.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Alaves - Espanyol",
   "startTime": 1796414400000,
   "dateStr": "2026-12-04",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "la-liga/2026-12-04_alaves-espanyol_14889103.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Rayo Vallecano - Levante",
   "startTime": 1796483700000,
   "dateStr": "2026-12-05",
-  "marketCount": 18,
+  "marketCount": 15,
   "file": "la-liga/2026-12-05_rayo-vallecano-levante_14889111.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Barcelona - Celta Vigo",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 18,
+  "marketCount": 15,
   "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Frosinone - Inter Milan",
   "startTime": 1796490000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-italy/2026-12-05_frosinone-inter-milan_14873525.json"
  },
  {
@@ -346,7 +346,7 @@
   "name": "Monza - Como",
   "startTime": 1796479200000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-italy/2026-12-05_monza-como_14873530.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "Napoli - Lecce",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-italy/2026-12-05_napoli-lecce_14873531.json"
  },
  {
@@ -426,7 +426,7 @@
   "name": "Bayer Leverkusen - Borussia Mönchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-05_bayer-leverkusen-borussia-monchengladbach_14873503.json"
  },
  {
@@ -436,7 +436,7 @@
   "name": "Freiburg - TSG Hoffenheim",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 17,
   "file": "bundesliga/2026-12-05_freiburg-tsg-hoffenheim_14873504.json"
  },
  {
@@ -496,7 +496,7 @@
   "name": "Lens - Le Havre",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_lens-le-havre_14873596.json"
  },
  {
@@ -506,7 +506,7 @@
   "name": "Lille - Auxerre",
   "startTime": 1796487300000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_lille-auxerre_14873597.json"
  },
  {
@@ -516,7 +516,7 @@
   "name": "Toulouse - Paris Saint-Germain",
   "startTime": 1796413500000,
   "dateStr": "2026-12-04",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-04_toulouse-paris-saint-germain_14873608.json"
  },
  {
@@ -526,7 +526,7 @@
   "name": "Monaco - Angers",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_monaco-angers_14873600.json"
  },
  {
@@ -536,7 +536,7 @@
   "name": "Paris FC - Le Mans",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans_14873602.json"
  },
  {
@@ -586,7 +586,7 @@
   "name": "Kalamata - Levadiakos",
   "startTime": 1796562000000,
   "dateStr": "2026-12-06",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-06_kalamata-levadiakos_16046941.json"
  },
  {
