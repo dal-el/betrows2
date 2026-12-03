@@ -76,7 +76,7 @@
   "name": "Everton - Fulham",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 8,
+  "marketCount": 17,
   "file": "premier-league/2026-12-06_everton-fulham_14873554.json"
  },
  {
@@ -96,7 +96,7 @@
   "name": "Newcastle - Sunderland",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 8,
+  "marketCount": 17,
   "file": "premier-league/2026-12-06_newcastle-sunderland_14873557.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Stoke City - Queens Park Rangers",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "championship/2026-12-05_stoke-city-queens-park-rangers_14873566.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Wolves - Southampton",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "championship/2026-12-05_wolves-southampton_14873567.json"
  },
  {
@@ -366,7 +366,7 @@
   "name": "Lazio - Atalanta",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-06_lazio-atalanta_14873528.json"
  },
  {
@@ -576,7 +576,7 @@
   "name": "Troyes - Lyon",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-06_troyes-lyon_14873609.json"
  },
  {

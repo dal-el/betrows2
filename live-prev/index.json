@@ -106,7 +106,7 @@
   "name": "Bolton - Blackburn Rovers",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 90,
+  "marketCount": 92,
   "file": "championship/2026-12-05_bolton-blackburn-rovers_96301069.json"
  },
  {
@@ -468,5 +468,15 @@
   "dateStr": "2026-12-04",
   "marketCount": 89,
   "file": "liga-mx/2026-12-04_cf-monterrey-guadalajara-chivas_96503024.json"
+ },
+ {
+  "league": "liga-mx",
+  "leagueName": "Liga MX (Μεξικό)",
+  "eventId": "96539560",
+  "name": "Cruz Azul - Deportivo Toluca FC",
+  "startTime": 1796526000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 78,
+  "file": "liga-mx/2026-12-06_cruz-azul-deportivo-toluca-fc_96539560.json"
  }
 ]
