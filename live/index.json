@@ -306,7 +306,7 @@
   "name": "FC Bayern Munchen - SC Paderborn 07",
   "startTime": 1796412600000,
   "dateStr": "2026-12-04",
-  "marketCount": 108,
+  "marketCount": 109,
   "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
@@ -496,7 +496,7 @@
   "name": "Cruz Azul - Deportivo Toluca FC",
   "startTime": 1796526000000,
   "dateStr": "2026-12-06",
-  "marketCount": 89,
+  "marketCount": 97,
   "file": "liga-mx/2026-12-06_cruz-azul-deportivo-toluca-fc_96539560.json"
  }
 ]
