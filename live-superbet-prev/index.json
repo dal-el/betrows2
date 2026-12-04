@@ -46,7 +46,7 @@
   "name": "Manchester United - Coventry City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_manchester-united-coventry-city_14873556.json"
  },
  {
@@ -66,7 +66,7 @@
   "name": "Brentford - Manchester City",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_brentford-manchester-city_14873552.json"
  },
  {
@@ -86,7 +86,7 @@
   "name": "Newcastle - Sunderland",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-06_newcastle-sunderland_14873557.json"
  },
  {
@@ -96,7 +96,7 @@
   "name": "Tottenham - Arsenal",
   "startTime": 1796574600000,
   "dateStr": "2026-12-06",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-06_tottenham-arsenal_14873559.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Rayo Vallecano - Levante",
   "startTime": 1796483700000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "la-liga/2026-12-05_rayo-vallecano-levante_14889111.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Athletic Bilbao - Real Madrid",
   "startTime": 1796570100000,
   "dateStr": "2026-12-06",
-  "marketCount": 18,
+  "marketCount": 15,
   "file": "la-liga/2026-12-06_athletic-bilbao-real-madrid_14889104.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "Atletico Madrid - Betis",
   "startTime": 1796587200000,
   "dateStr": "2026-12-06",
-  "marketCount": 18,
+  "marketCount": 15,
   "file": "la-liga/2026-12-06_atletico-madrid-betis_14889105.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Getafe - Valencia",
   "startTime": 1796578200000,
   "dateStr": "2026-12-06",
-  "marketCount": 18,
+  "marketCount": 15,
   "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Frosinone - Inter Milan",
   "startTime": 1796490000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "serie-a-italy/2026-12-05_frosinone-inter-milan_14873525.json"
  },
  {
@@ -456,7 +456,7 @@
   "name": "Freiburg - TSG Hoffenheim",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-05_freiburg-tsg-hoffenheim_14873504.json"
  },
  {
@@ -466,7 +466,7 @@
   "name": "Augsburg - FC Koln",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-05_augsburg-fc-koln_14873506.json"
  },
  {
@@ -476,7 +476,7 @@
   "name": "Union Berlin - Hamburger SV",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-05_union-berlin-hamburger-sv_14873507.json"
  },
  {
@@ -506,7 +506,7 @@
   "name": "Elversberg - VfB Stuttgart",
   "startTime": 1796574600000,
   "dateStr": "2026-12-06",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-06_elversberg-vfb-stuttgart_14873509.json"
  },
  {
@@ -526,7 +526,7 @@
   "name": "Lille - Auxerre",
   "startTime": 1796487300000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_lille-auxerre_14873597.json"
  },
  {
@@ -546,7 +546,7 @@
   "name": "Monaco - Angers",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_monaco-angers_14873600.json"
  },
  {
@@ -556,7 +556,7 @@
   "name": "Paris FC - Le Mans",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans_14873602.json"
  },
  {
@@ -566,7 +566,7 @@
   "name": "Strasbourg - Lorient",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-05_strasbourg-lorient_14873606.json"
  },
  {
@@ -576,7 +576,7 @@
   "name": "Marseille - Nice",
   "startTime": 1796586300000,
   "dateStr": "2026-12-06",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "ligue-1/2026-12-06_marseille-nice_14873599.json"
  },
  {
