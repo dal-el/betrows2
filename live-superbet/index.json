@@ -210,6 +210,76 @@
   "file": "championship/2026-12-06_burnley-preston-north-end_14889062.json"
  },
  {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919648",
+  "name": "Blackburn Rovers - Norwich City",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_blackburn-rovers-norwich-city_14919648.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919649",
+  "name": "Millwall - Sheffield United",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_millwall-sheffield-united_14919649.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919650",
+  "name": "Queens Park Rangers - Wolves",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_queens-park-rangers-wolves_14919650.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919651",
+  "name": "Swansea City - Bolton Wanderers",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_swansea-city-bolton-wanderers_14919651.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919652",
+  "name": "West Bromwich Albion - Cardiff City",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_west-bromwich-albion-cardiff-city_14919652.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919653",
+  "name": "Wrexham - Charlton Athletic",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_wrexham-charlton-athletic_14919653.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14919654",
+  "name": "Birmingham City - Watford",
+  "startTime": 1796760000000,
+  "dateStr": "2026-12-08",
+  "marketCount": 3,
+  "file": "championship/2026-12-08_birmingham-city-watford_14919654.json"
+ },
+ {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14889110",
@@ -256,7 +326,7 @@
   "name": "Barcelona - Celta Vigo",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
  },
  {
@@ -296,7 +366,7 @@
   "name": "Sevilla - Malaga",
   "startTime": 1796673600000,
   "dateStr": "2026-12-07",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-07_sevilla-malaga_14889112.json"
  },
  {
@@ -406,7 +476,7 @@
   "name": "Bayer Leverkusen - Borussia Mönchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-05_bayer-leverkusen-borussia-monchengladbach_14873503.json"
  },
  {
@@ -536,7 +606,7 @@
   "name": "Marseille - Nice",
   "startTime": 1796586300000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-06_marseille-nice_14873599.json"
  },
  {
