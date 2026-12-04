@@ -492,16 +492,6 @@
  {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96503024",
-  "name": "CF Monterrey - Guadalajara Chivas",
-  "startTime": 1796353200000,
-  "dateStr": "2026-12-04",
-  "marketCount": 89,
-  "file": "liga-mx/2026-12-04_cf-monterrey-guadalajara-chivas_96503024.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96539560",
   "name": "Cruz Azul - Deportivo Toluca FC",
   "startTime": 1796526000000,
