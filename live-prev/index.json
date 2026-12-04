@@ -76,7 +76,7 @@
   "name": "Newcastle United - Sunderland",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 131,
+  "marketCount": 123,
   "file": "premier-league/2026-12-06_newcastle-united-sunderland_96143708.json"
  },
  {
@@ -86,7 +86,7 @@
   "name": "Everton FC - Fulham",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 131,
+  "marketCount": 123,
   "file": "premier-league/2026-12-06_everton-fc-fulham_96143744.json"
  },
  {
@@ -96,18 +96,8 @@
   "name": "Tottenham Hotspur - Arsenal FC",
   "startTime": 1796574600000,
   "dateStr": "2026-12-06",
-  "marketCount": 132,
+  "marketCount": 123,
   "file": "premier-league/2026-12-06_tottenham-hotspur-arsenal-fc_96143745.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301064",
-  "name": "Sheffield United - West Ham United",
-  "startTime": 1796414400000,
-  "dateStr": "2026-12-04",
-  "marketCount": 88,
-  "file": "championship/2026-12-04_sheffield-united-west-ham-united_96301064.json"
  },
  {
   "league": "championship",
@@ -212,16 +202,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92462315",
-  "name": "Deportivo Alaves - RCD Espanyol",
-  "startTime": 1796414400000,
-  "dateStr": "2026-12-04",
-  "marketCount": 105,
-  "file": "la-liga/2026-12-04_deportivo-alaves-rcd-espanyol_92462315.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92462377",
   "name": "Racing Santander - Deportivo de A Coruña",
   "startTime": 1796475600000,
@@ -262,16 +242,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94159065",
-  "name": "Bologna FC - AS Roma",
-  "startTime": 1796413500000,
-  "dateStr": "2026-12-04",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-04_bologna-fc-as-roma_94159065.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079504",
   "name": "AC Monza - Como 1907",
   "startTime": 1796479200000,
@@ -298,16 +268,6 @@
   "dateStr": "2026-12-05",
   "marketCount": 107,
   "file": "serie-a-italy/2026-12-05_ssc-napoli-us-lecce_95079279.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95268485",
-  "name": "FC Bayern Munchen - SC Paderborn 07",
-  "startTime": 1796412600000,
-  "dateStr": "2026-12-04",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-04_fc-bayern-munchen-sc-paderborn-07_95268485.json"
  },
  {
   "league": "bundesliga",
@@ -368,16 +328,6 @@
   "dateStr": "2026-12-05",
   "marketCount": 108,
   "file": "bundesliga/2026-12-05_eintracht-frankfurt-werder-bremen_95268463.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96104096",
-  "name": "Toulouse FC - Paris Saint-Germain",
-  "startTime": 1796413500000,
-  "dateStr": "2026-12-04",
-  "marketCount": 109,
-  "file": "ligue-1/2026-12-04_toulouse-fc-paris-saint-germain_96104096.json"
  },
  {
   "league": "ligue-1",

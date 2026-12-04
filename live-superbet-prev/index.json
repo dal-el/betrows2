@@ -6,7 +6,7 @@
   "name": "Aston Villa - Crystal Palace",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_aston-villa-crystal-palace_14873550.json"
  },
  {
@@ -16,7 +16,7 @@
   "name": "Bournemouth - Hull City",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 21,
   "file": "premier-league/2026-12-05_bournemouth-hull-city_14873551.json"
  },
  {
@@ -26,7 +26,7 @@
   "name": "Chelsea - Liverpool",
   "startTime": 1796473800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_chelsea-liverpool_14873553.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Leeds United - Ipswich",
   "startTime": 1796482800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_leeds-united-ipswich_14873555.json"
  },
  {
@@ -56,7 +56,7 @@
   "name": "Nottingham Forest - Brighton",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "premier-league/2026-12-05_nottingham-forest-brighton_14873558.json"
  },
  {
@@ -66,7 +66,7 @@
   "name": "Brentford - Manchester City",
   "startTime": 1796500800000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "premier-league/2026-12-05_brentford-manchester-city_14873552.json"
  },
  {
@@ -98,16 +98,6 @@
   "dateStr": "2026-12-06",
   "marketCount": 20,
   "file": "premier-league/2026-12-06_tottenham-arsenal_14873559.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14858662",
-  "name": "Sheffield United - West Ham",
-  "startTime": 1796414400000,
-  "dateStr": "2026-12-04",
-  "marketCount": 23,
-  "file": "championship/2026-12-04_sheffield-united-west-ham_14858662.json"
  },
  {
   "league": "championship",
@@ -222,16 +212,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889103",
-  "name": "Alaves - Espanyol",
-  "startTime": 1796414400000,
-  "dateStr": "2026-12-04",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-04_alaves-espanyol_14889103.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14889110",
   "name": "Racing Santander - Deportivo de A Coruna",
   "startTime": 1796475600000,
@@ -248,26 +228,6 @@
   "dateStr": "2026-12-05",
   "marketCount": 20,
   "file": "la-liga/2026-12-05_rayo-vallecano-levante_14889111.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889106",
-  "name": "Barcelona - Celta Vigo",
-  "startTime": 1796500800000,
-  "dateStr": "2026-12-05",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889108",
-  "name": "Osasuna - Elche",
-  "startTime": 1796562000000,
-  "dateStr": "2026-12-06",
-  "marketCount": 18,
-  "file": "la-liga/2026-12-06_osasuna-elche_14889108.json"
  },
  {
   "league": "la-liga",
@@ -292,6 +252,26 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889106",
+  "name": "Barcelona - Celta Vigo",
+  "startTime": 1796500800000,
+  "dateStr": "2026-12-05",
+  "marketCount": 23,
+  "file": "la-liga/2026-12-05_barcelona-celta-vigo_14889106.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14889108",
+  "name": "Osasuna - Elche",
+  "startTime": 1796562000000,
+  "dateStr": "2026-12-06",
+  "marketCount": 18,
+  "file": "la-liga/2026-12-06_osasuna-elche_14889108.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14889105",
   "name": "Atletico Madrid - Betis",
   "startTime": 1796587200000,
@@ -306,7 +286,7 @@
   "name": "Getafe - Valencia",
   "startTime": 1796578200000,
   "dateStr": "2026-12-06",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
  },
  {
@@ -316,18 +296,8 @@
   "name": "Sevilla - Malaga",
   "startTime": 1796673600000,
   "dateStr": "2026-12-07",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-07_sevilla-malaga_14889112.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873523",
-  "name": "Bologna - AS Roma",
-  "startTime": 1796413500000,
-  "dateStr": "2026-12-04",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-04_bologna-as-roma_14873523.json"
  },
  {
   "league": "serie-a-italy",
@@ -352,26 +322,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873526",
-  "name": "Genoa - Torino FC",
-  "startTime": 1796556600000,
-  "dateStr": "2026-12-06",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-06_genoa-torino-fc_14873526.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873528",
-  "name": "Lazio - Atalanta",
-  "startTime": 1796565600000,
-  "dateStr": "2026-12-06",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-06_lazio-atalanta_14873528.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "14873531",
   "name": "Napoli - Lecce",
   "startTime": 1796499900000,
@@ -382,12 +332,42 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873526",
+  "name": "Genoa - Torino FC",
+  "startTime": 1796556600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 23,
+  "file": "serie-a-italy/2026-12-06_genoa-torino-fc_14873526.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
   "eventId": "14873527",
   "name": "Juventus - Udinese",
   "startTime": 1796576400000,
   "dateStr": "2026-12-06",
   "marketCount": 20,
   "file": "serie-a-italy/2026-12-06_juventus-udinese_14873527.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873528",
+  "name": "Lazio - Atalanta",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 20,
+  "file": "serie-a-italy/2026-12-06_lazio-atalanta_14873528.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14873524",
+  "name": "Fiorentina - Cagliari",
+  "startTime": 1796672700000,
+  "dateStr": "2026-12-07",
+  "marketCount": 23,
+  "file": "serie-a-italy/2026-12-07_fiorentina-cagliari_14873524.json"
  },
  {
   "league": "serie-a-italy",
@@ -410,26 +390,6 @@
   "file": "serie-a-italy/2026-12-07_venezia-sassuolo_14873532.json"
  },
  {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873524",
-  "name": "Fiorentina - Cagliari",
-  "startTime": 1796672700000,
-  "dateStr": "2026-12-07",
-  "marketCount": 8,
-  "file": "serie-a-italy/2026-12-07_fiorentina-cagliari_14873524.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14873501",
-  "name": "Bayern Munich - Paderborn",
-  "startTime": 1796412600000,
-  "dateStr": "2026-12-04",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-04_bayern-munich-paderborn_14873501.json"
- },
- {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "14873502",
@@ -446,7 +406,7 @@
   "name": "Bayer Leverkusen - Borussia Mönchengladbach",
   "startTime": 1796481000000,
   "dateStr": "2026-12-05",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "bundesliga/2026-12-05_bayer-leverkusen-borussia-monchengladbach_14873503.json"
  },
  {
@@ -458,6 +418,16 @@
   "dateStr": "2026-12-05",
   "marketCount": 20,
   "file": "bundesliga/2026-12-05_freiburg-tsg-hoffenheim_14873504.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14873505",
+  "name": "Eintracht Frankfurt - Werder Bremen",
+  "startTime": 1796491800000,
+  "dateStr": "2026-12-05",
+  "marketCount": 20,
+  "file": "bundesliga/2026-12-05_eintracht-frankfurt-werder-bremen_14873505.json"
  },
  {
   "league": "bundesliga",
@@ -478,16 +448,6 @@
   "dateStr": "2026-12-05",
   "marketCount": 20,
   "file": "bundesliga/2026-12-05_union-berlin-hamburger-sv_14873507.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14873505",
-  "name": "Eintracht Frankfurt - Werder Bremen",
-  "startTime": 1796491800000,
-  "dateStr": "2026-12-05",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-05_eintracht-frankfurt-werder-bremen_14873505.json"
  },
  {
   "league": "bundesliga",
@@ -532,21 +492,11 @@
  {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "14873608",
-  "name": "Toulouse - Paris Saint-Germain",
-  "startTime": 1796413500000,
-  "dateStr": "2026-12-04",
-  "marketCount": 23,
-  "file": "ligue-1/2026-12-04_toulouse-paris-saint-germain_14873608.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "14873600",
   "name": "Monaco - Angers",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_monaco-angers_14873600.json"
  },
  {
@@ -566,8 +516,18 @@
   "name": "Strasbourg - Lorient",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_strasbourg-lorient_14873606.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14873609",
+  "name": "Troyes - Lyon",
+  "startTime": 1796565600000,
+  "dateStr": "2026-12-06",
+  "marketCount": 23,
+  "file": "ligue-1/2026-12-06_troyes-lyon_14873609.json"
  },
  {
   "league": "ligue-1",
@@ -588,16 +548,6 @@
   "dateStr": "2026-12-06",
   "marketCount": 23,
   "file": "ligue-1/2026-12-06_rennes-brest_14873605.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "14873609",
-  "name": "Troyes - Lyon",
-  "startTime": 1796565600000,
-  "dateStr": "2026-12-06",
-  "marketCount": 23,
-  "file": "ligue-1/2026-12-06_troyes-lyon_14873609.json"
  },
  {
   "league": "super-league-greece",
