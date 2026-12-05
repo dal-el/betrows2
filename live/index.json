@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96143681",
-  "name": "Manchester United - Coventry City",
-  "startTime": 1796488500000,
-  "dateStr": "2026-12-05",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-05_manchester-united-coventry-city_96143681.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96143692",
   "name": "Nottingham Forest - Brighton & Hove Albion",
   "startTime": 1796491800000,
@@ -68,6 +58,86 @@
   "dateStr": "2026-12-06",
   "marketCount": 88,
   "file": "championship/2026-12-06_burnley-fc-preston_96301775.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96300979",
+  "name": "Blackburn Rovers - Norwich City",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_blackburn-rovers-norwich-city_96300979.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301050",
+  "name": "West Bromwich Albion - Cardiff City",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_west-bromwich-albion-cardiff-city_96301050.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301262",
+  "name": "Swansea City - Bolton",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_swansea-city-bolton_96301262.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301435",
+  "name": "Queens Park Rangers - Wolverhampton Wanderers",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_queens-park-rangers-wolverhampton-wanderers_96301435.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301744",
+  "name": "Millwall FC - Sheffield United",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_millwall-fc-sheffield-united_96301744.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301799",
+  "name": "Wrexham FC - Charlton",
+  "startTime": 1796759100000,
+  "dateStr": "2026-12-08",
+  "marketCount": 50,
+  "file": "championship/2026-12-08_wrexham-fc-charlton_96301799.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96300804",
+  "name": "Birmingham - Watford FC",
+  "startTime": 1796760000000,
+  "dateStr": "2026-12-08",
+  "marketCount": 51,
+  "file": "championship/2026-12-08_birmingham-watford-fc_96300804.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301776",
+  "name": "West Ham United - Middlesbrough FC",
+  "startTime": 1796760000000,
+  "dateStr": "2026-12-08",
+  "marketCount": 78,
+  "file": "championship/2026-12-08_west-ham-united-middlesbrough-fc_96301776.json"
  },
  {
   "league": "la-liga",
@@ -128,16 +198,6 @@
   "dateStr": "2026-12-06",
   "marketCount": 105,
   "file": "la-liga/2026-12-06_atletico-madrid-real-betis-balompie_92462325.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079376",
-  "name": "Frosinone - Inter Milan",
-  "startTime": 1796490000000,
-  "dateStr": "2026-12-05",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-05_frosinone-inter-milan_95079376.json"
  },
  {
   "league": "serie-a-italy",
@@ -218,16 +278,6 @@
   "dateStr": "2026-12-06",
   "marketCount": 108,
   "file": "bundesliga/2026-12-06_sv-elversberg-vfb-stuttgart_96118394.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96104365",
-  "name": "Lille OSC - Auxerre AJ",
-  "startTime": 1796487300000,
-  "dateStr": "2026-12-05",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-05_lille-osc-auxerre-aj_96104365.json"
  },
  {
   "league": "ligue-1",
