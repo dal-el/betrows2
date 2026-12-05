@@ -316,7 +316,7 @@
   "name": "Athletic Bilbao - Real Madrid",
   "startTime": 1796570100000,
   "dateStr": "2026-12-06",
-  "marketCount": 15,
+  "marketCount": 20,
   "file": "la-liga/2026-12-06_athletic-bilbao-real-madrid_14889104.json"
  },
  {
@@ -346,7 +346,7 @@
   "name": "Atletico Madrid - Betis",
   "startTime": 1796587200000,
   "dateStr": "2026-12-06",
-  "marketCount": 15,
+  "marketCount": 17,
   "file": "la-liga/2026-12-06_atletico-madrid-betis_14889105.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "Getafe - Valencia",
   "startTime": 1796578200000,
   "dateStr": "2026-12-06",
-  "marketCount": 18,
+  "marketCount": 20,
   "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
  },
  {
@@ -526,7 +526,7 @@
   "name": "Schalke - Borussia Dortmund",
   "startTime": 1796567400000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-06_schalke-borussia-dortmund_14873508.json"
  },
  {
@@ -566,7 +566,7 @@
   "name": "Monaco - Angers",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_monaco-angers_14873600.json"
  },
  {
@@ -576,7 +576,7 @@
   "name": "Paris FC - Le Mans",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-05_paris-fc-le-mans_14873602.json"
  },
  {
