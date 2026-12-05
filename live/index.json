@@ -176,7 +176,7 @@
   "name": "Villarreal CF - Real Sociedad",
   "startTime": 1796491800000,
   "dateStr": "2026-12-05",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "la-liga/2026-12-05_villarreal-cf-real-sociedad_92462228.json"
  },
  {
@@ -228,16 +228,6 @@
   "dateStr": "2026-12-06",
   "marketCount": 105,
   "file": "la-liga/2026-12-06_atletico-madrid-real-betis-balompie_92462325.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079504",
-  "name": "AC Monza - Como 1907",
-  "startTime": 1796479200000,
-  "dateStr": "2026-12-05",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-05_ac-monza-como-1907_95079504.json"
  },
  {
   "league": "serie-a-italy",
