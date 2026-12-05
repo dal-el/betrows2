@@ -316,7 +316,7 @@
   "name": "Athletic Bilbao - Real Madrid",
   "startTime": 1796570100000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 18,
   "file": "la-liga/2026-12-06_athletic-bilbao-real-madrid_14889104.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Osasuna - Elche",
   "startTime": 1796562000000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 18,
   "file": "la-liga/2026-12-06_osasuna-elche_14889108.json"
  },
  {
@@ -346,7 +346,7 @@
   "name": "Atletico Madrid - Betis",
   "startTime": 1796587200000,
   "dateStr": "2026-12-06",
-  "marketCount": 17,
+  "marketCount": 15,
   "file": "la-liga/2026-12-06_atletico-madrid-betis_14889105.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "Getafe - Valencia",
   "startTime": 1796578200000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 18,
   "file": "la-liga/2026-12-06_getafe-valencia_14889107.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "Napoli - Lecce",
   "startTime": 1796499900000,
   "dateStr": "2026-12-05",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-05_napoli-lecce_14873531.json"
  },
  {
@@ -426,7 +426,7 @@
   "name": "Lazio - Atalanta",
   "startTime": 1796565600000,
   "dateStr": "2026-12-06",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-06_lazio-atalanta_14873528.json"
  },
  {
