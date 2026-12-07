@@ -118,5 +118,55 @@
   "dateStr": "2026-12-09",
   "marketCount": 20,
   "file": "championship/2026-12-09_southampton-burnley_14936813.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "14966702",
+  "name": "Bolton Wanderers - Wrexham",
+  "startTime": 1797019200000,
+  "dateStr": "2026-12-11",
+  "marketCount": 6,
+  "file": "championship/2026-12-11_bolton-wanderers-wrexham_14966702.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14995764",
+  "name": "Elche - Sevilla",
+  "startTime": 1797019200000,
+  "dateStr": "2026-12-11",
+  "marketCount": 6,
+  "file": "la-liga/2026-12-11_elche-sevilla_14995764.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14980477",
+  "name": "Udinese - Frosinone",
+  "startTime": 1797018300000,
+  "dateStr": "2026-12-11",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-11_udinese-frosinone_14980477.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "14980442",
+  "name": "Hamburger SV - Schalke",
+  "startTime": 1797017400000,
+  "dateStr": "2026-12-11",
+  "marketCount": 6,
+  "file": "bundesliga/2026-12-11_hamburger-sv-schalke_14980442.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "14980536",
+  "name": "Auxerre - Toulouse",
+  "startTime": 1797018300000,
+  "dateStr": "2026-12-11",
+  "marketCount": 6,
+  "file": "ligue-1/2026-12-11_auxerre-toulouse_14980536.json"
  }
 ]
