@@ -158,15 +158,5 @@
   "dateStr": "2026-12-07",
   "marketCount": 112,
   "file": "super-league-greece/2026-12-07_panaitolikos-atromitos-athinon_96108615.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96518933",
-  "name": "Guadalajara Chivas - CF Monterrey",
-  "startTime": 1796609220000,
-  "dateStr": "2026-12-07",
-  "marketCount": 89,
-  "file": "liga-mx/2026-12-07_guadalajara-chivas-cf-monterrey_96518933.json"
  }
 ]
