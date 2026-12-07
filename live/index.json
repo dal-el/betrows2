@@ -116,7 +116,7 @@
   "name": "Southampton FC - Burnley FC",
   "startTime": 1796846400000,
   "dateStr": "2026-12-09",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-09_southampton-fc-burnley-fc_96301670.json"
  },
  {
@@ -132,31 +132,11 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "94159427",
-  "name": "Venezia FC - US Sassuolo Calcio",
-  "startTime": 1796664600000,
-  "dateStr": "2026-12-07",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-07_venezia-fc-us-sassuolo-calcio_94159427.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "94159428",
   "name": "AC Fiorentina - Cagliari Calcio",
   "startTime": 1796672700000,
   "dateStr": "2026-12-07",
   "marketCount": 108,
   "file": "serie-a-italy/2026-12-07_ac-fiorentina-cagliari-calcio_94159428.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96838682",
-  "name": "Cruz Azul - Guadalajara Chivas",
-  "startTime": 1796871600000,
-  "dateStr": "2026-12-10",
-  "marketCount": 65,
-  "file": "liga-mx/2026-12-10_cruz-azul-guadalajara-chivas_96838682.json"
  }
 ]

@@ -150,16 +150,6 @@
   "file": "serie-a-italy/2026-12-07_ac-fiorentina-cagliari-calcio_94159428.json"
  },
  {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96108615",
-  "name": "Panaitolikos - Atromitos Athinon",
-  "startTime": 1796662800000,
-  "dateStr": "2026-12-07",
-  "marketCount": 104,
-  "file": "super-league-greece/2026-12-07_panaitolikos-atromitos-athinon_96108615.json"
- },
- {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96838682",
