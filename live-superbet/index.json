@@ -148,15 +148,5 @@
   "dateStr": "2026-12-07",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-07_venezia-sassuolo_14873532.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16063349",
-  "name": "Panetolikos - Atromitos",
-  "startTime": 1796662800000,
-  "dateStr": "2026-12-07",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-07_panetolikos-atromitos_16063349.json"
  }
 ]
