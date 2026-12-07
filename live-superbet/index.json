@@ -118,25 +118,5 @@
   "dateStr": "2026-12-09",
   "marketCount": 20,
   "file": "championship/2026-12-09_southampton-burnley_14936813.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14889112",
-  "name": "Sevilla - Malaga",
-  "startTime": 1796673600000,
-  "dateStr": "2026-12-07",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-07_sevilla-malaga_14889112.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873524",
-  "name": "Fiorentina - Cagliari",
-  "startTime": 1796672700000,
-  "dateStr": "2026-12-07",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-07_fiorentina-cagliari_14873524.json"
  }
 ]
