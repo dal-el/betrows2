@@ -118,5 +118,55 @@
   "dateStr": "2026-12-09",
   "marketCount": 96,
   "file": "championship/2026-12-09_southampton-fc-burnley-fc_96301670.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "92856564",
+  "name": "Elche CF - Sevilla FC",
+  "startTime": 1797019200000,
+  "dateStr": "2026-12-11",
+  "marketCount": 92,
+  "file": "la-liga/2026-12-11_elche-cf-sevilla-fc_92856564.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "95079353",
+  "name": "Udinese Calcio - Frosinone",
+  "startTime": 1797018300000,
+  "dateStr": "2026-12-11",
+  "marketCount": 71,
+  "file": "serie-a-italy/2026-12-11_udinese-calcio-frosinone_95079353.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "95268497",
+  "name": "Hamburger SV - FC Schalke 04",
+  "startTime": 1797017400000,
+  "dateStr": "2026-12-11",
+  "marketCount": 92,
+  "file": "bundesliga/2026-12-11_hamburger-sv-fc-schalke-04_95268497.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96143785",
+  "name": "Auxerre AJ - Toulouse FC",
+  "startTime": 1797018300000,
+  "dateStr": "2026-12-11",
+  "marketCount": 71,
+  "file": "ligue-1/2026-12-11_auxerre-aj-toulouse-fc_96143785.json"
+ },
+ {
+  "league": "liga-mx",
+  "leagueName": "Liga MX (Μεξικό)",
+  "eventId": "96838682",
+  "name": "Cruz Azul - Guadalajara Chivas",
+  "startTime": 1796954400000,
+  "dateStr": "2026-12-11",
+  "marketCount": 72,
+  "file": "liga-mx/2026-12-11_cruz-azul-guadalajara-chivas_96838682.json"
  }
 ]
