@@ -138,15 +138,5 @@
   "dateStr": "2026-12-07",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-07_fiorentina-cagliari_14873524.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14873532",
-  "name": "Venezia - Sassuolo",
-  "startTime": 1796664600000,
-  "dateStr": "2026-12-07",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-07_venezia-sassuolo_14873532.json"
  }
 ]
