@@ -42,46 +42,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301057",
-  "name": "Preston - Portsmouth FC",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 88,
-  "file": "championship/2026-12-09_preston-portsmouth-fc_96301057.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301557",
-  "name": "Derby County - Bristol City",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 88,
-  "file": "championship/2026-12-09_derby-county-bristol-city_96301557.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301639",
-  "name": "Lincoln City - Stoke City",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 88,
-  "file": "championship/2026-12-09_lincoln-city-stoke-city_96301639.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301670",
-  "name": "Southampton FC - Burnley FC",
-  "startTime": 1796846400000,
-  "dateStr": "2026-12-09",
-  "marketCount": 88,
-  "file": "championship/2026-12-09_southampton-fc-burnley-fc_96301670.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "96301475",
   "name": "Bolton - Wrexham FC",
   "startTime": 1797019200000,
