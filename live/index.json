@@ -40,6 +40,56 @@
   "file": "premier-league/2026-12-12_manchester-city-chelsea-fc_96300258.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96300223",
+  "name": "Sunderland - Nottingham Forest",
+  "startTime": 1797170400000,
+  "dateStr": "2026-12-13",
+  "marketCount": 125,
+  "file": "premier-league/2026-12-13_sunderland-nottingham-forest_96300223.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96300281",
+  "name": "Arsenal FC - AFC Bournemouth",
+  "startTime": 1797170400000,
+  "dateStr": "2026-12-13",
+  "marketCount": 126,
+  "file": "premier-league/2026-12-13_arsenal-fc-afc-bournemouth_96300281.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96300282",
+  "name": "Brighton & Hove Albion - Everton FC",
+  "startTime": 1797170400000,
+  "dateStr": "2026-12-13",
+  "marketCount": 125,
+  "file": "premier-league/2026-12-13_brighton-hove-albion-everton-fc_96300282.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96300275",
+  "name": "Coventry City - Aston Villa",
+  "startTime": 1797179400000,
+  "dateStr": "2026-12-13",
+  "marketCount": 126,
+  "file": "premier-league/2026-12-13_coventry-city-aston-villa_96300275.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96300268",
+  "name": "Crystal Palace FC - Manchester United",
+  "startTime": 1797188400000,
+  "dateStr": "2026-12-13",
+  "marketCount": 127,
+  "file": "premier-league/2026-12-13_crystal-palace-fc-manchester-united_96300268.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "96301475",
@@ -48,6 +98,106 @@
   "dateStr": "2026-12-11",
   "marketCount": 91,
   "file": "championship/2026-12-11_bolton-wrexham-fc_96301475.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301810",
+  "name": "Stoke City - West Bromwich Albion",
+  "startTime": 1797078600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 90,
+  "file": "championship/2026-12-12_stoke-city-west-bromwich-albion_96301810.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301819",
+  "name": "Queens Park Rangers - Watford FC",
+  "startTime": 1797078600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 90,
+  "file": "championship/2026-12-12_queens-park-rangers-watford-fc_96301819.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301828",
+  "name": "Preston - Middlesbrough FC",
+  "startTime": 1797078600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 67,
+  "file": "championship/2026-12-12_preston-middlesbrough-fc_96301828.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301040",
+  "name": "Sheffield United - Burnley FC",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 67,
+  "file": "championship/2026-12-12_sheffield-united-burnley-fc_96301040.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301056",
+  "name": "Portsmouth FC - Birmingham",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 66,
+  "file": "championship/2026-12-12_portsmouth-fc-birmingham_96301056.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301071",
+  "name": "West Ham United - Bristol City",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 67,
+  "file": "championship/2026-12-12_west-ham-united-bristol-city_96301071.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301686",
+  "name": "Blackburn Rovers - Derby County",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 67,
+  "file": "championship/2026-12-12_blackburn-rovers-derby-county_96301686.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301832",
+  "name": "Wolverhampton Wanderers - Millwall FC",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 90,
+  "file": "championship/2026-12-12_wolverhampton-wanderers-millwall-fc_96301832.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301835",
+  "name": "Cardiff City - Southampton FC",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 67,
+  "file": "championship/2026-12-12_cardiff-city-southampton-fc_96301835.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "96301836",
+  "name": "Charlton - Swansea City",
+  "startTime": 1797087600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 90,
+  "file": "championship/2026-12-12_charlton-swansea-city_96301836.json"
  },
  {
   "league": "la-liga",
@@ -288,6 +438,36 @@
   "dateStr": "2026-12-12",
   "marketCount": 111,
   "file": "super-league-greece/2026-12-12_levadiakos-asteras-tripolis_96450158.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96450160",
+  "name": "Atromitos Athinon - Olympiacos Piraeus",
+  "startTime": 1797174000000,
+  "dateStr": "2026-12-13",
+  "marketCount": 110,
+  "file": "super-league-greece/2026-12-13_atromitos-athinon-olympiacos-piraeus_96450160.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96450181",
+  "name": "AEK Athens - Volos NFC",
+  "startTime": 1797181200000,
+  "dateStr": "2026-12-13",
+  "marketCount": 110,
+  "file": "super-league-greece/2026-12-13_aek-athens-volos-nfc_96450181.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96450202",
+  "name": "PAOK - Panathinaikos",
+  "startTime": 1797183000000,
+  "dateStr": "2026-12-13",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-13_paok-panathinaikos_96450202.json"
  },
  {
   "league": "liga-mx",
