@@ -6,7 +6,7 @@
   "name": "Fulham - Brentford FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 80,
   "file": "premier-league/2026-12-12_fulham-brentford-fc_96300224.json"
  },
  {
@@ -16,7 +16,7 @@
   "name": "Liverpool FC - Leeds United",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 80,
   "file": "premier-league/2026-12-12_liverpool-fc-leeds-united_96300256.json"
  },
  {
@@ -26,7 +26,7 @@
   "name": "Ipswich Town - Newcastle United",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 105,
   "file": "premier-league/2026-12-12_ipswich-town-newcastle-united_96300257.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Manchester City - Chelsea FC",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 90,
+  "marketCount": 99,
   "file": "premier-league/2026-12-12_manchester-city-chelsea-fc_96300258.json"
  },
  {
@@ -86,7 +86,7 @@
   "name": "Bolton - Wrexham FC",
   "startTime": 1797019200000,
   "dateStr": "2026-12-11",
-  "marketCount": 67,
+  "marketCount": 90,
   "file": "championship/2026-12-11_bolton-wrexham-fc_96301475.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Auxerre AJ - Toulouse FC",
   "startTime": 1797018300000,
   "dateStr": "2026-12-11",
-  "marketCount": 75,
+  "marketCount": 104,
   "file": "ligue-1/2026-12-11_auxerre-aj-toulouse-fc_96143785.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Paris Saint-Germain - Paris FC",
   "startTime": 1797092100000,
   "dateStr": "2026-12-12",
-  "marketCount": 91,
+  "marketCount": 94,
   "file": "ligue-1/2026-12-12_paris-saint-germain-paris-fc_96143688.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "ligue-1/2026-12-12_le-havre-ac-le-mans-uc-72_96143678.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "OGC Nice - RC Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "ligue-1/2026-12-12_ogc-nice-rc-lens_96143686.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Stade Brestois 29 - ES Troyes AC",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "ligue-1/2026-12-12_stade-brestois-29-es-troyes-ac_96143783.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "Angers SCO - RC Strasbourg",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 71,
+  "marketCount": 110,
   "file": "ligue-1/2026-12-12_angers-sco-rc-strasbourg_96143784.json"
  },
  {

@@ -386,7 +386,7 @@
   "name": "Brest - Troyes",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-12_brest-troyes_14980537.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "Le Havre - Le Mans",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-12_le-havre-le-mans_14980538.json"
  },
  {
@@ -406,7 +406,7 @@
   "name": "Nice - Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2026-12-12_nice-lens_14980540.json"
  },
  {
