@@ -86,7 +86,7 @@
   "name": "Bolton - Wrexham FC",
   "startTime": 1797019200000,
   "dateStr": "2026-12-11",
-  "marketCount": 65,
+  "marketCount": 67,
   "file": "championship/2026-12-11_bolton-wrexham-fc_96301475.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Cruz Azul - Guadalajara Chivas",
   "startTime": 1796954400000,
   "dateStr": "2026-12-11",
-  "marketCount": 90,
+  "marketCount": 98,
   "file": "liga-mx/2026-12-11_cruz-azul-guadalajara-chivas_96838682.json"
  }
 ]
