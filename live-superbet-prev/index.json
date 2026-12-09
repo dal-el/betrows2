@@ -42,46 +42,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "14936810",
-  "name": "Derby County - Bristol City",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 23,
-  "file": "championship/2026-12-09_derby-county-bristol-city_14936810.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14936811",
-  "name": "Lincoln City - Stoke City",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 23,
-  "file": "championship/2026-12-09_lincoln-city-stoke-city_14936811.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14936812",
-  "name": "Preston North End - Portsmouth",
-  "startTime": 1796845500000,
-  "dateStr": "2026-12-09",
-  "marketCount": 23,
-  "file": "championship/2026-12-09_preston-north-end-portsmouth_14936812.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14936813",
-  "name": "Southampton - Burnley",
-  "startTime": 1796846400000,
-  "dateStr": "2026-12-09",
-  "marketCount": 23,
-  "file": "championship/2026-12-09_southampton-burnley_14936813.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "14966702",
   "name": "Bolton Wanderers - Wrexham",
   "startTime": 1797019200000,
@@ -226,7 +186,7 @@
   "name": "Betis - Racing Santander",
   "startTime": 1797105600000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-12_betis-racing-santander_14995761.json"
  },
  {
@@ -346,7 +306,7 @@
   "name": "Angers - Strasbourg",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-12_angers-strasbourg_14980535.json"
  },
  {
@@ -376,7 +336,7 @@
   "name": "Brest - Troyes",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-12_brest-troyes_14980537.json"
  },
  {
@@ -386,7 +346,7 @@
   "name": "Le Havre - Le Mans",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-12_le-havre-le-mans_14980538.json"
  },
  {
@@ -396,7 +356,7 @@
   "name": "Nice - Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-12_nice-lens_14980540.json"
  },
  {
