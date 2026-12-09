@@ -202,16 +202,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "16337838",
-  "name": "Rayo Vallecano - Athletic Bilbao",
-  "startTime": 1796842800000,
-  "dateStr": "2026-12-09",
-  "marketCount": 3,
-  "file": "la-liga/2026-12-09_rayo-vallecano-athletic-bilbao_16337838.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14995768",
   "name": "Levante - Alaves",
   "startTime": 1797080400000,
@@ -226,7 +216,7 @@
   "name": "Malaga - Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-12_malaga-barcelona_14995770.json"
  },
  {
