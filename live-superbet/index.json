@@ -236,7 +236,7 @@
   "name": "Villarreal - Rayo Vallecano",
   "startTime": 1797088500000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-12_villarreal-rayo-vallecano_14995774.json"
  },
  {
@@ -416,7 +416,7 @@
   "name": "Kalamata - Panetolikos",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "super-league-greece/2026-12-12_kalamata-panetolikos_16081325.json"
  },
  {
@@ -426,7 +426,7 @@
   "name": "Levadiakos - Asteras Tripolis",
   "startTime": 1797093000000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "super-league-greece/2026-12-12_levadiakos-asteras-tripolis_16081326.json"
  },
  {
@@ -436,7 +436,7 @@
   "name": "Iraklis FC - Aris",
   "startTime": 1797089400000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "super-league-greece/2026-12-12_iraklis-fc-aris_16081327.json"
  }
 ]
