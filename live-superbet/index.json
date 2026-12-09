@@ -212,16 +212,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14995770",
-  "name": "Malaga - Barcelona",
-  "startTime": 1797096600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 18,
-  "file": "la-liga/2026-12-12_malaga-barcelona_14995770.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "14995774",
   "name": "Villarreal - Rayo Vallecano",
   "startTime": 1797088500000,
@@ -238,6 +228,16 @@
   "dateStr": "2026-12-12",
   "marketCount": 6,
   "file": "la-liga/2026-12-12_betis-racing-santander_14995761.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "14995770",
+  "name": "Malaga - Barcelona",
+  "startTime": 1797096600000,
+  "dateStr": "2026-12-12",
+  "marketCount": 18,
+  "file": "la-liga/2026-12-12_malaga-barcelona_14995770.json"
  },
  {
   "league": "serie-a-italy",

@@ -6,7 +6,7 @@
   "name": "Fulham - Brentford FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 125,
+  "marketCount": 120,
   "file": "premier-league/2026-12-12_fulham-brentford-fc_96300224.json"
  },
  {
@@ -16,7 +16,7 @@
   "name": "Liverpool FC - Leeds United",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 119,
+  "marketCount": 120,
   "file": "premier-league/2026-12-12_liverpool-fc-leeds-united_96300256.json"
  },
  {
@@ -26,7 +26,7 @@
   "name": "Ipswich Town - Newcastle United",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 121,
+  "marketCount": 122,
   "file": "premier-league/2026-12-12_ipswich-town-newcastle-united_96300257.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Manchester City - Chelsea FC",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 126,
+  "marketCount": 121,
   "file": "premier-league/2026-12-12_manchester-city-chelsea-fc_96300258.json"
  },
  {
@@ -96,7 +96,7 @@
   "name": "Elche CF - Sevilla FC",
   "startTime": 1797019200000,
   "dateStr": "2026-12-11",
-  "marketCount": 92,
+  "marketCount": 101,
   "file": "la-liga/2026-12-11_elche-cf-sevilla-fc_92856564.json"
  },
  {
@@ -106,7 +106,7 @@
   "name": "Levante UD - Deportivo Alaves",
   "startTime": 1797080400000,
   "dateStr": "2026-12-12",
-  "marketCount": 92,
+  "marketCount": 73,
   "file": "la-liga/2026-12-12_levante-ud-deportivo-alaves_92856617.json"
  },
  {
@@ -116,7 +116,7 @@
   "name": "Villarreal CF - Rayo Vallecano",
   "startTime": 1797088500000,
   "dateStr": "2026-12-12",
-  "marketCount": 92,
+  "marketCount": 73,
   "file": "la-liga/2026-12-12_villarreal-cf-rayo-vallecano_92856641.json"
  },
  {
@@ -126,7 +126,7 @@
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 91,
+  "marketCount": 72,
   "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
  },
  {
@@ -166,7 +166,7 @@
   "name": "US Lecce - US Sassuolo Calcio",
   "startTime": 1797094800000,
   "dateStr": "2026-12-12",
-  "marketCount": 113,
+  "marketCount": 105,
   "file": "serie-a-italy/2026-12-12_us-lecce-us-sassuolo-calcio_95079508.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Auxerre AJ - Toulouse FC",
   "startTime": 1797018300000,
   "dateStr": "2026-12-11",
-  "marketCount": 104,
+  "marketCount": 111,
   "file": "ligue-1/2026-12-11_auxerre-aj-toulouse-fc_96143785.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 110,
+  "marketCount": 104,
   "file": "ligue-1/2026-12-12_le-havre-ac-le-mans-uc-72_96143678.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "OGC Nice - RC Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 110,
+  "marketCount": 104,
   "file": "ligue-1/2026-12-12_ogc-nice-rc-lens_96143686.json"
  },
  {

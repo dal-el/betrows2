@@ -100,46 +100,6 @@
   "file": "la-liga/2026-12-11_elche-cf-sevilla-fc_92856564.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856617",
-  "name": "Levante UD - Deportivo Alaves",
-  "startTime": 1797080400000,
-  "dateStr": "2026-12-12",
-  "marketCount": 73,
-  "file": "la-liga/2026-12-12_levante-ud-deportivo-alaves_92856617.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856641",
-  "name": "Villarreal CF - Rayo Vallecano",
-  "startTime": 1797088500000,
-  "dateStr": "2026-12-12",
-  "marketCount": 73,
-  "file": "la-liga/2026-12-12_villarreal-cf-rayo-vallecano_92856641.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856618",
-  "name": "Malaga CF - FC Barcelona",
-  "startTime": 1797096600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 72,
-  "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856621",
-  "name": "Real Betis Balompie - Racing Santander",
-  "startTime": 1797105600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 92,
-  "file": "la-liga/2026-12-12_real-betis-balompie-racing-santander_92856621.json"
- },
- {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079353",
@@ -266,7 +226,7 @@
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 104,
+  "marketCount": 105,
   "file": "ligue-1/2026-12-12_le-havre-ac-le-mans-uc-72_96143678.json"
  },
  {
@@ -276,7 +236,7 @@
   "name": "OGC Nice - RC Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 104,
+  "marketCount": 105,
   "file": "ligue-1/2026-12-12_ogc-nice-rc-lens_96143686.json"
  },
  {
@@ -286,7 +246,7 @@
   "name": "Stade Brestois 29 - ES Troyes AC",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 104,
+  "marketCount": 105,
   "file": "ligue-1/2026-12-12_stade-brestois-29-es-troyes-ac_96143783.json"
  },
  {
@@ -296,7 +256,7 @@
   "name": "Angers SCO - RC Strasbourg",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 104,
+  "marketCount": 105,
   "file": "ligue-1/2026-12-12_angers-sco-rc-strasbourg_96143784.json"
  },
  {
