@@ -56,7 +56,7 @@
   "name": "Manchester City - Chelsea",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "premier-league/2026-12-12_manchester-city-chelsea_14980503.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Cagliari - Venezia",
   "startTime": 1797084000000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "serie-a-italy/2026-12-12_cagliari-venezia_14980469.json"
  },
  {
@@ -316,7 +316,7 @@
   "name": "Lecce - Sassuolo",
   "startTime": 1797094800000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "serie-a-italy/2026-12-12_lecce-sassuolo_14980474.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Como - Bologna",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "serie-a-italy/2026-12-12_como-bologna_14980470.json"
  },
  {
@@ -436,7 +436,7 @@
   "name": "Paderborn - Elversberg",
   "startTime": 1797085800000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-12_paderborn-elversberg_14980445.json"
  },
  {

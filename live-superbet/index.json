@@ -56,7 +56,7 @@
   "name": "Manchester City - Chelsea",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "premier-league/2026-12-12_manchester-city-chelsea_14980503.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "VfB Stuttgart - Union Berlin",
   "startTime": 1797085800000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-12_vfb-stuttgart-union-berlin_14980438.json"
  },
  {
@@ -416,7 +416,7 @@
   "name": "Borussia Mönchengladbach - Eintracht Frankfurt",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-12_borussia-monchengladbach-eintracht-frankfurt_14980441.json"
  },
  {
