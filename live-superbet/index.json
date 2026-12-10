@@ -346,7 +346,7 @@
   "name": "Inter Milan - Torino FC",
   "startTime": 1797170400000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-13_inter-milan-torino-fc_14980471.json"
  },
  {
@@ -576,7 +576,7 @@
   "name": "Levadiakos - Asteras Tripolis",
   "startTime": 1797093000000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-12_levadiakos-asteras-tripolis_16081326.json"
  },
  {
@@ -586,7 +586,7 @@
   "name": "Iraklis FC - Aris",
   "startTime": 1797089400000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-12_iraklis-fc-aris_16081327.json"
  },
  {
@@ -596,7 +596,7 @@
   "name": "Atromitos - Olympiacos",
   "startTime": 1797174000000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-13_atromitos-olympiacos_16081330.json"
  },
  {
@@ -606,7 +606,7 @@
   "name": "AEK - Volos",
   "startTime": 1797181200000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-13_aek-volos_16081339.json"
  },
  {
