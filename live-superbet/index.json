@@ -6,7 +6,7 @@
   "name": "Fulham - Brentford",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "premier-league/2026-12-12_fulham-brentford_14980499.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "Borussia Dortmund - Augsburg",
   "startTime": 1797085800000,
   "dateStr": "2026-12-12",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-12_borussia-dortmund-augsburg_14980437.json"
  },
  {
@@ -426,7 +426,7 @@
   "name": "FC Koln - RB Leipzig",
   "startTime": 1797085800000,
   "dateStr": "2026-12-12",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-12_fc-koln-rb-leipzig_14980443.json"
  },
  {
