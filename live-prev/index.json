@@ -206,7 +206,7 @@
   "name": "Elche CF - Sevilla FC",
   "startTime": 1797019200000,
   "dateStr": "2026-12-11",
-  "marketCount": 101,
+  "marketCount": 102,
   "file": "la-liga/2026-12-11_elche-cf-sevilla-fc_92856564.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Levante UD - Deportivo Alaves",
   "startTime": 1797080400000,
   "dateStr": "2026-12-12",
-  "marketCount": 101,
+  "marketCount": 102,
   "file": "la-liga/2026-12-12_levante-ud-deportivo-alaves_92856617.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Villarreal CF - Rayo Vallecano",
   "startTime": 1797088500000,
   "dateStr": "2026-12-12",
-  "marketCount": 91,
+  "marketCount": 101,
   "file": "la-liga/2026-12-12_villarreal-cf-rayo-vallecano_92856641.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 90,
+  "marketCount": 101,
   "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
  },
  {
