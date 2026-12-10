@@ -6,7 +6,7 @@
   "name": "Fulham - Brentford FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-12_fulham-brentford-fc_96300224.json"
  },
  {
@@ -36,7 +36,7 @@
   "name": "Manchester City - Chelsea FC",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 123,
+  "marketCount": 131,
   "file": "premier-league/2026-12-12_manchester-city-chelsea-fc_96300258.json"
  },
  {
@@ -106,7 +106,7 @@
   "name": "Stoke City - West Bromwich Albion",
   "startTime": 1797078600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_stoke-city-west-bromwich-albion_96301810.json"
  },
  {
@@ -116,7 +116,7 @@
   "name": "Queens Park Rangers - Watford FC",
   "startTime": 1797078600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_queens-park-rangers-watford-fc_96301819.json"
  },
  {
@@ -126,7 +126,7 @@
   "name": "Preston - Middlesbrough FC",
   "startTime": 1797078600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_preston-middlesbrough-fc_96301828.json"
  },
  {
@@ -136,7 +136,7 @@
   "name": "Sheffield United - Burnley FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_sheffield-united-burnley-fc_96301040.json"
  },
  {
@@ -146,7 +146,7 @@
   "name": "Portsmouth FC - Birmingham",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_portsmouth-fc-birmingham_96301056.json"
  },
  {
@@ -156,7 +156,7 @@
   "name": "West Ham United - Bristol City",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_west-ham-united-bristol-city_96301071.json"
  },
  {
@@ -166,7 +166,7 @@
   "name": "Blackburn Rovers - Derby County",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_blackburn-rovers-derby-county_96301686.json"
  },
  {
@@ -176,7 +176,7 @@
   "name": "Wolverhampton Wanderers - Millwall FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_wolverhampton-wanderers-millwall-fc_96301832.json"
  },
  {
@@ -186,7 +186,7 @@
   "name": "Cardiff City - Southampton FC",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_cardiff-city-southampton-fc_96301835.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "Charlton - Swansea City",
   "startTime": 1797087600000,
   "dateStr": "2026-12-12",
-  "marketCount": 88,
+  "marketCount": 96,
   "file": "championship/2026-12-12_charlton-swansea-city_96301836.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 107,
+  "marketCount": 112,
   "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Real Betis Balompie - Racing Santander",
   "startTime": 1797105600000,
   "dateStr": "2026-12-12",
-  "marketCount": 102,
+  "marketCount": 113,
   "file": "la-liga/2026-12-12_real-betis-balompie-racing-santander_92856621.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "US Lecce - US Sassuolo Calcio",
   "startTime": 1797094800000,
   "dateStr": "2026-12-12",
-  "marketCount": 105,
+  "marketCount": 113,
   "file": "serie-a-italy/2026-12-12_us-lecce-us-sassuolo-calcio_95079508.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "Hamburger SV - FC Schalke 04",
   "startTime": 1797017400000,
   "dateStr": "2026-12-11",
-  "marketCount": 108,
+  "marketCount": 109,
   "file": "bundesliga/2026-12-11_hamburger-sv-fc-schalke-04_95268497.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 108,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-12_le-havre-ac-le-mans-uc-72_96143678.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "OGC Nice - RC Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 108,
+  "marketCount": 116,
   "file": "ligue-1/2026-12-12_ogc-nice-rc-lens_96143686.json"
  },
  {

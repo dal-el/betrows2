@@ -76,7 +76,7 @@
   "name": "Crystal Palace - Manchester United",
   "startTime": 1797188400000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "premier-league/2026-12-13_crystal-palace-manchester-united_14980498.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Real Madrid - Osasuna",
   "startTime": 1797192000000,
   "dateStr": "2026-12-13",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-13_real-madrid-osasuna_14995771.json"
  },
  {
@@ -366,7 +366,7 @@
   "name": "Napoli - AC Milan",
   "startTime": 1797191100000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
  },
  {
@@ -556,7 +556,7 @@
   "name": "Lyon - Marseille",
   "startTime": 1797191100000,
   "dateStr": "2026-12-13",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
  },
  {
