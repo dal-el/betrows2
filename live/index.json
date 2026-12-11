@@ -92,16 +92,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301475",
-  "name": "Bolton - Wrexham FC",
-  "startTime": 1797019200000,
-  "dateStr": "2026-12-11",
-  "marketCount": 88,
-  "file": "championship/2026-12-11_bolton-wrexham-fc_96301475.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "96301810",
   "name": "Stoke City - West Bromwich Albion",
   "startTime": 1797078600000,
@@ -202,16 +192,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856564",
-  "name": "Elche CF - Sevilla FC",
-  "startTime": 1797019200000,
-  "dateStr": "2026-12-11",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-11_elche-cf-sevilla-fc_92856564.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92856617",
   "name": "Levante UD - Deportivo Alaves",
   "startTime": 1797080400000,
@@ -252,16 +232,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079353",
-  "name": "Udinese Calcio - Frosinone",
-  "startTime": 1797018300000,
-  "dateStr": "2026-12-11",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-11_udinese-calcio-frosinone_95079353.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079451",
   "name": "Cagliari Calcio - Venezia FC",
   "startTime": 1797084000000,
@@ -288,16 +258,6 @@
   "dateStr": "2026-12-12",
   "marketCount": 105,
   "file": "serie-a-italy/2026-12-12_como-1907-bologna-fc_95079502.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95268497",
-  "name": "Hamburger SV - FC Schalke 04",
-  "startTime": 1797017400000,
-  "dateStr": "2026-12-11",
-  "marketCount": 109,
-  "file": "bundesliga/2026-12-11_hamburger-sv-fc-schalke-04_95268497.json"
  },
  {
   "league": "bundesliga",
@@ -348,16 +308,6 @@
   "dateStr": "2026-12-12",
   "marketCount": 108,
   "file": "bundesliga/2026-12-12_borussia-monchengladbach-eintracht-frankfurt_95268499.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96143785",
-  "name": "Auxerre AJ - Toulouse FC",
-  "startTime": 1797018300000,
-  "dateStr": "2026-12-11",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-11_auxerre-aj-toulouse-fc_96143785.json"
  },
  {
   "league": "ligue-1",
