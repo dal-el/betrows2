@@ -236,7 +236,7 @@
   "name": "Levante - Alaves",
   "startTime": 1797080400000,
   "dateStr": "2026-12-12",
-  "marketCount": 18,
+  "marketCount": 23,
   "file": "la-liga/2026-12-12_levante-alaves_14995768.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Villarreal - Rayo Vallecano",
   "startTime": 1797088500000,
   "dateStr": "2026-12-12",
-  "marketCount": 18,
+  "marketCount": 23,
   "file": "la-liga/2026-12-12_villarreal-rayo-vallecano_14995774.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Atletico Madrid - Valencia",
   "startTime": 1797166800000,
   "dateStr": "2026-12-13",
-  "marketCount": 18,
+  "marketCount": 20,
   "file": "la-liga/2026-12-13_atletico-madrid-valencia_14995759.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Betis - Racing Santander",
   "startTime": 1797105600000,
   "dateStr": "2026-12-12",
-  "marketCount": 18,
+  "marketCount": 23,
   "file": "la-liga/2026-12-12_betis-racing-santander_14995761.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Deportivo de A Coruna - Athletic Bilbao",
   "startTime": 1797174900000,
   "dateStr": "2026-12-13",
-  "marketCount": 18,
+  "marketCount": 20,
   "file": "la-liga/2026-12-13_deportivo-de-a-coruna-athletic-bilbao_14995763.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Real Sociedad - Getafe",
   "startTime": 1797183000000,
   "dateStr": "2026-12-13",
-  "marketCount": 18,
+  "marketCount": 20,
   "file": "la-liga/2026-12-13_real-sociedad-getafe_14995773.json"
  },
  {

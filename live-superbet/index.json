@@ -256,7 +256,7 @@
   "name": "Atletico Madrid - Valencia",
   "startTime": 1797166800000,
   "dateStr": "2026-12-13",
-  "marketCount": 20,
+  "marketCount": 18,
   "file": "la-liga/2026-12-13_atletico-madrid-valencia_14995759.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "Real Madrid - Osasuna",
   "startTime": 1797192000000,
   "dateStr": "2026-12-13",
-  "marketCount": 18,
+  "marketCount": 20,
   "file": "la-liga/2026-12-13_real-madrid-osasuna_14995771.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "Atalanta - Genoa",
   "startTime": 1797269400000,
   "dateStr": "2026-12-14",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-14_atalanta-genoa_14980468.json"
  },
  {
