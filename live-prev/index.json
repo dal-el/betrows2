@@ -468,5 +468,15 @@
   "dateStr": "2026-12-13",
   "marketCount": 111,
   "file": "super-league-greece/2026-12-13_paok-panathinaikos_96450202.json"
+ },
+ {
+  "league": "liga-mx",
+  "leagueName": "Liga MX (Μεξικό)",
+  "eventId": "96841624",
+  "name": "Guadalajara Chivas - Cruz Azul",
+  "startTime": 1797213900000,
+  "dateStr": "2026-12-14",
+  "marketCount": 90,
+  "file": "liga-mx/2026-12-14_guadalajara-chivas-cruz-azul_96841624.json"
  }
 ]
