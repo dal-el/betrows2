@@ -246,7 +246,7 @@
   "name": "Real Betis Balompie - Racing Santander",
   "startTime": 1797105600000,
   "dateStr": "2026-12-12",
-  "marketCount": 113,
+  "marketCount": 105,
   "file": "la-liga/2026-12-12_real-betis-balompie-racing-santander_92856621.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Como 1907 - Bologna FC",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 113,
+  "marketCount": 105,
   "file": "serie-a-italy/2026-12-12_como-1907-bologna-fc_95079502.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "ligue-1/2026-12-12_le-havre-ac-le-mans-uc-72_96143678.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "OGC Nice - RC Lens",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "ligue-1/2026-12-12_ogc-nice-rc-lens_96143686.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "Stade Brestois 29 - ES Troyes AC",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "ligue-1/2026-12-12_stade-brestois-29-es-troyes-ac_96143783.json"
  },
  {
@@ -406,7 +406,7 @@
   "name": "Angers SCO - RC Strasbourg",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 116,
+  "marketCount": 108,
   "file": "ligue-1/2026-12-12_angers-sco-rc-strasbourg_96143784.json"
  },
  {
