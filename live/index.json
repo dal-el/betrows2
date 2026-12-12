@@ -290,6 +290,16 @@
   "file": "super-league-greece/2026-12-13_paok-panathinaikos_96450202.json"
  },
  {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96450203",
+  "name": "Kifisia - OFI Crete",
+  "startTime": 1797267600000,
+  "dateStr": "2026-12-14",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-14_kifisia-ofi-crete_96450203.json"
+ },
+ {
   "league": "liga-mx",
   "leagueName": "Liga MX (Μεξικό)",
   "eventId": "96841624",
