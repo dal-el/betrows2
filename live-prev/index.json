@@ -186,7 +186,7 @@
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
  },
  {
@@ -242,21 +242,11 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079451",
-  "name": "Cagliari Calcio - Venezia FC",
-  "startTime": 1797084000000,
-  "dateStr": "2026-12-12",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-12_cagliari-calcio-venezia-fc_95079451.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079508",
   "name": "US Lecce - US Sassuolo Calcio",
   "startTime": 1797094800000,
   "dateStr": "2026-12-12",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-12_us-lecce-us-sassuolo-calcio_95079508.json"
  },
  {
