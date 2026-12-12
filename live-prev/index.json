@@ -92,36 +92,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301810",
-  "name": "Stoke City - West Bromwich Albion",
-  "startTime": 1797078600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 88,
-  "file": "championship/2026-12-12_stoke-city-west-bromwich-albion_96301810.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301819",
-  "name": "Queens Park Rangers - Watford FC",
-  "startTime": 1797078600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 88,
-  "file": "championship/2026-12-12_queens-park-rangers-watford-fc_96301819.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96301828",
-  "name": "Preston - Middlesbrough FC",
-  "startTime": 1797078600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 88,
-  "file": "championship/2026-12-12_preston-middlesbrough-fc_96301828.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "96301040",
   "name": "Sheffield United - Burnley FC",
   "startTime": 1797087600000,
@@ -198,16 +168,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 88,
   "file": "championship/2026-12-13_lincoln-city-norwich-city_96300817.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856617",
-  "name": "Levante UD - Deportivo Alaves",
-  "startTime": 1797080400000,
-  "dateStr": "2026-12-12",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-12_levante-ud-deportivo-alaves_92856617.json"
  },
  {
   "league": "la-liga",
