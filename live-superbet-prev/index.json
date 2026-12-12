@@ -278,5 +278,15 @@
   "dateStr": "2026-12-14",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-14_kifisia-ofi_16081341.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16081342",
+  "name": "Atromitos - AEK",
+  "startTime": 1797440400000,
+  "dateStr": "2026-12-16",
+  "marketCount": 6,
+  "file": "super-league-greece/2026-12-16_atromitos-aek_16081342.json"
  }
 ]
