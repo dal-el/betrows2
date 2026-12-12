@@ -2,36 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14980499",
-  "name": "Fulham - Brentford",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-12_fulham-brentford_14980499.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14980501",
-  "name": "Ipswich - Newcastle",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-12_ipswich-newcastle_14980501.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14980502",
-  "name": "Liverpool - Leeds United",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-12_liverpool-leeds-united_14980502.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14980495",
   "name": "Arsenal - Bournemouth",
   "startTime": 1797170400000,
@@ -98,76 +68,6 @@
   "dateStr": "2026-12-14",
   "marketCount": 23,
   "file": "premier-league/2026-12-14_hull-city-tottenham_15547035.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980507",
-  "name": "Blackburn Rovers - Derby County",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_blackburn-rovers-derby-county_14980507.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980508",
-  "name": "Cardiff City - Southampton",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_cardiff-city-southampton_14980508.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980509",
-  "name": "Charlton Athletic - Swansea City",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_charlton-athletic-swansea-city_14980509.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980510",
-  "name": "Portsmouth - Birmingham City",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_portsmouth-birmingham-city_14980510.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980511",
-  "name": "Sheffield United - Burnley",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_sheffield-united-burnley_14980511.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980512",
-  "name": "West Ham - Bristol City",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_west-ham-bristol-city_14980512.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "14980513",
-  "name": "Wolves - Millwall",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "championship/2026-12-12_wolves-millwall_14980513.json"
  },
  {
   "league": "championship",
@@ -342,32 +242,12 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980437",
-  "name": "Borussia Dortmund - Augsburg",
-  "startTime": 1797085800000,
-  "dateStr": "2026-12-12",
+  "eventId": "14980439",
+  "name": "TSG Hoffenheim - Bayern Munich",
+  "startTime": 1797179400000,
+  "dateStr": "2026-12-13",
   "marketCount": 23,
-  "file": "bundesliga/2026-12-12_borussia-dortmund-augsburg_14980437.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980438",
-  "name": "VfB Stuttgart - Union Berlin",
-  "startTime": 1797085800000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-12_vfb-stuttgart-union-berlin_14980438.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980443",
-  "name": "FC Koln - RB Leipzig",
-  "startTime": 1797085800000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-12_fc-koln-rb-leipzig_14980443.json"
+  "file": "bundesliga/2026-12-13_tsg-hoffenheim-bayern-munich_14980439.json"
  },
  {
   "league": "bundesliga",
@@ -388,26 +268,6 @@
   "dateStr": "2026-12-12",
   "marketCount": 23,
   "file": "bundesliga/2026-12-12_borussia-monchengladbach-eintracht-frankfurt_14980441.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980445",
-  "name": "Paderborn - Elversberg",
-  "startTime": 1797085800000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-12_paderborn-elversberg_14980445.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980439",
-  "name": "TSG Hoffenheim - Bayern Munich",
-  "startTime": 1797179400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-13_tsg-hoffenheim-bayern-munich_14980439.json"
  },
  {
   "league": "bundesliga",
@@ -498,16 +358,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 23,
   "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081325",
-  "name": "Kalamata - Panetolikos",
-  "startTime": 1797087600000,
-  "dateStr": "2026-12-12",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-12_kalamata-panetolikos_16081325.json"
  },
  {
   "league": "super-league-greece",
