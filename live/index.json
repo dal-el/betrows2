@@ -76,7 +76,7 @@
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
   "dateStr": "2026-12-12",
-  "marketCount": 108,
+  "marketCount": 109,
   "file": "la-liga/2026-12-12_malaga-cf-fc-barcelona_92856618.json"
  },
  {
@@ -128,16 +128,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 105,
   "file": "la-liga/2026-12-13_real-madrid-ca-osasuna_92856475.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079508",
-  "name": "US Lecce - US Sassuolo Calcio",
-  "startTime": 1797094800000,
-  "dateStr": "2026-12-12",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-12_us-lecce-us-sassuolo-calcio_95079508.json"
  },
  {
   "league": "serie-a-italy",
@@ -232,16 +222,6 @@
  {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96143688",
-  "name": "Paris Saint-Germain - Paris FC",
-  "startTime": 1797092100000,
-  "dateStr": "2026-12-12",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-12_paris-saint-germain-paris-fc_96143688.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "96143678",
   "name": "Le Havre AC - Le Mans UC 72",
   "startTime": 1797104700000,
@@ -308,16 +288,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 108,
   "file": "ligue-1/2026-12-13_olympique-lyonnais-olympique-marseille_96143786.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96450158",
-  "name": "Levadiakos - Asteras Tripolis",
-  "startTime": 1797093000000,
-  "dateStr": "2026-12-12",
-  "marketCount": 103,
-  "file": "super-league-greece/2026-12-12_levadiakos-asteras-tripolis_96450158.json"
  },
  {
   "league": "super-league-greece",

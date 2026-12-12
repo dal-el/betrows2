@@ -72,16 +72,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856641",
-  "name": "Villarreal CF - Rayo Vallecano",
-  "startTime": 1797088500000,
-  "dateStr": "2026-12-12",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-12_villarreal-cf-rayo-vallecano_92856641.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92856618",
   "name": "Malaga CF - FC Barcelona",
   "startTime": 1797096600000,
@@ -96,7 +86,7 @@
   "name": "Real Betis Balompie - Racing Santander",
   "startTime": 1797105600000,
   "dateStr": "2026-12-12",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "la-liga/2026-12-12_real-betis-balompie-racing-santander_92856621.json"
  },
  {
@@ -156,7 +146,7 @@
   "name": "Como 1907 - Bologna FC",
   "startTime": 1797104700000,
   "dateStr": "2026-12-12",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-12_como-1907-bologna-fc_95079502.json"
  },
  {
@@ -322,21 +312,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96450159",
-  "name": "Iraklis - Aris Thessaloniki",
-  "startTime": 1797089400000,
-  "dateStr": "2026-12-12",
-  "marketCount": 104,
-  "file": "super-league-greece/2026-12-12_iraklis-aris-thessaloniki_96450159.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96450158",
   "name": "Levadiakos - Asteras Tripolis",
   "startTime": 1797093000000,
   "dateStr": "2026-12-12",
-  "marketCount": 111,
+  "marketCount": 103,
   "file": "super-league-greece/2026-12-12_levadiakos-asteras-tripolis_96450158.json"
  },
  {
