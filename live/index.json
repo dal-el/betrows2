@@ -72,16 +72,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856539",
-  "name": "Atletico Madrid - Valencia CF",
-  "startTime": 1797166800000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-13_atletico-madrid-valencia-cf_92856539.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92856619",
   "name": "Deportivo de A Coruña - Athletic Bilbao",
   "startTime": 1797174900000,
@@ -136,7 +126,7 @@
   "name": "Parma Calcio 1913 - AC Fiorentina",
   "startTime": 1797181200000,
   "dateStr": "2026-12-13",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-13_parma-calcio-1913-ac-fiorentina_95079368.json"
  },
  {
