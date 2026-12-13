@@ -246,7 +246,7 @@
   "name": "Atromitos - Olympiacos",
   "startTime": 1797174000000,
   "dateStr": "2026-12-13",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "super-league-greece/2026-12-13_atromitos-olympiacos_16081330.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "AEK - Volos",
   "startTime": 1797181200000,
   "dateStr": "2026-12-13",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "super-league-greece/2026-12-13_aek-volos_16081339.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "PAOK - Panathinaikos",
   "startTime": 1797183000000,
   "dateStr": "2026-12-13",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "super-league-greece/2026-12-13_paok-panathinaikos_16081340.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "Kifisia - OFI",
   "startTime": 1797267600000,
   "dateStr": "2026-12-14",
-  "marketCount": 23,
+  "marketCount": 20,
   "file": "super-league-greece/2026-12-14_kifisia-ofi_16081341.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Atromitos - AEK",
   "startTime": 1797440400000,
   "dateStr": "2026-12-16",
-  "marketCount": 6,
+  "marketCount": 3,
   "file": "super-league-greece/2026-12-16_atromitos-aek_16081342.json"
  }
 ]
