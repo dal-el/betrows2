@@ -122,16 +122,6 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980440",
-  "name": "Mainz 05 - Freiburg",
-  "startTime": 1797172200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-13_mainz-05-freiburg_14980440.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "14980444",
   "name": "Werder Bremen - Bayer Leverkusen",
   "startTime": 1797186600000,
@@ -158,16 +148,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 23,
   "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081330",
-  "name": "Atromitos - Olympiacos",
-  "startTime": 1797174000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-13_atromitos-olympiacos_16081330.json"
  },
  {
   "league": "super-league-greece",

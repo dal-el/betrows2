@@ -2,36 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96300223",
-  "name": "Sunderland - Nottingham Forest",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-13_sunderland-nottingham-forest_96300223.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96300281",
-  "name": "Arsenal FC - AFC Bournemouth",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-13_arsenal-fc-afc-bournemouth_96300281.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96300282",
-  "name": "Brighton & Hove Albion - Everton FC",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-13_brighton-hove-albion-everton-fc_96300282.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96300275",
   "name": "Coventry City - Aston Villa",
   "startTime": 1797179400000,
@@ -60,16 +30,6 @@
   "file": "premier-league/2026-12-14_hull-city-tottenham-hotspur_96459342.json"
  },
  {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "96300817",
-  "name": "Lincoln City - Norwich City",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 88,
-  "file": "championship/2026-12-13_lincoln-city-norwich-city_96300817.json"
- },
- {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92856619",
@@ -86,7 +46,7 @@
   "name": "Real Sociedad - Getafe CF",
   "startTime": 1797183000000,
   "dateStr": "2026-12-13",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "la-liga/2026-12-13_real-sociedad-getafe-cf_92856657.json"
  },
  {
@@ -108,16 +68,6 @@
   "dateStr": "2026-12-14",
   "marketCount": 105,
   "file": "la-liga/2026-12-14_rcd-espanyol-rc-celta-de-vigo_92856620.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079154",
-  "name": "Inter Milan - Torino FC",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 107,
-  "file": "serie-a-italy/2026-12-13_inter-milan-torino-fc_95079154.json"
  },
  {
   "league": "serie-a-italy",
@@ -188,16 +138,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 108,
   "file": "bundesliga/2026-12-13_werder-bremen-bayer-04-leverkusen_95268494.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96143780",
-  "name": "FC Lorient - Lille OSC",
-  "startTime": 1797170400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-13_fc-lorient-lille-osc_96143780.json"
  },
  {
   "league": "ligue-1",
