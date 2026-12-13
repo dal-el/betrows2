@@ -40,16 +40,6 @@
   "file": "la-liga/2026-12-13_real-madrid-osasuna_14995771.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14995773",
-  "name": "Real Sociedad - Getafe",
-  "startTime": 1797183000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-13_real-sociedad-getafe_14995773.json"
- },
- {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "14980468",
@@ -98,16 +88,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 23,
   "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081340",
-  "name": "PAOK - Panathinaikos",
-  "startTime": 1797183000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-13_paok-panathinaikos_16081340.json"
  },
  {
   "league": "super-league-greece",
