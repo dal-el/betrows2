@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "14980497",
-  "name": "Coventry City - Aston Villa",
-  "startTime": 1797179400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-13_coventry-city-aston-villa_14980497.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "14980498",
   "name": "Crystal Palace - Manchester United",
   "startTime": 1797188400000,
@@ -72,26 +62,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980475",
-  "name": "Napoli - AC Milan",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980476",
-  "name": "Parma - Fiorentina",
-  "startTime": 1797181200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-13_parma-fiorentina_14980476.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "14980472",
   "name": "Juventus - Monza",
   "startTime": 1797277500000,
@@ -100,14 +70,14 @@
   "file": "serie-a-italy/2026-12-14_juventus-monza_14980472.json"
  },
  {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "14980439",
-  "name": "TSG Hoffenheim - Bayern Munich",
-  "startTime": 1797179400000,
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "14980475",
+  "name": "Napoli - AC Milan",
+  "startTime": 1797191100000,
   "dateStr": "2026-12-13",
   "marketCount": 23,
-  "file": "bundesliga/2026-12-13_tsg-hoffenheim-bayern-munich_14980439.json"
+  "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
  },
  {
   "league": "bundesliga",
@@ -122,32 +92,12 @@
  {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "14980542",
-  "name": "Rennes - Monaco",
-  "startTime": 1797178500000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "ligue-1/2026-12-13_rennes-monaco_14980542.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "14995776",
   "name": "Lyon - Marseille",
   "startTime": 1797191100000,
   "dateStr": "2026-12-13",
   "marketCount": 23,
   "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081339",
-  "name": "AEK - Volos",
-  "startTime": 1797181200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-13_aek-volos_16081339.json"
  },
  {
   "league": "super-league-greece",

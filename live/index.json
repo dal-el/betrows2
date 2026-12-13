@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96300275",
-  "name": "Coventry City - Aston Villa",
-  "startTime": 1797179400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-13_coventry-city-aston-villa_96300275.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96300268",
   "name": "Crystal Palace FC - Manchester United",
   "startTime": 1797188400000,
@@ -62,16 +52,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079368",
-  "name": "Parma Calcio 1913 - AC Fiorentina",
-  "startTime": 1797181200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-13_parma-calcio-1913-ac-fiorentina_95079368.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079339",
   "name": "SSC Napoli - AC Milan",
   "startTime": 1797191100000,
@@ -102,32 +82,12 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95268491",
-  "name": "TSG 1899 Hoffenheim - FC Bayern Munchen",
-  "startTime": 1797179400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-13_tsg-1899-hoffenheim-fc-bayern-munchen_95268491.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "95268494",
   "name": "Werder Bremen - Bayer 04 Leverkusen",
   "startTime": 1797186600000,
   "dateStr": "2026-12-13",
   "marketCount": 108,
   "file": "bundesliga/2026-12-13_werder-bremen-bayer-04-leverkusen_95268494.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96143680",
-  "name": "Stade Rennais FC - AS Monaco",
-  "startTime": 1797178500000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-13_stade-rennais-fc-as-monaco_96143680.json"
  },
  {
   "league": "ligue-1",
@@ -142,21 +102,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96450181",
-  "name": "AEK Athens - Volos NFC",
-  "startTime": 1797181200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 109,
-  "file": "super-league-greece/2026-12-13_aek-athens-volos-nfc_96450181.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96450202",
   "name": "PAOK - Panathinaikos",
   "startTime": 1797183000000,
   "dateStr": "2026-12-13",
-  "marketCount": 112,
+  "marketCount": 104,
   "file": "super-league-greece/2026-12-13_paok-panathinaikos_96450202.json"
  },
  {
