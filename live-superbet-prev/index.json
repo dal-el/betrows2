@@ -20,16 +20,6 @@
   "file": "la-liga/2026-12-14_espanyol-celta-vigo_14995766.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14995771",
-  "name": "Real Madrid - Osasuna",
-  "startTime": 1797192000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-13_real-madrid-osasuna_14995771.json"
- },
- {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "14980468",
@@ -48,26 +38,6 @@
   "dateStr": "2026-12-14",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-14_juventus-monza_14980472.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980475",
-  "name": "Napoli - AC Milan",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
- },
- {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "14995776",
-  "name": "Lyon - Marseille",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "ligue-1/2026-12-13_lyon-marseille_14995776.json"
  },
  {
   "league": "super-league-greece",
