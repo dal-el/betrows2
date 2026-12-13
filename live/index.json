@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96300268",
-  "name": "Crystal Palace FC - Manchester United",
-  "startTime": 1797188400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-13_crystal-palace-fc-manchester-united_96300268.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96459342",
   "name": "Hull City - Tottenham Hotspur",
   "startTime": 1797278400000,
@@ -68,16 +58,6 @@
   "dateStr": "2026-12-14",
   "marketCount": 105,
   "file": "serie-a-italy/2026-12-14_juventus-fc-ac-monza_95079476.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95268494",
-  "name": "Werder Bremen - Bayer 04 Leverkusen",
-  "startTime": 1797186600000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-13_werder-bremen-bayer-04-leverkusen_95268494.json"
  },
  {
   "league": "ligue-1",
