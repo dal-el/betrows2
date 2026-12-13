@@ -12,32 +12,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856475",
-  "name": "Real Madrid - CA Osasuna",
-  "startTime": 1797192000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-13_real-madrid-ca-osasuna_92856475.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "92856620",
   "name": "RCD Espanyol - RC Celta de Vigo",
   "startTime": 1797278400000,
   "dateStr": "2026-12-14",
   "marketCount": 105,
   "file": "la-liga/2026-12-14_rcd-espanyol-rc-celta-de-vigo_92856620.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079339",
-  "name": "SSC Napoli - AC Milan",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-13_ssc-napoli-ac-milan_95079339.json"
  },
  {
   "league": "serie-a-italy",
@@ -60,16 +40,6 @@
   "file": "serie-a-italy/2026-12-14_juventus-fc-ac-monza_95079476.json"
  },
  {
-  "league": "ligue-1",
-  "leagueName": "Ligue 1 (Γαλλία)",
-  "eventId": "96143786",
-  "name": "Olympique Lyonnais - Olympique Marseille",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "ligue-1/2026-12-13_olympique-lyonnais-olympique-marseille_96143786.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96450203",
@@ -78,6 +48,16 @@
   "dateStr": "2026-12-14",
   "marketCount": 112,
   "file": "super-league-greece/2026-12-14_kifisia-ofi-crete_96450203.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809125",
+  "name": "Atromitos Athinon - AEK Athens",
+  "startTime": 1797440400000,
+  "dateStr": "2026-12-16",
+  "marketCount": 91,
+  "file": "super-league-greece/2026-12-16_atromitos-athinon-aek-athens_96809125.json"
  },
  {
   "league": "liga-mx",
