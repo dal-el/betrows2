@@ -122,16 +122,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079509",
-  "name": "SS Lazio - AS Roma",
-  "startTime": 1797161400000,
-  "dateStr": "2026-12-13",
-  "marketCount": 109,
-  "file": "serie-a-italy/2026-12-13_ss-lazio-as-roma_95079509.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079154",
   "name": "Inter Milan - Torino FC",
   "startTime": 1797170400000,

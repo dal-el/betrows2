@@ -132,12 +132,12 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980473",
-  "name": "Lazio - AS Roma",
-  "startTime": 1797161400000,
+  "eventId": "14980475",
+  "name": "Napoli - AC Milan",
+  "startTime": 1797191100000,
   "dateStr": "2026-12-13",
   "marketCount": 23,
-  "file": "serie-a-italy/2026-12-13_lazio-as-roma_14980473.json"
+  "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
  },
  {
   "league": "serie-a-italy",
@@ -168,16 +168,6 @@
   "dateStr": "2026-12-14",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-14_juventus-monza_14980472.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980475",
-  "name": "Napoli - AC Milan",
-  "startTime": 1797191100000,
-  "dateStr": "2026-12-13",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-13_napoli-ac-milan_14980475.json"
  },
  {
   "league": "bundesliga",
