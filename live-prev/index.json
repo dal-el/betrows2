@@ -112,16 +112,6 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95268495",
-  "name": "FSV Mainz 05 - SC Freiburg",
-  "startTime": 1797172200000,
-  "dateStr": "2026-12-13",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-13_fsv-mainz-05-sc-freiburg_95268495.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "95268491",
   "name": "TSG 1899 Hoffenheim - FC Bayern Munchen",
   "startTime": 1797179400000,
@@ -162,21 +152,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96450160",
-  "name": "Atromitos Athinon - Olympiacos Piraeus",
-  "startTime": 1797174000000,
-  "dateStr": "2026-12-13",
-  "marketCount": 110,
-  "file": "super-league-greece/2026-12-13_atromitos-athinon-olympiacos-piraeus_96450160.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96450181",
   "name": "AEK Athens - Volos NFC",
   "startTime": 1797181200000,
   "dateStr": "2026-12-13",
-  "marketCount": 110,
+  "marketCount": 109,
   "file": "super-league-greece/2026-12-13_aek-athens-volos-nfc_96450181.json"
  },
  {

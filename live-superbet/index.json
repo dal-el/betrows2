@@ -32,12 +32,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14995763",
-  "name": "Deportivo de A Coruna - Athletic Bilbao",
-  "startTime": 1797174900000,
-  "dateStr": "2026-12-13",
+  "eventId": "14995766",
+  "name": "Espanyol - Celta Vigo",
+  "startTime": 1797278400000,
+  "dateStr": "2026-12-14",
   "marketCount": 23,
-  "file": "la-liga/2026-12-13_deportivo-de-a-coruna-athletic-bilbao_14995763.json"
+  "file": "la-liga/2026-12-14_espanyol-celta-vigo_14995766.json"
  },
  {
   "league": "la-liga",
@@ -58,16 +58,6 @@
   "dateStr": "2026-12-13",
   "marketCount": 23,
   "file": "la-liga/2026-12-13_real-sociedad-getafe_14995773.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "14995766",
-  "name": "Espanyol - Celta Vigo",
-  "startTime": 1797278400000,
-  "dateStr": "2026-12-14",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-14_espanyol-celta-vigo_14995766.json"
  },
  {
   "league": "serie-a-italy",
