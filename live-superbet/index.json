@@ -1,5 +1,45 @@
 [
  {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15073000",
+  "name": "West Bromwich Albion - Sheffield United",
+  "startTime": 1797624000000,
+  "dateStr": "2026-12-18",
+  "marketCount": 6,
+  "file": "championship/2026-12-18_west-bromwich-albion-sheffield-united_15073000.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15088154",
+  "name": "Frosinone - Lazio",
+  "startTime": 1797615000000,
+  "dateStr": "2026-12-18",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-18_frosinone-lazio_15088154.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15088156",
+  "name": "Lecce - Inter Milan",
+  "startTime": 1797623100000,
+  "dateStr": "2026-12-18",
+  "marketCount": 6,
+  "file": "serie-a-italy/2026-12-18_lecce-inter-milan_15088156.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "15088128",
+  "name": "Bayern Munich - Werder Bremen",
+  "startTime": 1797622200000,
+  "dateStr": "2026-12-18",
+  "marketCount": 6,
+  "file": "bundesliga/2026-12-18_bayern-munich-werder-bremen_15088128.json"
+ },
+ {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
   "eventId": "16081342",
