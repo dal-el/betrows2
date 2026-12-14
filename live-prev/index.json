@@ -1,35 +1,5 @@
 [
  {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96459342",
-  "name": "Hull City - Tottenham Hotspur",
-  "startTime": 1797278400000,
-  "dateStr": "2026-12-14",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-14_hull-city-tottenham-hotspur_96459342.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "92856620",
-  "name": "RCD Espanyol - RC Celta de Vigo",
-  "startTime": 1797278400000,
-  "dateStr": "2026-12-14",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-14_rcd-espanyol-rc-celta-de-vigo_92856620.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079476",
-  "name": "Juventus FC - AC Monza",
-  "startTime": 1797277500000,
-  "dateStr": "2026-12-14",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-14_juventus-fc-ac-monza_95079476.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809125",
