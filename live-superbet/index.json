@@ -22,16 +22,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "14980468",
-  "name": "Atalanta - Genoa",
-  "startTime": 1797269400000,
-  "dateStr": "2026-12-14",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-14_atalanta-genoa_14980468.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "14980472",
   "name": "Juventus - Monza",
   "startTime": 1797277500000,

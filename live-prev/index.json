@@ -16,7 +16,7 @@
   "name": "RCD Espanyol - RC Celta de Vigo",
   "startTime": 1797278400000,
   "dateStr": "2026-12-14",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "la-liga/2026-12-14_rcd-espanyol-rc-celta-de-vigo_92856620.json"
  },
  {
@@ -36,18 +36,8 @@
   "name": "Juventus FC - AC Monza",
   "startTime": 1797277500000,
   "dateStr": "2026-12-14",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-14_juventus-fc-ac-monza_95079476.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96450203",
-  "name": "Kifisia - OFI Crete",
-  "startTime": 1797267600000,
-  "dateStr": "2026-12-14",
-  "marketCount": 112,
-  "file": "super-league-greece/2026-12-14_kifisia-ofi-crete_96450203.json"
  },
  {
   "league": "super-league-greece",
