@@ -58,15 +58,5 @@
   "dateStr": "2026-12-16",
   "marketCount": 91,
   "file": "super-league-greece/2026-12-16_atromitos-athinon-aek-athens_96809125.json"
- },
- {
-  "league": "liga-mx",
-  "leagueName": "Liga MX (Μεξικό)",
-  "eventId": "96841624",
-  "name": "Guadalajara Chivas - Cruz Azul",
-  "startTime": 1797213900000,
-  "dateStr": "2026-12-14",
-  "marketCount": 93,
-  "file": "liga-mx/2026-12-14_guadalajara-chivas-cruz-azul_96841624.json"
  }
 ]
