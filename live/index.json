@@ -176,7 +176,7 @@
   "name": "Sevilla FC - Racing Santander",
   "startTime": 1797685200000,
   "dateStr": "2026-12-19",
-  "marketCount": 115,
+  "marketCount": 116,
   "file": "la-liga/2026-12-19_sevilla-fc-racing-santander_93250917.json"
  },
  {
@@ -186,7 +186,7 @@
   "name": "Valencia CF - RCD Espanyol",
   "startTime": 1797693300000,
   "dateStr": "2026-12-19",
-  "marketCount": 115,
+  "marketCount": 116,
   "file": "la-liga/2026-12-19_valencia-cf-rcd-espanyol_93250923.json"
  },
  {
@@ -196,7 +196,7 @@
   "name": "CA Osasuna - Villarreal CF",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 115,
+  "marketCount": 116,
   "file": "la-liga/2026-12-19_ca-osasuna-villarreal-cf_93250834.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "AC Milan - Como 1907",
   "startTime": 1797699600000,
   "dateStr": "2026-12-19",
-  "marketCount": 94,
+  "marketCount": 113,
   "file": "serie-a-italy/2026-12-19_ac-milan-como-1907_96495814.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "AS Roma - Juventus FC",
   "startTime": 1797709500000,
   "dateStr": "2026-12-19",
-  "marketCount": 89,
+  "marketCount": 113,
   "file": "serie-a-italy/2026-12-19_as-roma-juventus-fc_96496139.json"
  },
  {
