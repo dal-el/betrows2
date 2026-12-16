@@ -50,6 +50,46 @@
   "file": "premier-league/2026-12-19_liverpool-fc-tottenham-hotspur_96660173.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96551635",
+  "name": "Nottingham Forest - Everton FC",
+  "startTime": 1797775200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 131,
+  "file": "premier-league/2026-12-20_nottingham-forest-everton-fc_96551635.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96551655",
+  "name": "Brighton & Hove Albion - Ipswich Town",
+  "startTime": 1797775200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 131,
+  "file": "premier-league/2026-12-20_brighton-hove-albion-ipswich-town_96551655.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96609591",
+  "name": "Sunderland - Crystal Palace FC",
+  "startTime": 1797775200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 131,
+  "file": "premier-league/2026-12-20_sunderland-crystal-palace-fc_96609591.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "96660174",
+  "name": "Arsenal FC - Manchester United",
+  "startTime": 1797784200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 131,
+  "file": "premier-league/2026-12-20_arsenal-fc-manchester-united_96660174.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "97007997",
@@ -210,6 +250,56 @@
   "file": "la-liga/2026-12-19_fc-barcelona-real-sociedad_93250919.json"
  },
  {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250920",
+  "name": "Rayo Vallecano - Malaga CF",
+  "startTime": 1797771600000,
+  "dateStr": "2026-12-20",
+  "marketCount": 116,
+  "file": "la-liga/2026-12-20_rayo-vallecano-malaga-cf_93250920.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250900",
+  "name": "RC Celta de Vigo - Atletico Madrid",
+  "startTime": 1797779700000,
+  "dateStr": "2026-12-20",
+  "marketCount": 116,
+  "file": "la-liga/2026-12-20_rc-celta-de-vigo-atletico-madrid_93250900.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250901",
+  "name": "Getafe CF - Levante UD",
+  "startTime": 1797787800000,
+  "dateStr": "2026-12-20",
+  "marketCount": 116,
+  "file": "la-liga/2026-12-20_getafe-cf-levante-ud_93250901.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250907",
+  "name": "Deportivo Alaves - Elche CF",
+  "startTime": 1797787800000,
+  "dateStr": "2026-12-20",
+  "marketCount": 116,
+  "file": "la-liga/2026-12-20_deportivo-alaves-elche-cf_93250907.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250620",
+  "name": "Deportivo de A Coruña - Real Madrid",
+  "startTime": 1797796800000,
+  "dateStr": "2026-12-20",
+  "marketCount": 115,
+  "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_93250620.json"
+ },
+ {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079477",
@@ -348,5 +438,45 @@
   "dateStr": "2026-12-19",
   "marketCount": 111,
   "file": "super-league-greece/2026-12-19_kifisia-atromitos-athinon_96809130.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809131",
+  "name": "Olympiacos Piraeus - Panaitolikos",
+  "startTime": 1797778800000,
+  "dateStr": "2026-12-20",
+  "marketCount": 110,
+  "file": "super-league-greece/2026-12-20_olympiacos-piraeus-panaitolikos_96809131.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809132",
+  "name": "Panathinaikos - Iraklis",
+  "startTime": 1797780600000,
+  "dateStr": "2026-12-20",
+  "marketCount": 110,
+  "file": "super-league-greece/2026-12-20_panathinaikos-iraklis_96809132.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809133",
+  "name": "OFI Crete - Kalamata",
+  "startTime": 1797784200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-20_ofi-crete-kalamata_96809133.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809123",
+  "name": "Aris Thessaloniki - AEK Athens",
+  "startTime": 1797787800000,
+  "dateStr": "2026-12-20",
+  "marketCount": 111,
+  "file": "super-league-greece/2026-12-20_aris-thessaloniki-aek-athens_96809123.json"
  }
 ]
