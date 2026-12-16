@@ -246,7 +246,7 @@
   "name": "AC Milan - Como",
   "startTime": 1797699600000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2026-12-19_ac-milan-como_15088157.json"
  },
  {
@@ -266,7 +266,7 @@
   "name": "Bayern Munich - Werder Bremen",
   "startTime": 1797622200000,
   "dateStr": "2026-12-18",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-18_bayern-munich-werder-bremen_15088128.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "Bayer Leverkusen - Eintracht Frankfurt",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-19_bayer-leverkusen-eintracht-frankfurt_15088130.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Augsburg - Paderborn",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-19_augsburg-paderborn_15088132.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "RB Leipzig - Borussia Dortmund",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "bundesliga/2026-12-19_rb-leipzig-borussia-dortmund_15088129.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Mainz 05 - FC Koln",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-19_mainz-05-fc-koln_15088133.json"
  },
  {
@@ -316,18 +316,8 @@
   "name": "Elversberg - Hamburger SV",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
-  "file": "bundesliga/2026-12-19_elversberg-hamburger-sv_15088136.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081342",
-  "name": "Atromitos - AEK",
-  "startTime": 1797440400000,
-  "dateStr": "2026-12-16",
   "marketCount": 23,
-  "file": "super-league-greece/2026-12-16_atromitos-aek_16081342.json"
+  "file": "bundesliga/2026-12-19_elversberg-hamburger-sv_15088136.json"
  },
  {
   "league": "super-league-greece",
