@@ -322,16 +322,6 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809125",
-  "name": "Atromitos Athinon - AEK Athens",
-  "startTime": 1797440400000,
-  "dateStr": "2026-12-16",
-  "marketCount": 111,
-  "file": "super-league-greece/2026-12-16_atromitos-athinon-aek-athens_96809125.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809126",
   "name": "Volos NFC - Levadiakos",
   "startTime": 1797692400000,
