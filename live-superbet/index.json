@@ -486,7 +486,7 @@
   "name": "Schalke - Borussia Mönchengladbach",
   "startTime": 1797791400000,
   "dateStr": "2026-12-20",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "bundesliga/2026-12-20_schalke-borussia-monchengladbach_15088135.json"
  },
  {
@@ -546,7 +546,7 @@
   "name": "OFI - Kalamata",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 22,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-20_ofi-kalamata_16081368.json"
  },
  {
@@ -556,7 +556,7 @@
   "name": "Aris - AEK",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 23,
+  "marketCount": 22,
   "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
  }
 ]
