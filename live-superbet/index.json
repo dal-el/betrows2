@@ -6,7 +6,7 @@
   "name": "Bournemouth - Coventry City",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "premier-league/2026-12-19_bournemouth-coventry-city_15088173.json"
  },
  {
@@ -16,7 +16,7 @@
   "name": "Brentford - Newcastle",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 14,
+  "marketCount": 23,
   "file": "premier-league/2026-12-19_brentford-newcastle_15088174.json"
  },
  {
@@ -26,7 +26,7 @@
   "name": "Leeds United - Fulham",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "premier-league/2026-12-19_leeds-united-fulham_15088177.json"
  },
  {
@@ -106,7 +106,7 @@
   "name": "Birmingham City - West Ham",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_birmingham-city-west-ham_15088147.json"
  },
  {
@@ -116,7 +116,7 @@
   "name": "Bristol City - Cardiff City",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_bristol-city-cardiff-city_15088148.json"
  },
  {
@@ -126,7 +126,7 @@
   "name": "Millwall - Charlton Athletic",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_millwall-charlton-athletic_15088149.json"
  },
  {
@@ -136,7 +136,7 @@
   "name": "Swansea City - Preston North End",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_swansea-city-preston-north-end_15088150.json"
  },
  {
@@ -146,7 +146,7 @@
   "name": "Watford - Bolton Wanderers",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_watford-bolton-wanderers_15088151.json"
  },
  {
@@ -156,7 +156,7 @@
   "name": "Burnley - Stoke City",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "championship/2026-12-19_burnley-stoke-city_15088184.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Osasuna - Villarreal",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-19_osasuna-villarreal_15103436.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Valencia - Espanyol",
   "startTime": 1797693300000,
   "dateStr": "2026-12-19",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-19_valencia-espanyol_15103439.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "Barcelona - Real Sociedad",
   "startTime": 1797710400000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-19_barcelona-real-sociedad_15103434.json"
  },
  {
