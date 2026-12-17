@@ -16,7 +16,7 @@
   "name": "Brentford - Newcastle",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 8,
+  "marketCount": 14,
   "file": "premier-league/2026-12-19_brentford-newcastle_15088174.json"
  },
  {
@@ -226,7 +226,7 @@
   "name": "Sevilla - Racing Santander",
   "startTime": 1797685200000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-19_sevilla-racing-santander_15103438.json"
  },
  {
@@ -236,7 +236,7 @@
   "name": "Valencia - Espanyol",
   "startTime": 1797693300000,
   "dateStr": "2026-12-19",
-  "marketCount": 6,
+  "marketCount": 15,
   "file": "la-liga/2026-12-19_valencia-espanyol_15103439.json"
  },
  {
@@ -496,7 +496,7 @@
   "name": "Volos - Levadiakos",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-19_volos-levadiakos_16081344.json"
  },
  {
@@ -506,7 +506,7 @@
   "name": "Asteras Tripolis - PAOK",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-19_asteras-tripolis-paok_16081364.json"
  },
  {
@@ -516,7 +516,7 @@
   "name": "Kifisia - Atromitos",
   "startTime": 1797703200000,
   "dateStr": "2026-12-19",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-19_kifisia-atromitos_16081365.json"
  },
  {
@@ -526,7 +526,7 @@
   "name": "Olympiacos - Panetolikos",
   "startTime": 1797778800000,
   "dateStr": "2026-12-20",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-20_olympiacos-panetolikos_16081366.json"
  },
  {
@@ -536,7 +536,7 @@
   "name": "Panathinaikos - Iraklis",
   "startTime": 1797780600000,
   "dateStr": "2026-12-20",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-20_panathinaikos-iraklis_16081367.json"
  },
  {
@@ -546,7 +546,7 @@
   "name": "OFI - Kalamata",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-20_ofi-kalamata_16081368.json"
  },
  {
@@ -556,7 +556,7 @@
   "name": "Aris - AEK",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 17,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
  }
 ]
