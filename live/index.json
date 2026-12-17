@@ -96,7 +96,7 @@
   "name": "West Bromwich Albion - Sheffield United",
   "startTime": 1797624000000,
   "dateStr": "2026-12-18",
-  "marketCount": 96,
+  "marketCount": 88,
   "file": "championship/2026-12-18_west-bromwich-albion-sheffield-united_97007997.json"
  },
  {
@@ -316,7 +316,7 @@
   "name": "US Lecce - Inter Milan",
   "startTime": 1797623100000,
   "dateStr": "2026-12-18",
-  "marketCount": 112,
+  "marketCount": 105,
   "file": "serie-a-italy/2026-12-18_us-lecce-inter-milan_95079447.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "FC Bayern Munchen - Werder Bremen",
   "startTime": 1797622200000,
   "dateStr": "2026-12-18",
-  "marketCount": 113,
+  "marketCount": 105,
   "file": "bundesliga/2026-12-18_fc-bayern-munchen-werder-bremen_95321664.json"
  },
  {
