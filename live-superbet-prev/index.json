@@ -286,7 +286,7 @@
   "name": "Alaves - Elche",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 15,
+  "marketCount": 18,
   "file": "la-liga/2026-12-20_alaves-elche_15103430.json"
  },
  {
@@ -296,7 +296,7 @@
   "name": "Deportivo de A Coruna - Real Madrid",
   "startTime": 1797796800000,
   "dateStr": "2026-12-20",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
  },
  {
@@ -306,7 +306,7 @@
   "name": "Getafe - Levante",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
  },
  {
@@ -516,7 +516,7 @@
   "name": "Volos - Levadiakos",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 21,
+  "marketCount": 23,
   "file": "super-league-greece/2026-12-19_volos-levadiakos_16081344.json"
  },
  {
