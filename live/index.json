@@ -92,16 +92,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "97007997",
-  "name": "West Bromwich Albion - Sheffield United",
-  "startTime": 1797624000000,
-  "dateStr": "2026-12-18",
-  "marketCount": 89,
-  "file": "championship/2026-12-18_west-bromwich-albion-sheffield-united_97007997.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "97108464",
   "name": "Millwall FC - Charlton",
   "startTime": 1797683400000,
@@ -276,7 +266,7 @@
   "name": "Getafe CF - Levante UD",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 109,
+  "marketCount": 108,
   "file": "la-liga/2026-12-20_getafe-cf-levante-ud_93250901.json"
  },
  {
@@ -286,7 +276,7 @@
   "name": "Deportivo Alaves - Elche CF",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 109,
+  "marketCount": 108,
   "file": "la-liga/2026-12-20_deportivo-alaves-elche-cf_93250907.json"
  },
  {
@@ -298,16 +288,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 108,
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_93250620.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079447",
-  "name": "US Lecce - Inter Milan",
-  "startTime": 1797623100000,
-  "dateStr": "2026-12-18",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-18_us-lecce-inter-milan_95079447.json"
  },
  {
   "league": "serie-a-italy",
@@ -338,16 +318,6 @@
   "dateStr": "2026-12-19",
   "marketCount": 106,
   "file": "serie-a-italy/2026-12-19_as-roma-juventus-fc_96496139.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95321664",
-  "name": "FC Bayern Munchen - Werder Bremen",
-  "startTime": 1797622200000,
-  "dateStr": "2026-12-18",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-18_fc-bayern-munchen-werder-bremen_95321664.json"
  },
  {
   "league": "bundesliga",
