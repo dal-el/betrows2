@@ -320,6 +320,56 @@
   "file": "serie-a-italy/2026-12-19_as-roma-juventus-fc_96496139.json"
  },
  {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496100",
+  "name": "AC Fiorentina - Bologna FC",
+  "startTime": 1797766200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "serie-a-italy/2026-12-20_ac-fiorentina-bologna-fc_96496100.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495793",
+  "name": "Torino FC - Cagliari Calcio",
+  "startTime": 1797775200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "serie-a-italy/2026-12-20_torino-fc-cagliari-calcio_96495793.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496041",
+  "name": "Venezia FC - AC Monza",
+  "startTime": 1797775200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "serie-a-italy/2026-12-20_venezia-fc-ac-monza_96496041.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495849",
+  "name": "Genoa CFC - Udinese Calcio",
+  "startTime": 1797786000000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "serie-a-italy/2026-12-20_genoa-cfc-udinese-calcio_96495849.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495813",
+  "name": "Atalanta - SSC Napoli",
+  "startTime": 1797795900000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
+ },
+ {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "95375333",
@@ -368,6 +418,36 @@
   "dateStr": "2026-12-19",
   "marketCount": 105,
   "file": "bundesliga/2026-12-19_rb-leipzig-borussia-dortmund_95375394.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "95882053",
+  "name": "SC Freiburg - VfB Stuttgart",
+  "startTime": 1797777000000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "bundesliga/2026-12-20_sc-freiburg-vfb-stuttgart_95882053.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "95424965",
+  "name": "1. FC Union Berlin - TSG 1899 Hoffenheim",
+  "startTime": 1797784200000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "bundesliga/2026-12-20_1-fc-union-berlin-tsg-1899-hoffenheim_95424965.json"
+ },
+ {
+  "league": "bundesliga",
+  "leagueName": "Bundesliga (Γερμανία)",
+  "eventId": "95424842",
+  "name": "FC Schalke 04 - Borussia Monchengladbach",
+  "startTime": 1797791400000,
+  "dateStr": "2026-12-20",
+  "marketCount": 105,
+  "file": "bundesliga/2026-12-20_fc-schalke-04-borussia-monchengladbach_95424842.json"
  },
  {
   "league": "super-league-greece",
