@@ -166,7 +166,7 @@
   "name": "Burnley FC - Stoke City",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 88,
+  "marketCount": 89,
   "file": "championship/2026-12-19_burnley-fc-stoke-city_97113252.json"
  },
  {
@@ -316,7 +316,7 @@
   "name": "US Lecce - Inter Milan",
   "startTime": 1797623100000,
   "dateStr": "2026-12-18",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-18_us-lecce-inter-milan_95079447.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "FC Bayern Munchen - Werder Bremen",
   "startTime": 1797622200000,
   "dateStr": "2026-12-18",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-18_fc-bayern-munchen-werder-bremen_95321664.json"
  },
  {
