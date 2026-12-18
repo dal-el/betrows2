@@ -6,7 +6,7 @@
   "name": "Brentford FC - Newcastle United",
   "startTime": 1797683400000,
   "dateStr": "2026-12-19",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-19_brentford-fc-newcastle-united_96551539.json"
  },
  {
@@ -46,7 +46,7 @@
   "name": "Liverpool FC - Tottenham Hotspur",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-19_liverpool-fc-tottenham-hotspur_96660173.json"
  },
  {
@@ -302,16 +302,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "95079477",
-  "name": "Frosinone - SS Lazio",
-  "startTime": 1797615000000,
-  "dateStr": "2026-12-18",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-18_frosinone-ss-lazio_95079477.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "95079447",
   "name": "US Lecce - Inter Milan",
   "startTime": 1797623100000,
@@ -346,7 +336,7 @@
   "name": "AS Roma - Juventus FC",
   "startTime": 1797709500000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 106,
   "file": "serie-a-italy/2026-12-19_as-roma-juventus-fc_96496139.json"
  },
  {
@@ -426,7 +416,7 @@
   "name": "Asteras Tripolis - PAOK",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 111,
+  "marketCount": 112,
   "file": "super-league-greece/2026-12-19_asteras-tripolis-paok_96809128.json"
  },
  {
