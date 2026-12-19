@@ -228,5 +228,15 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Super League (Ελλάδα)",
+  "eventId": "16266560",
+  "name": "Olympiacos - AEK",
+  "startTime": 1798048800000,
+  "dateStr": "2026-12-23",
+  "marketCount": 3,
+  "file": "super-league-greece/2026-12-23_olympiacos-aek_16266560.json"
  }
 ]
