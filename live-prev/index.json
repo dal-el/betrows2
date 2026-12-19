@@ -296,7 +296,7 @@
   "name": "US Sassuolo Calcio - Parma Calcio 1913",
   "startTime": 1797688800000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-19_us-sassuolo-calcio-parma-calcio-1913_96496126.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "FC Augsburg - SC Paderborn 07",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-19_fc-augsburg-sc-paderborn-07_95375333.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "FSV Mainz 05 - 1. FC Köln",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-19_fsv-mainz-05-1-fc-koln_95375501.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "Bayer 04 Leverkusen - Eintracht Frankfurt",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-19_bayer-04-leverkusen-eintracht-frankfurt_95375530.json"
  },
  {
@@ -406,7 +406,7 @@
   "name": "SV Elversberg - Hamburger SV",
   "startTime": 1797690600000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-19_sv-elversberg-hamburger-sv_95424791.json"
  },
  {
@@ -456,7 +456,7 @@
   "name": "Volos NFC - Levadiakos",
   "startTime": 1797692400000,
   "dateStr": "2026-12-19",
-  "marketCount": 111,
+  "marketCount": 112,
   "file": "super-league-greece/2026-12-19_volos-nfc-levadiakos_96809126.json"
  },
  {
