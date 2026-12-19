@@ -36,7 +36,7 @@
   "name": "Arsenal - Manchester United",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 20,
+  "marketCount": 23,
   "file": "premier-league/2026-12-20_arsenal-manchester-united_15088172.json"
  },
  {
@@ -82,12 +82,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103439",
-  "name": "Valencia - Espanyol",
-  "startTime": 1797693300000,
-  "dateStr": "2026-12-19",
+  "eventId": "15103437",
+  "name": "Rayo Vallecano - Malaga",
+  "startTime": 1797771600000,
+  "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "la-liga/2026-12-19_valencia-espanyol_15103439.json"
+  "file": "la-liga/2026-12-20_rayo-vallecano-malaga_15103437.json"
  },
  {
   "league": "la-liga",
@@ -112,12 +112,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103437",
-  "name": "Rayo Vallecano - Malaga",
-  "startTime": 1797771600000,
+  "eventId": "15103435",
+  "name": "Getafe - Levante",
+  "startTime": 1797787800000,
   "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "la-liga/2026-12-20_rayo-vallecano-malaga_15103437.json"
+  "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
  },
  {
   "league": "la-liga",
@@ -138,16 +138,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103435",
-  "name": "Getafe - Levante",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
  },
  {
   "league": "serie-a-italy",

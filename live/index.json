@@ -52,16 +52,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250923",
-  "name": "Valencia CF - RCD Espanyol",
-  "startTime": 1797693300000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-19_valencia-cf-rcd-espanyol_93250923.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "93250834",
   "name": "CA Osasuna - Villarreal CF",
   "startTime": 1797701400000,
@@ -146,7 +136,7 @@
   "name": "AS Roma - Juventus FC",
   "startTime": 1797709500000,
   "dateStr": "2026-12-19",
-  "marketCount": 106,
+  "marketCount": 109,
   "file": "serie-a-italy/2026-12-19_as-roma-juventus-fc_96496139.json"
  },
  {
