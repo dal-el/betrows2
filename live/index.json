@@ -2,21 +2,11 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96660173",
-  "name": "Liverpool FC - Tottenham Hotspur",
-  "startTime": 1797701400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-19_liverpool-fc-tottenham-hotspur_96660173.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96551635",
   "name": "Nottingham Forest - Everton FC",
   "startTime": 1797775200000,
   "dateStr": "2026-12-20",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-20_nottingham-forest-everton-fc_96551635.json"
  },
  {
@@ -46,18 +36,8 @@
   "name": "Arsenal FC - Manchester United",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-20_arsenal-fc-manchester-united_96660174.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250834",
-  "name": "CA Osasuna - Villarreal CF",
-  "startTime": 1797701400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-19_ca-osasuna-villarreal-cf_93250834.json"
  },
  {
   "league": "la-liga",
@@ -176,18 +156,8 @@
   "name": "Atalanta - SSC Napoli",
   "startTime": 1797795900000,
   "dateStr": "2026-12-20",
-  "marketCount": 105,
+  "marketCount": 106,
   "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95375394",
-  "name": "RB Leipzig - Borussia Dortmund",
-  "startTime": 1797701400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-19_rb-leipzig-borussia-dortmund_95375394.json"
  },
  {
   "league": "bundesliga",
@@ -218,26 +188,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 105,
   "file": "bundesliga/2026-12-20_fc-schalke-04-borussia-monchengladbach_95424842.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809128",
-  "name": "Asteras Tripolis - PAOK",
-  "startTime": 1797701400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 104,
-  "file": "super-league-greece/2026-12-19_asteras-tripolis-paok_96809128.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809130",
-  "name": "Kifisia - Atromitos Athinon",
-  "startTime": 1797703200000,
-  "dateStr": "2026-12-19",
-  "marketCount": 111,
-  "file": "super-league-greece/2026-12-19_kifisia-atromitos-athinon_96809130.json"
  },
  {
   "league": "super-league-greece",
@@ -276,7 +226,7 @@
   "name": "Aris Thessaloniki - AEK Athens",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 111,
+  "marketCount": 112,
   "file": "super-league-greece/2026-12-20_aris-thessaloniki-aek-athens_96809123.json"
  }
 ]

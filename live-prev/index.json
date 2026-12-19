@@ -122,16 +122,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96495814",
-  "name": "AC Milan - Como 1907",
-  "startTime": 1797699600000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-19_ac-milan-como-1907_96495814.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "96496139",
   "name": "AS Roma - Juventus FC",
   "startTime": 1797709500000,
@@ -236,7 +226,7 @@
   "name": "Asteras Tripolis - PAOK",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 112,
+  "marketCount": 104,
   "file": "super-league-greece/2026-12-19_asteras-tripolis-paok_96809128.json"
  },
  {
