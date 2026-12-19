@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96551539",
-  "name": "Brentford FC - Newcastle United",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-19_brentford-fc-newcastle-united_96551539.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96551538",
   "name": "AFC Bournemouth - Coventry City",
   "startTime": 1797692400000,
@@ -92,56 +82,6 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
-  "eventId": "97108464",
-  "name": "Millwall FC - Charlton",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 88,
-  "file": "championship/2026-12-19_millwall-fc-charlton_97108464.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97108539",
-  "name": "Birmingham - West Ham United",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 88,
-  "file": "championship/2026-12-19_birmingham-west-ham-united_97108539.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97108542",
-  "name": "Swansea City - Preston",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 88,
-  "file": "championship/2026-12-19_swansea-city-preston_97108542.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97108564",
-  "name": "Watford FC - Bolton",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 88,
-  "file": "championship/2026-12-19_watford-fc-bolton_97108564.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97108585",
-  "name": "Bristol City - Cardiff City",
-  "startTime": 1797683400000,
-  "dateStr": "2026-12-19",
-  "marketCount": 88,
-  "file": "championship/2026-12-19_bristol-city-cardiff-city_97108585.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
   "eventId": "97112679",
   "name": "Middlesbrough FC - Portsmouth FC",
   "startTime": 1797692400000,
@@ -198,16 +138,6 @@
   "dateStr": "2026-12-19",
   "marketCount": 88,
   "file": "championship/2026-12-19_derby-county-lincoln-city_97114469.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250917",
-  "name": "Sevilla FC - Racing Santander",
-  "startTime": 1797685200000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-19_sevilla-fc-racing-santander_93250917.json"
  },
  {
   "league": "la-liga",
@@ -306,7 +236,7 @@
   "name": "AC Milan - Como 1907",
   "startTime": 1797699600000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-19_ac-milan-como-1907_96495814.json"
  },
  {
