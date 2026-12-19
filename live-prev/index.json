@@ -222,16 +222,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96496126",
-  "name": "US Sassuolo Calcio - Parma Calcio 1913",
-  "startTime": 1797688800000,
-  "dateStr": "2026-12-19",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-19_us-sassuolo-calcio-parma-calcio-1913_96496126.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "96495814",
   "name": "AC Milan - Como 1907",
   "startTime": 1797699600000,
@@ -346,7 +336,7 @@
   "name": "RB Leipzig - Borussia Dortmund",
   "startTime": 1797701400000,
   "dateStr": "2026-12-19",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-19_rb-leipzig-borussia-dortmund_95375394.json"
  },
  {
