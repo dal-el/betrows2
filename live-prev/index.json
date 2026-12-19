@@ -100,6 +100,16 @@
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_93250620.json"
  },
  {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93250863",
+  "name": "Athletic Bilbao - Real Betis Balompie",
+  "startTime": 1797883200000,
+  "dateStr": "2026-12-21",
+  "marketCount": 108,
+  "file": "la-liga/2026-12-21_athletic-bilbao-real-betis-balompie_93250863.json"
+ },
+ {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "96496100",
@@ -218,5 +228,15 @@
   "dateStr": "2026-12-20",
   "marketCount": 112,
   "file": "super-league-greece/2026-12-20_aris-thessaloniki-aek-athens_96809123.json"
+ },
+ {
+  "league": "super-league-greece",
+  "leagueName": "Stoiximan Super League (Ελλάδα)",
+  "eventId": "96809367",
+  "name": "Olympiacos Piraeus - AEK Athens",
+  "startTime": 1798048800000,
+  "dateStr": "2026-12-23",
+  "marketCount": 64,
+  "file": "super-league-greece/2026-12-23_olympiacos-piraeus-aek-athens_96809367.json"
  }
 ]
