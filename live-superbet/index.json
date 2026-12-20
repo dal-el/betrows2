@@ -72,12 +72,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103437",
-  "name": "Rayo Vallecano - Malaga",
-  "startTime": 1797771600000,
+  "eventId": "15103435",
+  "name": "Getafe - Levante",
+  "startTime": 1797787800000,
   "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "la-liga/2026-12-20_rayo-vallecano-malaga_15103437.json"
+  "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
  },
  {
   "league": "la-liga",
@@ -86,7 +86,7 @@
   "name": "Athletic Bilbao - Betis",
   "startTime": 1797883200000,
   "dateStr": "2026-12-21",
-  "marketCount": 18,
+  "marketCount": 23,
   "file": "la-liga/2026-12-21_athletic-bilbao-betis_15103431.json"
  },
  {
@@ -98,16 +98,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103435",
-  "name": "Getafe - Levante",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
  },
  {
   "league": "serie-a-italy",

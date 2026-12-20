@@ -52,21 +52,11 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250920",
-  "name": "Rayo Vallecano - Malaga CF",
-  "startTime": 1797771600000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-20_rayo-vallecano-malaga-cf_93250920.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "93250900",
   "name": "RC Celta de Vigo - Atletico Madrid",
   "startTime": 1797779700000,
   "dateStr": "2026-12-20",
-  "marketCount": 108,
+  "marketCount": 109,
   "file": "la-liga/2026-12-20_rc-celta-de-vigo-atletico-madrid_93250900.json"
  },
  {
@@ -136,7 +126,7 @@
   "name": "Genoa CFC - Udinese Calcio",
   "startTime": 1797786000000,
   "dateStr": "2026-12-20",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "serie-a-italy/2026-12-20_genoa-cfc-udinese-calcio_96495849.json"
  },
  {
@@ -166,7 +156,7 @@
   "name": "1. FC Union Berlin - TSG 1899 Hoffenheim",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-20_1-fc-union-berlin-tsg-1899-hoffenheim_95424965.json"
  },
  {
