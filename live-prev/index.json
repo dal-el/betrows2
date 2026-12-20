@@ -2,36 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96551635",
-  "name": "Nottingham Forest - Everton FC",
-  "startTime": 1797775200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-20_nottingham-forest-everton-fc_96551635.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96551655",
-  "name": "Brighton & Hove Albion - Ipswich Town",
-  "startTime": 1797775200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-20_brighton-hove-albion-ipswich-town_96551655.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609591",
-  "name": "Sunderland - Crystal Palace FC",
-  "startTime": 1797775200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-20_sunderland-crystal-palace-fc_96609591.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96660174",
   "name": "Arsenal FC - Manchester United",
   "startTime": 1797784200000,
@@ -56,7 +26,7 @@
   "name": "RC Celta de Vigo - Atletico Madrid",
   "startTime": 1797779700000,
   "dateStr": "2026-12-20",
-  "marketCount": 109,
+  "marketCount": 108,
   "file": "la-liga/2026-12-20_rc-celta-de-vigo-atletico-madrid_93250900.json"
  },
  {
@@ -98,26 +68,6 @@
   "dateStr": "2026-12-21",
   "marketCount": 108,
   "file": "la-liga/2026-12-21_athletic-bilbao-real-betis-balompie_93250863.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96495793",
-  "name": "Torino FC - Cagliari Calcio",
-  "startTime": 1797775200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-20_torino-fc-cagliari-calcio_96495793.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96496041",
-  "name": "Venezia FC - AC Monza",
-  "startTime": 1797775200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-20_venezia-fc-ac-monza_96496041.json"
  },
  {
   "league": "serie-a-italy",
@@ -166,7 +116,7 @@
   "name": "FC Schalke 04 - Borussia Monchengladbach",
   "startTime": 1797791400000,
   "dateStr": "2026-12-20",
-  "marketCount": 105,
+  "marketCount": 108,
   "file": "bundesliga/2026-12-20_fc-schalke-04-borussia-monchengladbach_95424842.json"
  },
  {
