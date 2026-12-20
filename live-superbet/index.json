@@ -40,16 +40,6 @@
   "file": "serie-a-italy/2026-12-20_atalanta-napoli_15088152.json"
  },
  {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "15088135",
-  "name": "Schalke - Borussia Mönchengladbach",
-  "startTime": 1797791400000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-20_schalke-borussia-monchengladbach_15088135.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
   "eventId": "16266560",
