@@ -40,16 +40,6 @@
   "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
  },
  {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95424842",
-  "name": "FC Schalke 04 - Borussia Monchengladbach",
-  "startTime": 1797791400000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-20_fc-schalke-04-borussia-monchengladbach_95424842.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809367",

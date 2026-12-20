@@ -20,26 +20,6 @@
   "file": "la-liga/2026-12-21_athletic-bilbao-betis_15103431.json"
  },
  {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103433",
-  "name": "Deportivo de A Coruna - Real Madrid",
-  "startTime": 1797796800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15088152",
-  "name": "Atalanta - Napoli",
-  "startTime": 1797795900000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-20_atalanta-napoli_15088152.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
   "eventId": "16266560",
