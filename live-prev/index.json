@@ -92,16 +92,6 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95882053",
-  "name": "SC Freiburg - VfB Stuttgart",
-  "startTime": 1797777000000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-20_sc-freiburg-vfb-stuttgart_95882053.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "95424965",
   "name": "1. FC Union Berlin - TSG 1899 Hoffenheim",
   "startTime": 1797784200000,
@@ -122,21 +112,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809131",
-  "name": "Olympiacos Piraeus - Panaitolikos",
-  "startTime": 1797778800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 110,
-  "file": "super-league-greece/2026-12-20_olympiacos-piraeus-panaitolikos_96809131.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809132",
   "name": "Panathinaikos - Iraklis",
   "startTime": 1797780600000,
   "dateStr": "2026-12-20",
-  "marketCount": 110,
+  "marketCount": 103,
   "file": "super-league-greece/2026-12-20_panathinaikos-iraklis_96809132.json"
  },
  {

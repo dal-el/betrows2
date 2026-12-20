@@ -92,16 +92,6 @@
  {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "15088131",
-  "name": "Freiburg - VfB Stuttgart",
-  "startTime": 1797777000000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-20_freiburg-vfb-stuttgart_15088131.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "15088134",
   "name": "Union Berlin - TSG Hoffenheim",
   "startTime": 1797784200000,
@@ -122,12 +112,12 @@
  {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081366",
-  "name": "Olympiacos - Panetolikos",
-  "startTime": 1797778800000,
+  "eventId": "16081303",
+  "name": "Aris - AEK",
+  "startTime": 1797787800000,
   "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "super-league-greece/2026-12-20_olympiacos-panetolikos_16081366.json"
+  "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
  },
  {
   "league": "super-league-greece",
@@ -148,16 +138,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-20_ofi-kalamata_16081368.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081303",
-  "name": "Aris - AEK",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
  },
  {
   "league": "super-league-greece",

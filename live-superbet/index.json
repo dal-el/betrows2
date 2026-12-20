@@ -32,12 +32,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103432",
-  "name": "Celta Vigo - Atletico Madrid",
-  "startTime": 1797779700000,
+  "eventId": "15103433",
+  "name": "Deportivo de A Coruna - Real Madrid",
+  "startTime": 1797796800000,
   "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "la-liga/2026-12-20_celta-vigo-atletico-madrid_15103432.json"
+  "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
  },
  {
   "league": "la-liga",
@@ -58,16 +58,6 @@
   "dateStr": "2026-12-21",
   "marketCount": 23,
   "file": "la-liga/2026-12-21_athletic-bilbao-betis_15103431.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103433",
-  "name": "Deportivo de A Coruna - Real Madrid",
-  "startTime": 1797796800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
  },
  {
   "league": "serie-a-italy",
@@ -118,16 +108,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081367",
-  "name": "Panathinaikos - Iraklis",
-  "startTime": 1797780600000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-20_panathinaikos-iraklis_16081367.json"
  },
  {
   "league": "super-league-greece",

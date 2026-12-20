@@ -22,16 +22,6 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250900",
-  "name": "RC Celta de Vigo - Atletico Madrid",
-  "startTime": 1797779700000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-20_rc-celta-de-vigo-atletico-madrid_93250900.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "93250901",
   "name": "Getafe CF - Levante UD",
   "startTime": 1797787800000,
@@ -86,7 +76,7 @@
   "name": "Atalanta - SSC Napoli",
   "startTime": 1797795900000,
   "dateStr": "2026-12-20",
-  "marketCount": 106,
+  "marketCount": 109,
   "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
  },
  {
@@ -112,21 +102,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809132",
-  "name": "Panathinaikos - Iraklis",
-  "startTime": 1797780600000,
-  "dateStr": "2026-12-20",
-  "marketCount": 103,
-  "file": "super-league-greece/2026-12-20_panathinaikos-iraklis_96809132.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809133",
   "name": "OFI Crete - Kalamata",
   "startTime": 1797784200000,
   "dateStr": "2026-12-20",
-  "marketCount": 111,
+  "marketCount": 103,
   "file": "super-league-greece/2026-12-20_ofi-crete-kalamata_96809133.json"
  },
  {
