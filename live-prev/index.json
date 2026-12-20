@@ -12,32 +12,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250620",
-  "name": "Deportivo de A Coruña - Real Madrid",
-  "startTime": 1797796800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_93250620.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
   "eventId": "93250863",
   "name": "Athletic Bilbao - Real Betis Balompie",
   "startTime": 1797883200000,
   "dateStr": "2026-12-21",
   "marketCount": 108,
   "file": "la-liga/2026-12-21_athletic-bilbao-real-betis-balompie_93250863.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96495813",
-  "name": "Atalanta - SSC Napoli",
-  "startTime": 1797795900000,
-  "dateStr": "2026-12-20",
-  "marketCount": 109,
-  "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
  },
  {
   "league": "super-league-greece",
