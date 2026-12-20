@@ -112,16 +112,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96496100",
-  "name": "AC Fiorentina - Bologna FC",
-  "startTime": 1797766200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-20_ac-fiorentina-bologna-fc_96496100.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "96495793",
   "name": "Torino FC - Cagliari Calcio",
   "startTime": 1797775200000,

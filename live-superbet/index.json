@@ -112,12 +112,12 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15088153",
-  "name": "Fiorentina - Bologna",
-  "startTime": 1797766200000,
+  "eventId": "15088155",
+  "name": "Genoa - Udinese",
+  "startTime": 1797786000000,
   "dateStr": "2026-12-20",
   "marketCount": 23,
-  "file": "serie-a-italy/2026-12-20_fiorentina-bologna_15088153.json"
+  "file": "serie-a-italy/2026-12-20_genoa-udinese_15088155.json"
  },
  {
   "league": "serie-a-italy",
@@ -148,16 +148,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "serie-a-italy/2026-12-20_atalanta-napoli_15088152.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15088155",
-  "name": "Genoa - Udinese",
-  "startTime": 1797786000000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-20_genoa-udinese_15088155.json"
  },
  {
   "league": "bundesliga",
