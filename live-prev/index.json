@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96660174",
-  "name": "Arsenal FC - Manchester United",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-20_arsenal-fc-manchester-united_96660174.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96807901",
   "name": "Chelsea FC - Aston Villa",
   "startTime": 1797883200000,
@@ -62,32 +52,12 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96495849",
-  "name": "Genoa CFC - Udinese Calcio",
-  "startTime": 1797786000000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "serie-a-italy/2026-12-20_genoa-cfc-udinese-calcio_96495849.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "96495813",
   "name": "Atalanta - SSC Napoli",
   "startTime": 1797795900000,
   "dateStr": "2026-12-20",
   "marketCount": 109,
   "file": "serie-a-italy/2026-12-20_atalanta-ssc-napoli_96495813.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "95424965",
-  "name": "1. FC Union Berlin - TSG 1899 Hoffenheim",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 108,
-  "file": "bundesliga/2026-12-20_1-fc-union-berlin-tsg-1899-hoffenheim_95424965.json"
  },
  {
   "league": "bundesliga",
@@ -102,21 +72,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
-  "eventId": "96809133",
-  "name": "OFI Crete - Kalamata",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 103,
-  "file": "super-league-greece/2026-12-20_ofi-crete-kalamata_96809133.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809123",
   "name": "Aris Thessaloniki - AEK Athens",
   "startTime": 1797787800000,
   "dateStr": "2026-12-20",
-  "marketCount": 112,
+  "marketCount": 104,
   "file": "super-league-greece/2026-12-20_aris-thessaloniki-aek-athens_96809123.json"
  },
  {

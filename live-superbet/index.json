@@ -12,12 +12,12 @@
  {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103430",
-  "name": "Alaves - Elche",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
+  "eventId": "15103431",
+  "name": "Athletic Bilbao - Betis",
+  "startTime": 1797883200000,
+  "dateStr": "2026-12-21",
   "marketCount": 23,
-  "file": "la-liga/2026-12-20_alaves-elche_15103430.json"
+  "file": "la-liga/2026-12-21_athletic-bilbao-betis_15103431.json"
  },
  {
   "league": "la-liga",
@@ -28,26 +28,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "la-liga/2026-12-20_deportivo-de-a-coruna-real-madrid_15103433.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103435",
-  "name": "Getafe - Levante",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-20_getafe-levante_15103435.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "15103431",
-  "name": "Athletic Bilbao - Betis",
-  "startTime": 1797883200000,
-  "dateStr": "2026-12-21",
-  "marketCount": 23,
-  "file": "la-liga/2026-12-21_athletic-bilbao-betis_15103431.json"
  },
  {
   "league": "serie-a-italy",
@@ -72,21 +52,11 @@
  {
   "league": "super-league-greece",
   "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081303",
-  "name": "Aris - AEK",
-  "startTime": 1797787800000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
   "eventId": "16266560",
   "name": "Olympiacos - AEK",
   "startTime": 1798048800000,
   "dateStr": "2026-12-23",
-  "marketCount": 3,
+  "marketCount": 6,
   "file": "super-league-greece/2026-12-23_olympiacos-aek_16266560.json"
  }
 ]

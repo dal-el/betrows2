@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15088172",
-  "name": "Arsenal - Manchester United",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-20_arsenal-manchester-united_15088172.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "15088176",
   "name": "Chelsea - Aston Villa",
   "startTime": 1797883200000,
@@ -70,26 +60,6 @@
   "file": "serie-a-italy/2026-12-20_atalanta-napoli_15088152.json"
  },
  {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15088155",
-  "name": "Genoa - Udinese",
-  "startTime": 1797786000000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "serie-a-italy/2026-12-20_genoa-udinese_15088155.json"
- },
- {
-  "league": "bundesliga",
-  "leagueName": "Bundesliga (Γερμανία)",
-  "eventId": "15088134",
-  "name": "Union Berlin - TSG Hoffenheim",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "bundesliga/2026-12-20_union-berlin-tsg-hoffenheim_15088134.json"
- },
- {
   "league": "bundesliga",
   "leagueName": "Bundesliga (Γερμανία)",
   "eventId": "15088135",
@@ -108,16 +78,6 @@
   "dateStr": "2026-12-20",
   "marketCount": 23,
   "file": "super-league-greece/2026-12-20_aris-aek_16081303.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16081368",
-  "name": "OFI - Kalamata",
-  "startTime": 1797784200000,
-  "dateStr": "2026-12-20",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-20_ofi-kalamata_16081368.json"
  },
  {
   "league": "super-league-greece",
