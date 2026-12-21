@@ -1,25 +1,5 @@
 [
  {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96807901",
-  "name": "Chelsea FC - Aston Villa",
-  "startTime": 1797883200000,
-  "dateStr": "2026-12-21",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-21_chelsea-fc-aston-villa_96807901.json"
- },
- {
-  "league": "la-liga",
-  "leagueName": "LaLiga (Ισπανία)",
-  "eventId": "93250863",
-  "name": "Athletic Bilbao - Real Betis Balompie",
-  "startTime": 1797883200000,
-  "dateStr": "2026-12-21",
-  "marketCount": 109,
-  "file": "la-liga/2026-12-21_athletic-bilbao-real-betis-balompie_93250863.json"
- },
- {
   "league": "super-league-greece",
   "leagueName": "Stoiximan Super League (Ελλάδα)",
   "eventId": "96809367",
