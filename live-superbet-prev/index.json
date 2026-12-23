@@ -188,15 +188,5 @@
   "dateStr": "2026-12-26",
   "marketCount": 23,
   "file": "championship/2026-12-26_wolves-swansea-city_15196741.json"
- },
- {
-  "league": "super-league-greece",
-  "leagueName": "Super League (Ελλάδα)",
-  "eventId": "16266560",
-  "name": "Olympiacos - AEK",
-  "startTime": 1798048800000,
-  "dateStr": "2026-12-23",
-  "marketCount": 23,
-  "file": "super-league-greece/2026-12-23_olympiacos-aek_16266560.json"
  }
 ]
