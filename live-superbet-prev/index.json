@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15196715",
-  "name": "Aston Villa - Leeds United",
-  "startTime": 1798288200000,
-  "dateStr": "2026-12-26",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-26_aston-villa-leeds-united_15196715.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "15196721",
   "name": "Everton - Sunderland",
   "startTime": 1798297200000,
@@ -128,26 +118,6 @@
   "dateStr": "2026-12-29",
   "marketCount": 3,
   "file": "premier-league/2026-12-29_everton-manchester-city_15244708.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "15196716",
-  "name": "Bolton Wanderers - Burnley",
-  "startTime": 1798288200000,
-  "dateStr": "2026-12-26",
-  "marketCount": 23,
-  "file": "championship/2026-12-26_bolton-wanderers-burnley_15196716.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "15196717",
-  "name": "Sheffield United - Middlesbrough",
-  "startTime": 1798288200000,
-  "dateStr": "2026-12-26",
-  "marketCount": 23,
-  "file": "championship/2026-12-26_sheffield-united-middlesbrough_15196717.json"
  },
  {
   "league": "championship",
