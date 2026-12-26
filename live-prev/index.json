@@ -52,6 +52,16 @@
  {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
+  "eventId": "97603462",
+  "name": "Wrexham FC - Blackburn Rovers",
+  "startTime": 1798567200000,
+  "dateStr": "2026-12-29",
+  "marketCount": 42,
+  "file": "championship/2026-12-29_wrexham-fc-blackburn-rovers_97603462.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
   "eventId": "97603346",
   "name": "Derby County - Sheffield United",
   "startTime": 1798573500000,
@@ -126,7 +136,7 @@
   "name": "West Bromwich Albion - Preston",
   "startTime": 1798573500000,
   "dateStr": "2026-12-29",
-  "marketCount": 42,
+  "marketCount": 41,
   "file": "championship/2026-12-29_west-bromwich-albion-preston_97603385.json"
  },
  {
@@ -136,7 +146,7 @@
   "name": "Middlesbrough FC - Bolton",
   "startTime": 1798573500000,
   "dateStr": "2026-12-29",
-  "marketCount": 41,
+  "marketCount": 42,
   "file": "championship/2026-12-29_middlesbrough-fc-bolton_97603505.json"
  },
  {
