@@ -248,5 +248,125 @@
   "dateStr": "2026-12-26",
   "marketCount": 23,
   "file": "championship/2026-12-26_wolves-swansea-city_15196741.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244694",
+  "name": "Wrexham - Blackburn Rovers",
+  "startTime": 1798567200000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_wrexham-blackburn-rovers_15244694.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244697",
+  "name": "Bristol City - Stoke City",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_bristol-city-stoke-city_15244697.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244698",
+  "name": "Burnley - Lincoln City",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_burnley-lincoln-city_15244698.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244699",
+  "name": "Derby County - Sheffield United",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_derby-county-sheffield-united_15244699.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244700",
+  "name": "Middlesbrough - Bolton Wanderers",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_middlesbrough-bolton-wanderers_15244700.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244701",
+  "name": "Millwall - Portsmouth",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_millwall-portsmouth_15244701.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244702",
+  "name": "Norwich City - Charlton Athletic",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_norwich-city-charlton-athletic_15244702.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244704",
+  "name": "Swansea City - Queens Park Rangers",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_swansea-city-queens-park-rangers_15244704.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244705",
+  "name": "Watford - Wolves",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_watford-wolves_15244705.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244706",
+  "name": "West Bromwich Albion - Preston North End",
+  "startTime": 1798573500000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_west-bromwich-albion-preston-north-end_15244706.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244707",
+  "name": "Birmingham City - Cardiff City",
+  "startTime": 1798574400000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_birmingham-city-cardiff-city_15244707.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15244709",
+  "name": "Southampton - West Ham",
+  "startTime": 1798575300000,
+  "dateStr": "2026-12-29",
+  "marketCount": 3,
+  "file": "championship/2026-12-29_southampton-west-ham_15244709.json"
  }
 ]
