@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15212949",
-  "name": "Crystal Palace - Arsenal",
-  "startTime": 1798398000000,
-  "dateStr": "2026-12-27",
-  "marketCount": 23,
-  "file": "premier-league/2026-12-27_crystal-palace-arsenal_15212949.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "15244695",
   "name": "Hull City - Leeds United",
   "startTime": 1798572600000,
