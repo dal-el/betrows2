@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609519",
-  "name": "Manchester United - Nottingham Forest",
-  "startTime": 1798389000000,
-  "dateStr": "2026-12-27",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-27_manchester-united-nottingham-forest_96609519.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96609520",
   "name": "Crystal Palace FC - Arsenal FC",
   "startTime": 1798398000000,
