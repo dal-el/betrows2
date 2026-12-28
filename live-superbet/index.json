@@ -100,6 +100,16 @@
   "file": "premier-league/2026-12-30_ipswich-chelsea_15262383.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "15293838",
+  "name": "Leeds United - Everton",
+  "startTime": 1798833600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 3,
+  "file": "premier-league/2027-01-01_leeds-united-everton_15293838.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "15244694",
@@ -218,5 +228,125 @@
   "dateStr": "2026-12-29",
   "marketCount": 23,
   "file": "championship/2026-12-29_southampton-west-ham_15244709.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293826",
+  "name": "Millwall - Wolves",
+  "startTime": 1798806600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_millwall-wolves_15293826.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293827",
+  "name": "Birmingham City - Portsmouth",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_birmingham-city-portsmouth_15293827.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293828",
+  "name": "Bristol City - West Ham",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_bristol-city-west-ham_15293828.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293829",
+  "name": "Derby County - Blackburn Rovers",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_derby-county-blackburn-rovers_15293829.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293830",
+  "name": "Middlesbrough - Preston North End",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_middlesbrough-preston-north-end_15293830.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293831",
+  "name": "Norwich City - Lincoln City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_norwich-city-lincoln-city_15293831.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293832",
+  "name": "Southampton - Cardiff City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_southampton-cardiff-city_15293832.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293833",
+  "name": "Swansea City - Charlton Athletic",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_swansea-city-charlton-athletic_15293833.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293834",
+  "name": "Watford - Queens Park Rangers",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_watford-queens-park-rangers_15293834.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293835",
+  "name": "West Bromwich Albion - Stoke City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_west-bromwich-albion-stoke-city_15293835.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293836",
+  "name": "Wrexham - Bolton Wanderers",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_wrexham-bolton-wanderers_15293836.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "15293837",
+  "name": "Burnley - Sheffield United",
+  "startTime": 1798824600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 6,
+  "file": "championship/2027-01-01_burnley-sheffield-united_15293837.json"
  }
 ]
