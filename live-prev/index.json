@@ -86,7 +86,7 @@
   "name": "Aston Villa - Liverpool FC",
   "startTime": 1798661700000,
   "dateStr": "2026-12-30",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-30_aston-villa-liverpool-fc_96609592.json"
  },
  {
@@ -218,5 +218,125 @@
   "dateStr": "2026-12-29",
   "marketCount": 88,
   "file": "championship/2026-12-29_southampton-fc-west-ham-united_97603342.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97760262",
+  "name": "Millwall FC - Wolverhampton Wanderers",
+  "startTime": 1798806600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_millwall-fc-wolverhampton-wanderers_97760262.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765277",
+  "name": "West Bromwich Albion - Stoke City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 73,
+  "file": "championship/2027-01-01_west-bromwich-albion-stoke-city_97765277.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765452",
+  "name": "Norwich City - Lincoln City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_norwich-city-lincoln-city_97765452.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765482",
+  "name": "Bristol City - West Ham United",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_bristol-city-west-ham-united_97765482.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765546",
+  "name": "Swansea City - Charlton",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_swansea-city-charlton_97765546.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765577",
+  "name": "Birmingham - Portsmouth FC",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 73,
+  "file": "championship/2027-01-01_birmingham-portsmouth-fc_97765577.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765580",
+  "name": "Derby County - Blackburn Rovers",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_derby-county-blackburn-rovers_97765580.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765593",
+  "name": "Watford FC - Queens Park Rangers",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_watford-fc-queens-park-rangers_97765593.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765599",
+  "name": "Wrexham FC - Bolton",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 73,
+  "file": "championship/2027-01-01_wrexham-fc-bolton_97765599.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765809",
+  "name": "Middlesbrough FC - Preston",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 72,
+  "file": "championship/2027-01-01_middlesbrough-fc-preston_97765809.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97765932",
+  "name": "Southampton FC - Cardiff City",
+  "startTime": 1798815600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_southampton-fc-cardiff-city_97765932.json"
+ },
+ {
+  "league": "championship",
+  "leagueName": "Championship (Αγγλία)",
+  "eventId": "97770818",
+  "name": "Burnley FC - Sheffield United",
+  "startTime": 1798824600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 74,
+  "file": "championship/2027-01-01_burnley-fc-sheffield-united_97770818.json"
  }
 ]
