@@ -366,7 +366,7 @@
   "name": "Brest - Marseille",
   "startTime": 1798905600000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2027-01-02_brest-marseille_15308944.json"
  },
  {
@@ -396,7 +396,7 @@
   "name": "Toulouse - Angers",
   "startTime": 1798920000000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 7,
   "file": "ligue-1/2027-01-02_toulouse-angers_15308950.json"
  },
  {
