@@ -80,6 +80,26 @@
   "file": "premier-league/2027-01-02_bournemouth-aston-villa_15308942.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "15324347",
+  "name": "Chelsea - Newcastle",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "premier-league/2027-01-03_chelsea-newcastle_15324347.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "15324348",
+  "name": "Manchester City - Tottenham",
+  "startTime": 1798993800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "premier-league/2027-01-03_manchester-city-tottenham_15324348.json"
+ },
+ {
   "league": "championship",
   "leagueName": "Championship (Αγγλία)",
   "eventId": "15293826",
@@ -240,6 +260,56 @@
   "file": "la-liga/2027-01-02_espanyol-barcelona_15324363.json"
  },
  {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15324368",
+  "name": "Real Madrid - Getafe",
+  "startTime": 1798989300000,
+  "dateStr": "2027-01-03",
+  "marketCount": 6,
+  "file": "la-liga/2027-01-03_real-madrid-getafe_15324368.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15324370",
+  "name": "Villarreal - Sevilla",
+  "startTime": 1798981200000,
+  "dateStr": "2027-01-03",
+  "marketCount": 6,
+  "file": "la-liga/2027-01-03_villarreal-sevilla_15324370.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15324362",
+  "name": "Celta Vigo - Deportivo de A Coruna",
+  "startTime": 1799006400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 6,
+  "file": "la-liga/2027-01-03_celta-vigo-deportivo-de-a-coruna_15324362.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15324365",
+  "name": "Malaga - Elche",
+  "startTime": 1798997400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 6,
+  "file": "la-liga/2027-01-03_malaga-elche_15324365.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "15324366",
+  "name": "Racing Santander - Athletic Bilbao",
+  "startTime": 1798997400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 6,
+  "file": "la-liga/2027-01-03_racing-santander-athletic-bilbao_15324366.json"
+ },
+ {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "15308923",
@@ -290,6 +360,56 @@
   "file": "serie-a-italy/2027-01-02_monza-ac-milan_15308943.json"
  },
  {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15324344",
+  "name": "Inter Milan - Sassuolo",
+  "startTime": 1798975800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 23,
+  "file": "serie-a-italy/2027-01-03_inter-milan-sassuolo_15324344.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15324345",
+  "name": "Como - Lecce",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 23,
+  "file": "serie-a-italy/2027-01-03_como-lecce_15324345.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15324346",
+  "name": "Udinese - Atalanta",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 23,
+  "file": "serie-a-italy/2027-01-03_udinese-atalanta_15324346.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15324349",
+  "name": "Parma - Napoli",
+  "startTime": 1798995600000,
+  "dateStr": "2027-01-03",
+  "marketCount": 23,
+  "file": "serie-a-italy/2027-01-03_parma-napoli_15324349.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "15324371",
+  "name": "Bologna - Juventus",
+  "startTime": 1799005500000,
+  "dateStr": "2027-01-03",
+  "marketCount": 23,
+  "file": "serie-a-italy/2027-01-03_bologna-juventus_15324371.json"
+ },
+ {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "15308944",
@@ -322,6 +442,16 @@
  {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "15308945",
+  "name": "Le Mans - Lyon",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "ligue-1/2027-01-03_le-mans-lyon_15308945.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "15308950",
   "name": "Toulouse - Angers",
   "startTime": 1798920000000,
@@ -338,5 +468,35 @@
   "dateStr": "2027-01-02",
   "marketCount": 20,
   "file": "ligue-1/2027-01-02_troyes-rennes_15308951.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "15308946",
+  "name": "Lille - Strasbourg",
+  "startTime": 1798992900000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "ligue-1/2027-01-03_lille-strasbourg_15308946.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "15308949",
+  "name": "Paris FC - Le Havre",
+  "startTime": 1798992900000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "ligue-1/2027-01-03_paris-fc-le-havre_15308949.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "15324372",
+  "name": "Lens - Paris Saint-Germain",
+  "startTime": 1799005500000,
+  "dateStr": "2027-01-03",
+  "marketCount": 8,
+  "file": "ligue-1/2027-01-03_lens-paris-saint-germain_15324372.json"
  }
 ]
