@@ -2,56 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609616",
-  "name": "Fulham - Arsenal FC",
-  "startTime": 1798659000000,
-  "dateStr": "2026-12-30",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-30_fulham-arsenal-fc_96609616.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609618",
-  "name": "Manchester United - Sunderland",
-  "startTime": 1798659000000,
-  "dateStr": "2026-12-30",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-30_manchester-united-sunderland_96609618.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609654",
-  "name": "Crystal Palace FC - AFC Bournemouth",
-  "startTime": 1798659000000,
-  "dateStr": "2026-12-30",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-30_crystal-palace-fc-afc-bournemouth_96609654.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "97052239",
-  "name": "Newcastle United - Nottingham Forest",
-  "startTime": 1798659000000,
-  "dateStr": "2026-12-30",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-30_newcastle-united-nottingham-forest_97052239.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "97299657",
-  "name": "Coventry City - Brentford FC",
-  "startTime": 1798659000000,
-  "dateStr": "2026-12-30",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-30_coventry-city-brentford-fc_97299657.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96609592",
   "name": "Aston Villa - Liverpool FC",
   "startTime": 1798661700000,
