@@ -86,7 +86,7 @@
   "name": "Brighton - Manchester United",
   "startTime": 1798893000000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "premier-league/2027-01-02_brighton-manchester-united_15308924.json"
  },
  {
@@ -286,7 +286,7 @@
   "name": "Rayo Vallecano - Atletico Madrid",
   "startTime": 1798894800000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2027-01-02_rayo-vallecano-atletico-madrid_15324367.json"
  },
  {
@@ -376,7 +376,7 @@
   "name": "Lorient - Auxerre",
   "startTime": 1798920000000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2027-01-02_lorient-auxerre_15308947.json"
  },
  {
@@ -386,7 +386,7 @@
   "name": "Monaco - Nice",
   "startTime": 1798920000000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2027-01-02_monaco-nice_15308948.json"
  },
  {
@@ -406,7 +406,7 @@
   "name": "Troyes - Rennes",
   "startTime": 1798920000000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 8,
   "file": "ligue-1/2027-01-02_troyes-rennes_15308951.json"
  }
 ]
