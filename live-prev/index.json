@@ -2,36 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609522",
-  "name": "Hull City - Leeds United",
-  "startTime": 1798572600000,
-  "dateStr": "2026-12-29",
-  "marketCount": 123,
-  "file": "premier-league/2026-12-29_hull-city-leeds-united_96609522.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96609524",
-  "name": "Tottenham Hotspur - Brighton & Hove Albion",
-  "startTime": 1798572600000,
-  "dateStr": "2026-12-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-29_tottenham-hotspur-brighton-hove-albion_96609524.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "96898443",
-  "name": "Everton FC - Manchester City",
-  "startTime": 1798575300000,
-  "dateStr": "2026-12-29",
-  "marketCount": 124,
-  "file": "premier-league/2026-12-29_everton-fc-manchester-city_96898443.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "96609616",
   "name": "Fulham - Arsenal FC",
   "startTime": 1798659000000,
@@ -66,7 +36,7 @@
   "name": "Newcastle United - Nottingham Forest",
   "startTime": 1798659000000,
   "dateStr": "2026-12-30",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-30_newcastle-united-nottingham-forest_97052239.json"
  },
  {
@@ -86,7 +56,7 @@
   "name": "Aston Villa - Liverpool FC",
   "startTime": 1798661700000,
   "dateStr": "2026-12-30",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2026-12-30_aston-villa-liverpool-fc_96609592.json"
  },
  {
@@ -100,124 +70,14 @@
   "file": "premier-league/2026-12-30_ipswich-town-chelsea-fc_96609614.json"
  },
  {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603462",
-  "name": "Wrexham FC - Blackburn Rovers",
-  "startTime": 1798567200000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_wrexham-fc-blackburn-rovers_97603462.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603346",
-  "name": "Derby County - Sheffield United",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_derby-county-sheffield-united_97603346.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603356",
-  "name": "Norwich City - Charlton",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_norwich-city-charlton_97603356.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603374",
-  "name": "Watford FC - Wolverhampton Wanderers",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_watford-fc-wolverhampton-wanderers_97603374.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603375",
-  "name": "Bristol City - Stoke City",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_bristol-city-stoke-city_97603375.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603378",
-  "name": "Millwall FC - Portsmouth FC",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_millwall-fc-portsmouth-fc_97603378.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603381",
-  "name": "Swansea City - Queens Park Rangers",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_swansea-city-queens-park-rangers_97603381.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603384",
-  "name": "Burnley FC - Lincoln City",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_burnley-fc-lincoln-city_97603384.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603385",
-  "name": "West Bromwich Albion - Preston",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_west-bromwich-albion-preston_97603385.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603505",
-  "name": "Middlesbrough FC - Bolton",
-  "startTime": 1798573500000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_middlesbrough-fc-bolton_97603505.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603340",
-  "name": "Birmingham - Cardiff City",
-  "startTime": 1798574400000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_birmingham-cardiff-city_97603340.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97603342",
-  "name": "Southampton FC - West Ham United",
-  "startTime": 1798575300000,
-  "dateStr": "2026-12-29",
-  "marketCount": 88,
-  "file": "championship/2026-12-29_southampton-fc-west-ham-united_97603342.json"
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "97053866",
+  "name": "Leeds United - Everton FC",
+  "startTime": 1798833600000,
+  "dateStr": "2027-01-01",
+  "marketCount": 65,
+  "file": "premier-league/2027-01-01_leeds-united-everton-fc_97053866.json"
  },
  {
   "league": "championship",
@@ -226,7 +86,7 @@
   "name": "Millwall FC - Wolverhampton Wanderers",
   "startTime": 1798806600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_millwall-fc-wolverhampton-wanderers_97760262.json"
  },
  {
@@ -236,7 +96,7 @@
   "name": "West Bromwich Albion - Stoke City",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 73,
+  "marketCount": 88,
   "file": "championship/2027-01-01_west-bromwich-albion-stoke-city_97765277.json"
  },
  {
@@ -246,7 +106,7 @@
   "name": "Norwich City - Lincoln City",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_norwich-city-lincoln-city_97765452.json"
  },
  {
@@ -256,7 +116,7 @@
   "name": "Bristol City - West Ham United",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_bristol-city-west-ham-united_97765482.json"
  },
  {
@@ -266,7 +126,7 @@
   "name": "Swansea City - Charlton",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_swansea-city-charlton_97765546.json"
  },
  {
@@ -276,7 +136,7 @@
   "name": "Birmingham - Portsmouth FC",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 73,
+  "marketCount": 88,
   "file": "championship/2027-01-01_birmingham-portsmouth-fc_97765577.json"
  },
  {
@@ -286,7 +146,7 @@
   "name": "Derby County - Blackburn Rovers",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_derby-county-blackburn-rovers_97765580.json"
  },
  {
@@ -296,7 +156,7 @@
   "name": "Watford FC - Queens Park Rangers",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_watford-fc-queens-park-rangers_97765593.json"
  },
  {
@@ -306,7 +166,7 @@
   "name": "Wrexham FC - Bolton",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 73,
+  "marketCount": 88,
   "file": "championship/2027-01-01_wrexham-fc-bolton_97765599.json"
  },
  {
@@ -316,7 +176,7 @@
   "name": "Middlesbrough FC - Preston",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 72,
+  "marketCount": 88,
   "file": "championship/2027-01-01_middlesbrough-fc-preston_97765809.json"
  },
  {
@@ -326,7 +186,7 @@
   "name": "Southampton FC - Cardiff City",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 88,
   "file": "championship/2027-01-01_southampton-fc-cardiff-city_97765932.json"
  },
  {
@@ -336,7 +196,147 @@
   "name": "Burnley FC - Sheffield United",
   "startTime": 1798824600000,
   "dateStr": "2027-01-01",
-  "marketCount": 74,
+  "marketCount": 84,
   "file": "championship/2027-01-01_burnley-fc-sheffield-united_97770818.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975549",
+  "name": "Rayo Vallecano - Atletico Madrid",
+  "startTime": 1798894800000,
+  "dateStr": "2027-01-02",
+  "marketCount": 93,
+  "file": "la-liga/2027-01-02_rayo-vallecano-atletico-madrid_93975549.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975544",
+  "name": "Levante UD - Valencia CF",
+  "startTime": 1798902900000,
+  "dateStr": "2027-01-02",
+  "marketCount": 88,
+  "file": "la-liga/2027-01-02_levante-ud-valencia-cf_93975544.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975523",
+  "name": "Real Sociedad - CA Osasuna",
+  "startTime": 1798911000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 93,
+  "file": "la-liga/2027-01-02_real-sociedad-ca-osasuna_93975523.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975547",
+  "name": "RCD Espanyol - FC Barcelona",
+  "startTime": 1798920000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 87,
+  "file": "la-liga/2027-01-02_rcd-espanyol-fc-barcelona_93975547.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495905",
+  "name": "Cagliari Calcio - Genoa CFC",
+  "startTime": 1798889400000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "serie-a-italy/2027-01-02_cagliari-calcio-genoa-cfc_96495905.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495795",
+  "name": "AC Fiorentina - SS Lazio",
+  "startTime": 1798898400000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "serie-a-italy/2027-01-02_ac-fiorentina-ss-lazio_96495795.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496105",
+  "name": "Torino FC - Venezia FC",
+  "startTime": 1798898400000,
+  "dateStr": "2027-01-02",
+  "marketCount": 104,
+  "file": "serie-a-italy/2027-01-02_torino-fc-venezia-fc_96496105.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495770",
+  "name": "AS Roma - Frosinone",
+  "startTime": 1798909200000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "serie-a-italy/2027-01-02_as-roma-frosinone_96495770.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496058",
+  "name": "AC Monza - AC Milan",
+  "startTime": 1798919100000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "serie-a-italy/2027-01-02_ac-monza-ac-milan_96496058.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854461",
+  "name": "Stade Brestois 29 - Olympique Marseille",
+  "startTime": 1798905600000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-02_stade-brestois-29-olympique-marseille_96854461.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854433",
+  "name": "FC Lorient - Auxerre AJ",
+  "startTime": 1798920000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-02_fc-lorient-auxerre-aj_96854433.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854462",
+  "name": "Toulouse FC - Angers SCO",
+  "startTime": 1798920000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-02_toulouse-fc-angers-sco_96854462.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854463",
+  "name": "ES Troyes AC - Stade Rennais FC",
+  "startTime": 1798920000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 98,
+  "file": "ligue-1/2027-01-02_es-troyes-ac-stade-rennais-fc_96854463.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854464",
+  "name": "AS Monaco - OGC Nice",
+  "startTime": 1798920000000,
+  "dateStr": "2027-01-02",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-02_as-monaco-ogc-nice_96854464.json"
  }
 ]
