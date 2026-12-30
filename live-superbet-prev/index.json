@@ -276,7 +276,7 @@
   "name": "Levante - Valencia",
   "startTime": 1798902900000,
   "dateStr": "2027-01-02",
-  "marketCount": 6,
+  "marketCount": 18,
   "file": "la-liga/2027-01-02_levante-valencia_15324364.json"
  },
  {
@@ -366,7 +366,7 @@
   "name": "Brest - Marseille",
   "startTime": 1798905600000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 20,
   "file": "ligue-1/2027-01-02_brest-marseille_15308944.json"
  },
  {
