@@ -316,7 +316,7 @@
   "name": "Cagliari - Genoa",
   "startTime": 1798889400000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2027-01-02_cagliari-genoa_15308923.json"
  },
  {
@@ -326,7 +326,7 @@
   "name": "Fiorentina - Lazio",
   "startTime": 1798898400000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2027-01-02_fiorentina-lazio_15308925.json"
  },
  {
@@ -336,7 +336,7 @@
   "name": "Torino FC - Venezia",
   "startTime": 1798898400000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2027-01-02_torino-fc-venezia_15308926.json"
  },
  {
@@ -346,7 +346,7 @@
   "name": "AS Roma - Frosinone",
   "startTime": 1798909200000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2027-01-02_as-roma-frosinone_15308941.json"
  },
  {
@@ -356,7 +356,7 @@
   "name": "Monza - AC Milan",
   "startTime": 1798919100000,
   "dateStr": "2027-01-02",
-  "marketCount": 8,
+  "marketCount": 23,
   "file": "serie-a-italy/2027-01-02_monza-ac-milan_15308943.json"
  },
  {

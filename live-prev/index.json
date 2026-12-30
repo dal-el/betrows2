@@ -216,7 +216,7 @@
   "name": "Levante UD - Valencia CF",
   "startTime": 1798902900000,
   "dateStr": "2027-01-02",
-  "marketCount": 88,
+  "marketCount": 91,
   "file": "la-liga/2027-01-02_levante-ud-valencia-cf_93975544.json"
  },
  {
@@ -246,7 +246,7 @@
   "name": "Cagliari Calcio - Genoa CFC",
   "startTime": 1798889400000,
   "dateStr": "2027-01-02",
-  "marketCount": 101,
+  "marketCount": 103,
   "file": "serie-a-italy/2027-01-02_cagliari-calcio-genoa-cfc_96495905.json"
  },
  {
@@ -256,7 +256,7 @@
   "name": "AC Fiorentina - SS Lazio",
   "startTime": 1798898400000,
   "dateStr": "2027-01-02",
-  "marketCount": 101,
+  "marketCount": 103,
   "file": "serie-a-italy/2027-01-02_ac-fiorentina-ss-lazio_96495795.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "AS Roma - Frosinone",
   "startTime": 1798909200000,
   "dateStr": "2027-01-02",
-  "marketCount": 101,
+  "marketCount": 103,
   "file": "serie-a-italy/2027-01-02_as-roma-frosinone_96495770.json"
  },
  {
