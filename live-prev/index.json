@@ -170,6 +170,56 @@
   "file": "la-liga/2027-01-02_rcd-espanyol-fc-barcelona_93975547.json"
  },
  {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975507",
+  "name": "Villarreal CF - Sevilla FC",
+  "startTime": 1798981200000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "la-liga/2027-01-03_villarreal-cf-sevilla-fc_93975507.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975548",
+  "name": "Real Madrid - Getafe CF",
+  "startTime": 1798989300000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "la-liga/2027-01-03_real-madrid-getafe-cf_93975548.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975319",
+  "name": "Racing Santander - Athletic Bilbao",
+  "startTime": 1798997400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "la-liga/2027-01-03_racing-santander-athletic-bilbao_93975319.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975545",
+  "name": "Malaga CF - Elche CF",
+  "startTime": 1798997400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "la-liga/2027-01-03_malaga-cf-elche-cf_93975545.json"
+ },
+ {
+  "league": "la-liga",
+  "leagueName": "LaLiga (Ισπανία)",
+  "eventId": "93975506",
+  "name": "RC Celta de Vigo - Deportivo de A Coruña",
+  "startTime": 1799006400000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "la-liga/2027-01-03_rc-celta-de-vigo-deportivo-de-a-coruna_93975506.json"
+ },
+ {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
   "eventId": "96495905",
@@ -220,6 +270,56 @@
   "file": "serie-a-italy/2027-01-02_ac-monza-ac-milan_96496058.json"
  },
  {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495888",
+  "name": "Inter Milan - US Sassuolo Calcio",
+  "startTime": 1798975800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 104,
+  "file": "serie-a-italy/2027-01-03_inter-milan-us-sassuolo-calcio_96495888.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96495957",
+  "name": "Como 1907 - US Lecce",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 103,
+  "file": "serie-a-italy/2027-01-03_como-1907-us-lecce_96495957.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496137",
+  "name": "Udinese Calcio - Atalanta",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 104,
+  "file": "serie-a-italy/2027-01-03_udinese-calcio-atalanta_96496137.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496174",
+  "name": "Parma Calcio 1913 - SSC Napoli",
+  "startTime": 1798995600000,
+  "dateStr": "2027-01-03",
+  "marketCount": 104,
+  "file": "serie-a-italy/2027-01-03_parma-calcio-1913-ssc-napoli_96496174.json"
+ },
+ {
+  "league": "serie-a-italy",
+  "leagueName": "Serie A (Ιταλία)",
+  "eventId": "96496175",
+  "name": "Bologna FC - Juventus FC",
+  "startTime": 1799005500000,
+  "dateStr": "2027-01-03",
+  "marketCount": 107,
+  "file": "serie-a-italy/2027-01-03_bologna-fc-juventus-fc_96496175.json"
+ },
+ {
   "league": "ligue-1",
   "leagueName": "Ligue 1 (Γαλλία)",
   "eventId": "96854461",
@@ -268,5 +368,45 @@
   "dateStr": "2027-01-02",
   "marketCount": 101,
   "file": "ligue-1/2027-01-02_as-monaco-ogc-nice_96854464.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854480",
+  "name": "Le Mans UC 72 - Olympique Lyonnais",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-03_le-mans-uc-72-olympique-lyonnais_96854480.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854499",
+  "name": "Paris FC - Le Havre AC",
+  "startTime": 1798992900000,
+  "dateStr": "2027-01-03",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-03_paris-fc-le-havre-ac_96854499.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854505",
+  "name": "Lille OSC - RC Strasbourg",
+  "startTime": 1798992900000,
+  "dateStr": "2027-01-03",
+  "marketCount": 101,
+  "file": "ligue-1/2027-01-03_lille-osc-rc-strasbourg_96854505.json"
+ },
+ {
+  "league": "ligue-1",
+  "leagueName": "Ligue 1 (Γαλλία)",
+  "eventId": "96854490",
+  "name": "RC Lens - Paris Saint-Germain",
+  "startTime": 1799005500000,
+  "dateStr": "2027-01-03",
+  "marketCount": 100,
+  "file": "ligue-1/2027-01-03_rc-lens-paris-saint-germain_96854490.json"
  }
 ]
