@@ -166,7 +166,7 @@
   "name": "Wrexham FC - Bolton",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 90,
+  "marketCount": 88,
   "file": "championship/2027-01-01_wrexham-fc-bolton_97765599.json"
  },
  {
@@ -176,7 +176,7 @@
   "name": "Middlesbrough FC - Preston",
   "startTime": 1798815600000,
   "dateStr": "2027-01-01",
-  "marketCount": 90,
+  "marketCount": 88,
   "file": "championship/2027-01-01_middlesbrough-fc-preston_97765809.json"
  },
  {
@@ -206,7 +206,7 @@
   "name": "Rayo Vallecano - Atletico Madrid",
   "startTime": 1798894800000,
   "dateStr": "2027-01-02",
-  "marketCount": 93,
+  "marketCount": 96,
   "file": "la-liga/2027-01-02_rayo-vallecano-atletico-madrid_93975549.json"
  },
  {
@@ -216,7 +216,7 @@
   "name": "Levante UD - Valencia CF",
   "startTime": 1798902900000,
   "dateStr": "2027-01-02",
-  "marketCount": 93,
+  "marketCount": 98,
   "file": "la-liga/2027-01-02_levante-ud-valencia-cf_93975544.json"
  },
  {
