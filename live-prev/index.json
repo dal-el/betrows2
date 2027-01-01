@@ -2,16 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "97053866",
-  "name": "Leeds United - Everton FC",
-  "startTime": 1798833600000,
-  "dateStr": "2027-01-01",
-  "marketCount": 124,
-  "file": "premier-league/2027-01-01_leeds-united-everton-fc_97053866.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "97053928",
   "name": "Brighton & Hove Albion - Manchester United",
   "startTime": 1798893000000,
@@ -286,7 +276,7 @@
   "name": "FC Lorient - Auxerre AJ",
   "startTime": 1798920000000,
   "dateStr": "2027-01-02",
-  "marketCount": 104,
+  "marketCount": 105,
   "file": "ligue-1/2027-01-02_fc-lorient-auxerre-aj_96854433.json"
  },
  {
