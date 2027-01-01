@@ -16,7 +16,7 @@
   "name": "Brighton & Hove Albion - Manchester United",
   "startTime": 1798893000000,
   "dateStr": "2027-01-02",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2027-01-02_brighton-hove-albion-manchester-united_97053928.json"
  },
  {
@@ -76,18 +76,8 @@
   "name": "AFC Bournemouth - Aston Villa",
   "startTime": 1798911000000,
   "dateStr": "2027-01-02",
-  "marketCount": 123,
+  "marketCount": 124,
   "file": "premier-league/2027-01-02_afc-bournemouth-aston-villa_97053776.json"
- },
- {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "97770818",
-  "name": "Burnley FC - Sheffield United",
-  "startTime": 1798824600000,
-  "dateStr": "2027-01-01",
-  "marketCount": 89,
-  "file": "championship/2027-01-01_burnley-fc-sheffield-united_97770818.json"
  },
  {
   "league": "la-liga",
