@@ -70,6 +70,26 @@
   "file": "premier-league/2027-01-02_afc-bournemouth-aston-villa_97053776.json"
  },
  {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "97053938",
+  "name": "Chelsea FC - Newcastle United",
+  "startTime": 1798984800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 123,
+  "file": "premier-league/2027-01-03_chelsea-fc-newcastle-united_97053938.json"
+ },
+ {
+  "league": "premier-league",
+  "leagueName": "Premier League (Αγγλία)",
+  "eventId": "97053973",
+  "name": "Manchester City - Tottenham Hotspur",
+  "startTime": 1798993800000,
+  "dateStr": "2027-01-03",
+  "marketCount": 123,
+  "file": "premier-league/2027-01-03_manchester-city-tottenham-hotspur_97053973.json"
+ },
+ {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "93975549",
