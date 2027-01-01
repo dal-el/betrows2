@@ -100,16 +100,6 @@
   "file": "premier-league/2027-01-03_manchester-city-tottenham_15324348.json"
  },
  {
-  "league": "championship",
-  "leagueName": "Championship (Αγγλία)",
-  "eventId": "15293837",
-  "name": "Burnley - Sheffield United",
-  "startTime": 1798824600000,
-  "dateStr": "2027-01-01",
-  "marketCount": 23,
-  "file": "championship/2027-01-01_burnley-sheffield-united_15293837.json"
- },
- {
   "league": "la-liga",
   "leagueName": "LaLiga (Ισπανία)",
   "eventId": "15324364",
