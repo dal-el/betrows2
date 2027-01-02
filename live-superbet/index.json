@@ -2,56 +2,6 @@
  {
   "league": "premier-league",
   "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15308927",
-  "name": "Arsenal - Ipswich",
-  "startTime": 1798902000000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "premier-league/2027-01-02_arsenal-ipswich_15308927.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15308928",
-  "name": "Brentford - Crystal Palace",
-  "startTime": 1798902000000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "premier-league/2027-01-02_brentford-crystal-palace_15308928.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15308929",
-  "name": "Liverpool - Coventry City",
-  "startTime": 1798902000000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "premier-league/2027-01-02_liverpool-coventry-city_15308929.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15308930",
-  "name": "Nottingham Forest - Fulham",
-  "startTime": 1798902000000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "premier-league/2027-01-02_nottingham-forest-fulham_15308930.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
-  "eventId": "15308931",
-  "name": "Sunderland - Hull City",
-  "startTime": 1798902000000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "premier-league/2027-01-02_sunderland-hull-city_15308931.json"
- },
- {
-  "league": "premier-league",
-  "leagueName": "Premier League (Αγγλία)",
   "eventId": "15308942",
   "name": "Bournemouth - Aston Villa",
   "startTime": 1798911000000,
