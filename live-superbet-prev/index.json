@@ -242,16 +242,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15308923",
-  "name": "Cagliari - Genoa",
-  "startTime": 1798889400000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "serie-a-italy/2027-01-02_cagliari-genoa_15308923.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "15308925",
   "name": "Fiorentina - Lazio",
   "startTime": 1798898400000,
