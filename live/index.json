@@ -182,16 +182,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "96495905",
-  "name": "Cagliari Calcio - Genoa CFC",
-  "startTime": 1798889400000,
-  "dateStr": "2027-01-02",
-  "marketCount": 108,
-  "file": "serie-a-italy/2027-01-02_cagliari-calcio-genoa-cfc_96495905.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "96495795",
   "name": "AC Fiorentina - SS Lazio",
   "startTime": 1798898400000,
