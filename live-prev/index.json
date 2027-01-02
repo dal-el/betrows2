@@ -176,7 +176,7 @@
   "name": "RC Celta de Vigo - Deportivo de A Coruña",
   "startTime": 1799006400000,
   "dateStr": "2027-01-03",
-  "marketCount": 100,
+  "marketCount": 104,
   "file": "la-liga/2027-01-03_rc-celta-de-vigo-deportivo-de-a-coruna_93975506.json"
  },
  {
@@ -276,7 +276,7 @@
   "name": "Bologna FC - Juventus FC",
   "startTime": 1799005500000,
   "dateStr": "2027-01-03",
-  "marketCount": 107,
+  "marketCount": 111,
   "file": "serie-a-italy/2027-01-03_bologna-fc-juventus-fc_96496175.json"
  },
  {
@@ -366,7 +366,7 @@
   "name": "RC Lens - Paris Saint-Germain",
   "startTime": 1799005500000,
   "dateStr": "2027-01-03",
-  "marketCount": 101,
+  "marketCount": 105,
   "file": "ligue-1/2027-01-03_rc-lens-paris-saint-germain_96854490.json"
  }
 ]
