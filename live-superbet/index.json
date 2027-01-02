@@ -222,26 +222,6 @@
  {
   "league": "serie-a-italy",
   "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15308925",
-  "name": "Fiorentina - Lazio",
-  "startTime": 1798898400000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "serie-a-italy/2027-01-02_fiorentina-lazio_15308925.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
-  "eventId": "15308926",
-  "name": "Torino FC - Venezia",
-  "startTime": 1798898400000,
-  "dateStr": "2027-01-02",
-  "marketCount": 23,
-  "file": "serie-a-italy/2027-01-02_torino-fc-venezia_15308926.json"
- },
- {
-  "league": "serie-a-italy",
-  "leagueName": "Serie A (Ιταλία)",
   "eventId": "15308941",
   "name": "AS Roma - Frosinone",
   "startTime": 1798909200000,
